@@ -1,0 +1,13 @@
+Configuration,n,Description,%
+Pure PjBL,50,PjBL as sole active learning modality,25.9
+PjBL + PBL,8,Project-based combined with problem-based elements,4.1
+PjBL + CBL,3,Project-based with challenge-based framework,1.6
+PjBL + Multiple,3,"PjBL with other modalities (DT, Flipped, SL, etc.)",1.6
+Pure CBL,23,CBL as sole active learning modality,11.9
+CBL + PBL,1,Challenge-based with problem-based elements,0.5
+CBL + Other,0,CBL with other modalities,0.0
+Pure PBL,27,PBL as sole active learning modality,14.0
+PBL + Other,5,PBL with other modalities (not PjBL/CBL),2.6
+Pure Design Thinking,6,Design Thinking as sole modality,3.1
+Pure Flipped Classroom,1,Flipped Classroom as sole modality,0.5
+Other Pure/Mixed,66,Other single modalities or unclassified,34.2

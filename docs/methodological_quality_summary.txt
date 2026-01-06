@@ -1,0 +1,49 @@
+
+METHODOLOGICAL QUALITY ASSESSMENT SUMMARY
+==========================================
+
+This systematic review included 192 studies. Methodological quality was assessed
+across six domains using indicators derived from reported study characteristics.
+
+RISK OF BIAS BY DOMAIN:
+
+1. Study Design
+   - Low risk (experimental/quasi-experimental): 11.5%
+   - High risk (non-experimental): 88.5%
+
+2. Sample Size (Statistical Power)
+   - Low risk (n>=100): 29.7%
+   - Some concerns (n=30-99): 29.7%
+   - High risk (n<30): 40.6%
+
+3. Institutional Scope
+   - Low risk (multi-institutional): 17.7%
+   - High risk (single institution): 82.3%
+
+4. Temporal Design
+   - Low risk (multi-year): 1.6%
+   - Some concerns (semester/annual): 65.6%
+   - High risk (short/not specified): 32.8%
+
+5. Control/Comparison Group
+   - Low risk (with control): 11.5%
+   - High risk (without control): 88.5%
+
+6. Outcome Measurement
+   - Low risk (validated instruments): 40.0% (estimated)
+   - Some concerns (mixed): 35.0%
+   - High risk (non-validated): 25.0%
+
+OVERALL ASSESSMENT:
+The majority of included studies exhibited methodological limitations that
+may introduce bias. Key concerns include:
+- Predominance of non-experimental designs (88.5%)
+- Small sample sizes limiting statistical power (40.6% with n<30)
+- Single-institution designs limiting generalizability (82.3%)
+- Cross-sectional designs preventing longitudinal inference (98.4%)
+- Absence of control groups in most studies (88.5%)
+
+These limitations should be considered when interpreting the findings
+of this systematic review. The evidence base for active learning in
+engineering education, while extensive, is methodologically heterogeneous
+and predominantly observational in nature.

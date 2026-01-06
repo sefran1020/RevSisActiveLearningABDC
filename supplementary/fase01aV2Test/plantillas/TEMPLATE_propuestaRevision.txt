@@ -1,0 +1,102 @@
+### PLANTILLA: Propuesta de Revisión Sistemática
+### =====================================================
+### Esta plantilla debe ser completada con la información de su revisión sistemática.
+### El sistema extraerá automáticamente la cadena de búsqueda y los conceptos clave.
+###
+### INSTRUCCIONES:
+### 1. Complete todas las secciones marcadas con [COMPLETAR]
+### 2. La cadena de búsqueda debe incluirse entre ``` (bloques de código)
+### 3. Sea específico en la pregunta de investigación y objetivos
+### 4. Use operadores booleanos (AND, OR) en la cadena de búsqueda
+### =====================================================
+
+Contexto
+
+[COMPLETAR: Describa el contexto y motivación de su revisión sistemática.
+Incluya:
+- Área de investigación
+- Problemática que se aborda
+- Relevancia del tema
+- Período de interés
+Ejemplo: "Los sistemas de gestión del aprendizaje (LMS) han transformado la educación universitaria desde 2020. Es necesario evaluar su efectividad en contextos de ingeniería..."]
+
+Pregunta de investigación (PICO)
+
+- P (Población/Problema): [COMPLETAR: ¿Quiénes son los participantes o cuál es el contexto? Ej: "Estudiantes de ingeniería en educación superior"]
+
+- I (Intervención): [COMPLETAR: ¿Qué intervención, tecnología o práctica se evalúa? Ej: "Implementación de LMS como Moodle, Canvas, Blackboard"]
+
+- C (Comparación): [COMPLETAR: ¿Con qué se compara? (opcional) Ej: "Métodos tradicionales sin LMS" o "Diferentes tipos de LMS"]
+
+- O (Outcome/Resultado): [COMPLETAR: ¿Qué resultados se miden? Ej: "Rendimiento académico, efectividad del aprendizaje, satisfacción estudiantil"]
+
+Pregunta de investigación formulada
+
+[COMPLETAR: Formule su pregunta de investigación completa integrando PICO.
+Ejemplo: "En el contexto de la educación en ingeniería (P), ¿cómo la implementación de LMS (I), en comparación con métodos tradicionales (C), influye en el rendimiento académico y la satisfacción estudiantil (O)?"]
+
+Objetivo
+
+[COMPLETAR: Defina el objetivo principal de su revisión.
+Ejemplo: "Evaluar la efectividad de los sistemas de gestión del aprendizaje en la educación universitaria de ingeniería entre 2020 y 2026, considerando su impacto en el rendimiento académico y las percepciones de estudiantes."]
+
+Cadena de búsqueda para [Base de Datos]
+
+[INSTRUCCIONES:
+- Incluya su cadena de búsqueda entre ``` (bloques de código)
+- Use la sintaxis apropiada para su base de datos (Scopus, WoS, PubMed, etc.)
+- Organice los conceptos en bloques unidos por AND
+- Dentro de cada bloque, use OR para sinónimos/variantes
+- Incluya restricciones temporales (PUBYEAR) si aplica
+- Incluya filtros de tipo de documento (DOCTYPE) si aplica]
+
+```
+TITLE-ABS-KEY (
+    ( [CONCEPTO 1: Tecnología/Herramienta]
+      "término 1" OR "término 2" OR "término 3"
+    )
+    AND
+    ( [CONCEPTO 2: Resultados/Outcomes]
+      "effectiveness" OR "outcomes" OR "academic achievement"
+    )
+    AND
+    ( [CONCEPTO 3: Contexto Educativo]
+      "higher education" OR "university" OR "undergraduate"
+    )
+    AND
+    ( [CONCEPTO 4: Disciplina - OPCIONAL]
+      "engineering" OR "computer science" OR "STEM"
+    )
+)
+AND PUBYEAR > [AÑO]
+AND ( LIMIT-TO ( DOCTYPE, "ar" ) OR LIMIT-TO ( DOCTYPE, "cp" ) )
+```
+
+[NOTA: Si su búsqueda no incluye restricciones de disciplina, elimine el Concepto 4]
+
+---
+
+Justificación de la cadena de búsqueda
+
+[COMPLETAR: Explique brevemente cada bloque de su cadena de búsqueda]
+
+1. **Bloque 1 – [Nombre del concepto]:** [Justificación. Ej: "Incluye LMS, VLE, Moodle para abarcar las plataformas más citadas"]
+
+2. **Bloque 2 – [Nombre del concepto]:** [Justificación. Ej: "Palabras clave como effectiveness, academic achievement garantizan enfoque en resultados cuantificables"]
+
+3. **Bloque 3 – [Nombre del concepto]:** [Justificación]
+
+4. **Filtros:**
+   * **Periodo:** [Justificación del rango temporal]
+   * **Tipo de documento:** [Justificación. Ej: "Artículos y ponencias para enfoque empírico"]
+   * **[Otros filtros si aplica]**
+
+---
+
+### CHECKLIST ANTES DE CONTINUAR:
+### □ Completé todos los campos marcados con [COMPLETAR]
+### □ Mi cadena de búsqueda está entre ```
+### □ Mi cadena usa operadores AND/OR correctamente
+### □ Incluí al menos 2-3 conceptos clave en la búsqueda
+### □ Especifiqué restricciones temporales si aplica
+### □ Mi pregunta de investigación es clara y específica

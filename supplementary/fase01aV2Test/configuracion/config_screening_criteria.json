@@ -1,0 +1,134 @@
+{
+  "searchString": {
+    "description": "Base search string for database queries.",
+    "query": "TITLE-ABS-KEY (   ( \"project* based learning\"     OR PBL     OR \"problem based learning\"     OR \"case-based learning\"     OR \"challenge-based learning\"     OR \"complex problem solving\"     OR \"transdisciplinary learning\"     OR \"systems thinking\"     OR \"design thinking\"   )   AND   ( \"engineering education\"     OR \"STEM education\"     OR engineering   )   AND   ( \"higher education\"     OR university     OR tertiary education   )   )"
+  },
+  "screeningPhases": {
+    "phase_1_terminological": {
+      "description": "Rule-based screening based on keywords in title and abstract.",
+      "inclusion_criteria": {
+        "must_contain_one_of_each_concept": [
+          {
+            "Concept_1_project__based_learning": [
+              "project* based learning",
+              "PBL",
+              "problem based learning",
+              "case-based learning",
+              "challenge-based learning",
+              "complex problem solving",
+              "transdisciplinary learning",
+              "systems thinking",
+              "design thinking"
+            ]
+          }
+        ]
+      },
+      "temporal_validation": {
+        "min_year": 2000,
+        "max_year": 2025
+      },
+      "document_types": [
+        "article",
+        "conference paper"
+      ],
+      "exclusion_criteria": {
+        "must_not_contain": [
+          "systematic review",
+          "literature review",
+          "meta-analysis",
+          "meta-survey",
+          "metasurvey",
+          "scoping review",
+          "narrative review",
+          "integrative review",
+          "critical review",
+          "review article",
+          "survey article",
+          "bibliometric",
+          "bibliometric analysis",
+          "scientometric",
+          "mapping study",
+          "editorial",
+          "book review",
+          "state of the art",
+          "state-of-the-art",
+          "high school",
+          "secondary school",
+          "K-12",
+          "middle school",
+          "elementary school"
+        ]
+      }
+    },
+    "phase_2_semantic": {
+      "description": "Semantic screening of title and abstract using an LLM.",
+      "llmSettings": {
+        "temperature": 0.0,
+        "max_tokens": 500
+      },
+      "llm_prompt": {
+        "system_role": "You are an expert researcher in engineering and STEM education specializing in systematic review screening. Your task is to evaluate the relevance of abstracts based on the provided inclusion and exclusion criteria.",
+        "few_shot_examples": [
+          {
+            "title": "Innovating forest science education through problem-based learning: Insights from a public university in Brazil",
+            "abstract": "The article examines how problem-based learning (PBL) supports the development of technical, entrepreneurial and soft skills among forest engineering undergraduates in a Brazilian public university. A...",
+            "decision": "INCLUDE",
+            "score": 0.93,
+            "justification": "Primary empirical study implementing PBL in forest engineering (STEM) higher education with 59 university students. Mixed-methods design reports quantitative and qualitative learning outcomes: technical skills (94% field experience, 91% technical knowledge), soft skills (91% teamwork, 75% communication), and entrepreneurial competencies (marketing, project management, leadership). Aligns with review criteria: population (engineering undergraduates), intervention (PBL with real-world projects), outcomes (skills development, student perceptions). Single-institution design limits generalizability but provides rich implementation details valuable for synthesis."
+          },
+          {
+            "title": "Advancing Metacognitive Competencies in Engineering Education: A Scaffolding Project-Based Learning (SPjBL) Approach",
+            "abstract": "This study investigates how a Scaffolding Project-Based Learning (SPjBL) approach can enhance first-year electrical engineering students' metacognitive regulation—planning, monitoring and evaluation—w...",
+            "decision": "INCLUDE",
+            "score": 0.94,
+            "justification": "Primary study implementing scaffolded project-based learning (SPjBL) in electrical engineering higher education with 44 first-year students. Rigorous mixed-methods pre/post design using validated MAI instrument shows significant metacognitive gains (p < 0.05) plus qualitative evidence from 132 reflections. Directly addresses review focus: engineering/STEM population, explicit PjBL intervention with detailed scaffolding strategies (PG, TF, RA), and measurable learning outcomes (metacognition, self-regulation). Strong methodological quality and rich implementation details."
+          },
+          {
+            "title": "AI-Enhanced Problem-Based Learning for Sustainable Engineering Education: The AIPLE Framework for Developing Countries",
+            "abstract": "This article proposes the AI-Integrated Practical Learning in Engineering (AIPLE) Framework, a context-adapted model designed to transform engineering education for sustainable development in resource...",
+            "decision": "INCLUDE",
+            "score": 0.88,
+            "justification": "Conceptual framework with empirical qualitative validation through instructor surveys (N=4) at undergraduate engineering program in DRC. Proposes detailed 5-stage PBL+AI framework for engineering education addressing sustainability (SDGs 4,7,9,11). Fits review criteria: engineering/STEM higher education context, explicit PBL methodology, focus on complex problem-solving and systems thinking. Limitations include no student outcome data yet and small instructor sample; however, provides rare developing-country perspective and actionable implementation guidelines valuable for framework-building synthesis."
+          },
+          {
+            "title": "Co-constructing Educational Innovations for an Uncertain Future: Design Thinking and Developmental Evaluation in the School Reform Process",
+            "abstract": "This qualitative study investigates how design thinking and developmental evaluation (DE) can be combined to design, implement and iteratively refine an innovative I-STEM high school program in a larg...",
+            "decision": "EXCLUDE",
+            "score": 0.25,
+            "justification": "Fails core population criterion: study focuses on Grades 9-12 secondary/high school STEM program, not higher education/university level. Although pedagogical approach (PBL, design thinking, experiential learning) and outcomes (critical thinking, collaboration) align conceptually with review interests, the educational level disqualifies it. Review explicitly requires \"higher education/university/tertiary education\" contexts with undergraduate or postgraduate engineering/STEM students."
+          },
+          {
+            "title": "A survey to investigate approaches, methods, contents and objectives in education for sustainable design",
+            "abstract": "This paper reports a large international survey of higher-education educators involved in sustainable design education (SDE), aiming to map current teaching practices, contents and intended learning o...",
+            "decision": "EXCLUDE",
+            "score": 0.45,
+            "justification": "Study type mismatch: cross-sectional survey of 386 educators describing general teaching practices, not a primary empirical implementation with student outcomes. Unit of analysis is self-reported course characteristics across heterogeneous programs (design, engineering, architecture), not a specific PBL/PjBL intervention evaluated with student data. Although survey confirms PBL is widely used in sustainable design education, it lacks course-level outcome evidence required for review synthesis. May be cited as background/context but excluded from primary data extraction."
+          },
+          {
+            "title": "Towards Active Evidence-Based Learning in Engineering Education: A Systematic Literature Review of PBL, PjBL, and CBL",
+            "abstract": "This article presents a systematic literature review of research on problem-based learning (PBL), project-based learning (PjBL) and challenge-based learning (CBL) in engineering higher education. The ...",
+            "decision": "EXCLUDE",
+            "score": 0.15,
+            "justification": "Secondary study (systematic literature review synthesizing 177 papers on PBL/PjBL/CBL in engineering education 2016-2020), not primary empirical research. Review inclusion criteria require original implementations with student-level data; including secondary reviews would double-count evidence and distort synthesis. Although highly relevant to topic and useful for background/discussion, it is methodologically excluded under \"study type: systematic review/meta-analysis\" criterion. Will be cited as state-of-the-art reference but not coded in data-extraction matrix."
+          },
+          {
+            "title": "Enhancing Engineering Students' Communication Skills Through Reflective Writing in Capstone Projects",
+            "abstract": "This pilot study explores the integration of reflective writing activities within a mechanical engineering capstone design course at a U.S. state university to assess whether structured reflection enh...",
+            "decision": "INCLUDE",
+            "score": 0.58,
+            "justification": "Borderline case: Study is in engineering higher education (mechanical capstone, N=23 seniors) and uses project-based format, but the intervention focus is reflective writing, not PBL/PjBL implementation per se. Capstone projects align with review scope, but the paper primarily evaluates a supplementary reflective activity rather than the project-based pedagogy itself. Outcomes (communication, metacognition) are relevant, but evidence is weak: qualitative themes from journals, no significant quantitative gains (p=0.18), small sample. Included due to capstone context and skill outcomes, but weighted lower in synthesis due to unclear intervention boundary and limited rigor."
+          },
+          {
+            "title": "Developing Systems Thinking in Civil Engineering Through Interdisciplinary Sustainability Challenges: A Case Study",
+            "abstract": "This paper describes an interdisciplinary module introduced in a civil engineering degree program at a European technical university, where third-year students collaborate with environmental science a...",
+            "decision": "INCLUDE",
+            "score": 0.62,
+            "justification": "Borderline case: Aligns with review criteria for population (civil engineering students, higher education), intervention (challenge-based learning, systems thinking, transdisciplinary collaboration), and outcomes (systems thinking, stakeholder awareness). However, methodological limitations are significant: small engineering sample (N=15), no control group, no validated instruments, only qualitative reflections analyzed. The 6-week duration and voluntary opt-in raise questions about representativeness and rigor. Included because it directly targets systems thinking and CBL in engineering/STEM context, but will be flagged as \"limited evidence quality\" in synthesis and weighted accordingly."
+          }
+        ],
+        "task_instruction": "Analyze the following title and abstract to determine if the study should be included or excluded based on the provided criteria. Focus on whether the study is a primary empirical implementation of project-based learning (PBL), problem-based learning (PBL), or other related pedagogies in engineering or STEM higher education. The study should report student outcomes and be published between 2000 and 2025.",
+        "output_format_instruction": "You must respond ONLY with a JSON object with four keys: 'decision' ('INCLUDE' or 'EXCLUDE'), 'score' (a float between 0.0 and 1.0 indicating the relevance/confidence of your decision, where 1.0 means highly relevant and should be included, and 0.0 means not relevant and should be excluded), 'justification' (a brief explanation for your choice based on the criteria, citing specific phrases from the abstract), and 'confidence' ('high', 'medium', or 'low')."
+      }
+    }
+  }
+}

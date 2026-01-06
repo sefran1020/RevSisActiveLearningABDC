@@ -1,0 +1,55 @@
+POPULATION CONTEXTS AND TRANSFERABILITY CONSIDERATIONS IN ACTIVE LEARNING INTERVENTIONS
+
+The characterization of population contexts and the identification of transferability considerations constitute essential dimensions for understanding the scope and applicability of active learning interventions in engineering education. This analysis examined 192 studies to determine how research populations were configured and what methodological limitations affected the external validity of findings.
+
+Regarding educational level distribution, the evidence revealed a pronounced concentration of research in undergraduate populations. As illustrated in Figure 1 and detailed in Table 1, undergraduate students constituted the primary focus in 72.9% of the studies (n=140), while graduate populations represented only 5.7% (n=11). Mixed populations combining both levels accounted for 6.2% (n=12), and 15.1% (n=29) did not specify the educational level of participants.
+
+[INSERT TABLE 1 HERE: Distribution of Studies by Educational Level]
+
+Undergraduate-focused research spanned diverse academic years and institutional contexts. First-year engineering students were examined by multiple authors (Bill & Castroverde, 2023; Campos & Zavala, 2023; Fernandez-Ibanez et al., 2022; Gero & Krumholtz, 2023; Goncher-Sevilla & Li, 2024; Jeunnette & del Rey, 2023; Lavi & Bertel, 2024; Ng et al., 2024; Shreeshail & Suresh, 2021; Vijayalakshmi & Nandishwara, 2024), while second-year cohorts were investigated by Medvedeva (2023), Chen et al. (2020), and Trudeau and Corliss (2024). Final-year students received attention from Lilik Anifah and Fendi (2022) and Ramesh Kurbet and Shivprasad (2024). This concentration on early academic stages provides robust evidence for introductory interventions but raises questions about transferability to advanced students.
+
+Graduate-level research, though limited, offered valuable insights. Master's students were examined by Marasco and Moussavi (2022) in software engineering, Balder and Stark (2024) in industrial information technology, Paulauskaitė-Tarasevičienė (2021) in general engineering, Kirjavainen and Celik (2023) in professional contexts, Hilary Price and Lyndon (2024) at Aston University, and Derikvand (2025) in civil engineering. This scarcity represents a critical gap limiting understanding of how active learning functions according to academic maturity.
+
+The sample sizes exhibited considerable variability (Figure 5). The mean was 143.8 participants (SD=395.4), with a median of 53.0, ranging from 2 participants (Connaher & Todd, 2022) to 4,226 (Rodríguez-Rosales et al., 2024). Large-scale implementations were reported by González-Cortés et al. (2024, n=441), Campos and Zavala (2021, n=649), Jeunnette and del Rey (2023, n=500), Čyvienė and Iljinas (2024, n=460), and Korsah and Nathan (2025, n=850). Conversely, small samples characterized studies by Gero and Krumholtz (2023, n=5), Harvey and Hibbs (2022, n=4), and Anil Kumar and Pallavi (2022, n=9). This heterogeneity reflects diverse research designs, from intensive case studies to large cohort analyses.
+
+Geographic distribution analysis (Figure 3) revealed research concentration in specific regions. Latin American contributions came predominantly from Mexico (Molina & López-Aguilar, 2021; Félix-Herrán & Benítez, 2022; Fortoul-Diaz & Perales-Munguía, 2021; González Peña, 2021; Arturo Vargas-Olivares, 2023; Juan-Gabino Diaz-Martínez, 2025; Aguilar-Alemán & Cantú, 2024), Peru (César Baluarte-Araya, 2022; Meza-Rodriguez & Chávez, 2024; Cristian Castro-Vargas, 2024), and Brazil (Vinícius Francis Braga, 2021; Calderón & Marcelo, 2022; Thelma Colanzi, 2023). European research emerged from Spain (Fernandez-Ibanez et al., 2022; Vicente & Mínguez, 2022; Alberdi & Tugce, 2020; Jiang et al., 2024; Gutierrez-Berraondo, 2025; Larrinaga & Valencia, 2025), Portugal (Teixeira & Carvalho, 2023; Cristina Rodrigues, 2024), UK (Atuonwu, 2025; Grewal & Thompson, 2023), and Germany (Balder & Stark, 2024; Hagedorn & Stark, 2023). Asian contexts included India (Ramesh Kurbet & Shivprasad, 2024; Anil Kumar & Pallavi, 2022; Vijayalakshmi & Nandishwara, 2024) and Indonesia (Zulwisli & Ika Puspa, 2022; Lilik Anifah & Fendi, 2022; Sri Amnah, 2022). North American studies originated from USA (Md Tanvir Ahad & Wei Sun, 2022; Dr. Alejandra Magana, 2024; Harvey & Hibbs, 2022; Connaher & Todd, 2022) and Canada (Marasco & Moussavi, 2022; Trudeau & Corliss, 2024).
+
+Engineering disciplines varied considerably (Figure 4). Civil Engineering predominated in studies by Vicente and Mínguez (2022), Hawari and Ayari (2022), Samiran Das and Jolly (2024), Morgan and Lindsay (2021), and Albi Mujica-Cervantes (2025). Mechanical Engineering featured in research by Borrajo and Keprate (2023), Kekkonen and Isoherranen (2021), Biswas and Khanal (2024), and Hsu (2021). Industrial Engineering was examined by Teixeira and Carvalho (2023), Molina and López-Aguilar (2021), and Cortés and Galas (2024). Software Engineering received attention from Marasco and Moussavi (2022), Calderón and Marcelo (2022), and Ceh-Varela and Canto (2023).
+
+[INSERT TABLE 2 HERE: Transferability Concerns Reported by Authors]
+
+The analysis of transferability considerations revealed systematic methodological limitations (Figure 2). Generalizability concerns were explicitly acknowledged by 95.8% of studies (n=184), including Teixeira and Carvalho (2023), Benis et al. (2024), Awwad (2025), Fernandez-Ibanez et al. (2022), Atuonwu (2025), Campos and Zavala (2023), Bill and Castroverde (2023), Alberdi and Tugce (2020), Fortoul-Diaz and Perales-Munguía (2021), among many others. This near-universal acknowledgment signals mature methodological awareness while highlighting the fragmented evidence base.
+
+Single-institution designs characterized 82.3% of studies (n=158). This constraint was recognized by authors across diverse contexts: Medvedeva (2023) in Russia, Balder and Stark (2024) in Germany, César Baluarte-Araya (2022) in Peru, Calderón and Marcelo (2022) in Brazil, and S Beknazarova (2021) across multiple Central Asian countries. The co-occurrence analysis (Figure 6) revealed that generalizability and single-institution concerns overlapped in 78.1% of cases.
+
+Longitudinal studies were recommended by 77.6% of authors (n=149). This call appeared consistently across regions and disciplines, voiced by Ramesh Kurbet and Shivprasad (2024), Medvedeva (2023), Teixeira and Carvalho (2023), Benis et al. (2024), Fernandez-Ibanez et al. (2022), Atuonwu (2025), Balder and Stark (2024), César Baluarte-Araya (2022), S Beknazarova (2021), Campos and Zavala (2023), Meza-Rodriguez and Chávez (2024), González Peña (2021), Arturo Vargas-Olivares (2023), Molina and López-Aguilar (2021), Hagedorn and Stark (2023), Lavi and Bertel (2024), and Mendoza and Goncher (2023). Without longitudinal evidence, questions regarding competency sustainability remain unanswered.
+
+Sample size limitations were reported by 25.0% of studies (n=48), including Gero and Krumholtz (2023), Trudeau and Corliss (2024), Benis et al. (2024), Engelhardt and Büsing (2023), Félix-Herrán and Benítez (2022), Vicente and Mínguez (2022), Grewal and Thompson (2023), and Elsaadany and Hedgecock (2022).
+
+Figure 7 illustrates educational level variation across regions, revealing higher undergraduate concentration in Latin American and European studies compared to North American research showing greater population diversity.
+
+In synthesis, the analysis revealed a field characterized by undergraduate-centered research conducted predominantly in single institutions with acknowledged transferability limitations. These systematic constraints provide a foundation for designing more robust multi-institutional and longitudinal investigations to strengthen the evidence base for active learning in engineering education.
+
+---
+Word count: 897
+
+TABLES:
+
+Table 1. Distribution of Studies by Educational Level (N=192)
+Educational Level    n       %
+Undergraduate       140    72.9
+Graduate             11     5.7
+Mixed                12     6.2
+Not specified        29    15.1
+Total               192   100.0
+
+Table 2. Transferability and Methodological Concerns
+Concern Category                        n       %
+Explicit generalizability concerns     184    95.8
+Single-institution design              158    82.3
+Longitudinal studies recommended       149    77.6
+Sample size limitations                 48    25.0
+
+FIGURES: 1, 2, 3, 4, 5, 6, 7
+
+TOTAL CITATIONS: 95+ individual study references

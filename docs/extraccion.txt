@@ -1,0 +1,22 @@
+Estoy desarrollando una revision sistemática que esta usando la formula o cadena de búsqueda siguiente
+
+(("project* based learning" OR PBL OR "problem based learning" OR "case-based learning" or "challenge-based learning" OR "complex problem solving" OR "transdisciplinary learning" OR "systems thinking" OR "design thinking")) AND (("engineering education" OR "STEM education" or "engineering")) AND ("higher education" OR "university" OR "tertiary education")
+
+búsqueda bases de datos
+ 
+Science Direct  21
+Scopus  704
+ERic 131
+EBSCO 672
+
+consolidado de 1528 (se quitan 196)
+sin duplicados 1332
+
+Ahora se revisa los resúmenes y títulos para saber si están relacionados y estas son las razones de exclusion pero quedan 505 para un análisis mas profundo.
+Tenemos los Criterios de exclusion y criterios de inclusion de esta fase 01
+
+Se realiza aun análisis profundo semántico de los resúmenes y titulo con lo cual quedan 192 artículos para la revision sistemática
+
+Tenemos los Criterios de exclusion y criterios de inclusion de esta fase 02
+
+

@@ -1,0 +1,171 @@
+# PLANTILLA: Few-Shot Examples para Screening Semántico (Fase 2)
+# ============================================================================
+# Este archivo contiene ejemplos de abstracts clasificados manualmente
+# para entrenar al modelo LLM en la fase 2 de screening.
+#
+# PROPÓSITO: Minimizar alucinaciones y establecer el estándar de clasificación
+#
+# ============================================================================
+# FORMATO OBLIGATORIO:
+# ============================================================================
+#
+# EXAMPLE: [número]
+# TITLE: [título del artículo]
+# ABSTRACT: [abstract completo o extracto representativo]
+# DECISION: INCLUDE | EXCLUDE
+# SCORE: [0.0 - 1.0]
+# JUSTIFICATION: [explicación breve citando evidencia del abstract]
+# ---
+#
+# ============================================================================
+# INSTRUCCIONES PARA COMPLETAR:
+# ============================================================================
+#
+# 1. CANTIDAD RECOMENDADA: 8-12 ejemplos totales
+#    - 3-5 ejemplos POSITIVOS (INCLUDE) claros
+#    - 3-5 ejemplos NEGATIVOS (EXCLUDE) de diferentes tipos
+#    - 1-2 ejemplos BORDERLINE (casos difíciles, score 0.45-0.60)
+#
+# 2. TIPOS DE EJEMPLOS NEGATIVOS (cubrir al menos 3 tipos):
+#    a) Disciplina incorrecta (estudios fuera del área de interés)
+#    b) Estudios secundarios (systematic reviews, meta-análisis, literatura review)
+#    c) No mide efectividad/resultados (estudios descriptivos, teóricos)
+#    d) Abstract ambiguo (información insuficiente)
+#    e) [Otro tipo relevante para su revisión]
+#
+# 3. CAMPOS OBLIGATORIOS:
+#    - TITLE: Título completo del artículo
+#    - ABSTRACT: Abstract completo (preferible) o mínimo 150 palabras
+#    - DECISION: SOLO "INCLUDE" o "EXCLUDE" (en mayúsculas)
+#    - SCORE: Número decimal 0.0 a 1.0
+#       INCLUDE claro: 0.85-0.95
+#       INCLUDE moderado: 0.70-0.84
+#       Borderline/incierto: 0.45-0.64
+#       EXCLUDE moderado: 0.20-0.44
+#       EXCLUDE claro: 0.05-0.19
+#    - JUSTIFICATION: DEBE citar frases específicas del abstract entre comillas
+#
+# 4. BUENAS PRÁCTICAS:
+#    - Use abstracts REALES de su búsqueda preliminar si es posible
+#    - Sea específico en la justificación: cite frases exactas del abstract
+#    - Explique POR QUÉ se incluye/excluye según SUS criterios
+#    - Los ejemplos borderline ayudan al modelo a entender casos difíciles
+#    - Mantenga consistencia en el estilo de justificaciones
+#
+# ============================================================================
+# EJEMPLOS A COMPLETAR:
+# ============================================================================
+
+# ============================================================================
+# SECCIÓN 1: EJEMPLOS POSITIVOS (INCLUDE)
+# ============================================================================
+# Instrucciones: Incluya 3-5 abstracts que claramente DEBEN SER INCLUIDOS
+# en su revisión. Estos establecen el estándar de lo que busca.
+# ============================================================================
+
+
+EXAMPLE: 1
+TITLE: Innovating forest science education through problem-based learning: Insights from a public university in Brazil
+
+ABSTRACT:
+Empirical mixed-methods study of a problem-based learning (PBL) group in a forest engineering undergraduate programme. University context, STEM/engineering discipline, PBL as core methodology, with quantitative and qualitative evidence on technical skills, soft skills and entrepreneurial competences perceived by students.
+
+DECISION: INCLUDE
+
+SCORE: 0.93
+
+JUSTIFICATION:
+Cumple nivel universitario, contexto de ingeniería (forestal), PBL como enfoque central e informa resultados de aprendizaje y competencias de estudiantes. Diseño empírico con datos cuantitativos y cualitativos suficientes para extracción en una revisión sobre PBL en educación superior en ingeniería.
+---
+
+EXAMPLE: 2
+TITLE: Advancing Metacognitive Competencies in Engineering Education: A Scaffolding Project-Based Learning (SPjBL) Approach
+
+ABSTRACT:
+Empirical mixed-methods intervention with first-year electrical engineering students in a university course using scaffolded project-based learning. Combina proyecto de diseño electrónico, cuestionario MAI pre–post y análisis de 132 reflexiones para evaluar cambios en conocimiento procedimental y regulación metacognitiva.
+
+DECISION: INCLUDE
+
+SCORE: 0.94
+
+JUSTIFICATION:
+Estudio primario en educación superior de ingeniería, con PjBL claramente descrito, muestra de estudiantes, medidas pre–post y análisis cualitativo. Reporta resultados de aprendizaje/metacognición alineados con los criterios de inclusión sobre metodologías activas en ingeniería.
+---
+EXAMPLE: 3
+TITLE: AI-Enhanced PBL and Experiential Learning for Communication and Career Readiness: An Engineering Pilot Course
+
+ABSTRACT:
+Quasi-experimental study in a telecommunications engineering degree comparing an AI-supported PBL course with control groups using similares metodologías sin IA. Incluye 300+ estudiantes, tareas por proyectos, foros y pruebas en Moodle, reportando mejoras significativas en comprensión técnica, vocabulario profesional y habilidades comunicativas.
+
+DECISION: INCLUDE
+
+SCORE: 0.95
+
+JUSTIFICATION:
+Contexto claro de ingeniería universitaria, PBL como estructura central, integración de IA, grupo control y métricas cuantitativas de desempeño estudiantil. Ajuste directo a los criterios de inclusión de intervenciones PBL/CBL en educación superior en ingeniería.
+
+---
+EXAMPLE 4:
+TITLE: AI-Integrated Practical Learning in Engineering (AIPLE): A Framework for Sustainable Engineering Education in the Democratic Republic of Congo
+
+ABSTRACT:
+Framework paper en educación en ingeniería universitaria que propone un modelo PBL cíclico de cinco etapas con prácticas experimentales y apoyo de IA, orientado a retos de sostenibilidad y SDGs. Basado en análisis cualitativo de docentes de ingeniería en una universidad congoleña.
+
+DECISION: INCLUDE
+
+SCORE: 0.91
+
+JUSTIFICATION:
+Aunque sin datos estudiantiles, describe explícitamente un modelo PBL/IA en programas de ingeniería universitaria, con detalles de diseño instruccional y contexto en país en desarrollo. Se incluye como marco conceptual relevante para tipologías de implementación PBL en ingeniería.
+
+
+---
+# ============================================================================
+# SECCIÓN 2: EJEMPLOS NEGATIVOS - Tipo A: 
+# ============================================================================
+# Instrucciones: Incluya 1-2 abstracts que están FUERA de su disciplina/contexto
+# pero que mencionan temas relacionados. Esto entrena al modelo a verificar contexto.
+# ============================================================================
+
+EXAMPLE 5:
+TITLE: Co-constructing Educational Innovations for an Uncertain Future: Design Thinking and Developmental Evaluation in the School Reform Process
+
+ABSTRACT:
+Estudio cualitativo sobre un programa I-STEM de secundaria (grados 9–12) desarrollado con design thinking y evaluación del desarrollo. Analiza condiciones de éxito y desafíos para una reforma escolar basada en proyectos, sin intervenir en educación superior ni programas de ingeniería universitarios.
+
+DECISION: EXCLUDE
+
+SCORE: 0.35
+
+JUSTIFICATION:
+Contexto exclusivo de educación secundaria, no educación superior/universitaria. Aunque usa PBL/proyectos, no aborda cursos ni programas de ingeniería/STEM a nivel terciario, por lo que no cumple el criterio de población de la revisión.
+
+---
+
+EXAMPLE 6:
+TITLE: A Survey to Investigate Approaches, Methods, Contents and Objectives in Education for Sustainable Design
+
+ABSTRACT:
+Encuesta internacional a 386 docentes de educación superior sobre cómo enseñan diseño sostenible. Describe métodos (incluyendo PBL), contenidos y objetivos, pero sin detallar intervenciones PBL concretas ni reportar resultados de aprendizaje a nivel de estudiantes en cursos específicos de ingeniería.
+
+DECISION: EXCLUDE
+
+SCORE: 0.60
+
+JUSTIFICATION:
+Estudio descriptivo de profesorado, no intervención primaria con datos estudiantiles. No ofrece casos de cursos de ingeniería con PBL/CBL evaluados empíricamente, por lo que no cumple los criterios de inclusión centrados en estudios de implementación.
+
+---
+EXAMPLE 7:
+TITLE: Towards Active Evidence-Based Learning in Engineering Education: A Systematic Literature Review of PBL, PjBL, and CBL
+
+ABSTRACT:
+Revisión sistemática de 177 estudios empíricos sobre PBL, PjBL y CBL en educación superior en ingeniería (2016–2020). Aporta síntesis secundaria de diseños, motivaciones, barreras y vínculos con sostenibilidad, pero no presenta una intervención propia ni datos primarios nuevos.
+
+DECISION: EXCLUDE
+
+SCORE: 0.50
+
+JUSTIFICATION:
+Evidencia secundaria (revisión sistemática), sin curso/programa implementado por los autores ni datos primarios de estudiantes. Se usa como contexto teórico, pero no se incluye en la matriz de estudios empíricos de la revisión.
+---

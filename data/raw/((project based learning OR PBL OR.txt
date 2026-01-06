@@ -1,0 +1,23 @@
+(("project* based learning" OR PBL OR "problem based learning" OR "case-based learning" or "challenge-based learning" OR "complex problem solving" OR "transdisciplinary learning" OR "systems thinking" OR "design thinking")) AND (("engineering education" OR "STEM education" or "engineering")) AND ("higher education" OR "university" OR "tertiary education") 
+
+("problem based learning" OR pbl OR "case-based learning" OR "project* based learning" OR "challenge-based learning" OR "complex problem solving" OR "transdisciplinary learning" OR "systems thinking" OR "design thinking") AND 
+(TI "engineering education" OR "STEM education" or "engineering") AND
+("higher education" OR "university" OR "tertiary education") 
+
+Estoy desarrollando una revision sistemática que esta usando la formula o cadena de búsqueda siguiente
+
+(("project* based learning" OR PBL OR "problem based learning" OR "case-based learning" or "challenge-based learning" OR "complex problem solving" OR "transdisciplinary learning" OR "systems thinking" OR "design thinking")) AND (("engineering education" OR "STEM education" or "engineering")) AND ("higher education" OR "university" OR "tertiary education") 
+
+Entonces debemos identificar en los resúmenes de investigación artículos que traten de:
+1. Estrategias pedagógicas relacionadas con ("project* based learning" OR PBL OR "problem based learning" OR "case-based learning" or "challenge-based learning" OR "complex problem solving" OR "transdisciplinary learning" OR "systems thinking" OR "design thinking")
+2. Que en el titulo se refiera a ("engineering education" OR "STEM education" or "engineering")
+3. Sean en educación universitaria en ingeniería
+
+Para esto usamos un base  de datos en csv con las columnas "Year",  "titulo" y "resumen" y debemos desarrollar un programa en python que use análisis semántico avanzado para determinar si una investigación se debe incluir o no en la revisión. Se debe devolver un archivo csv con los columnas "titulo", "estado" 1 si incluido por cumplir los criterios, 0 excluido no cumple algunos de los criterios, "justificación" una breve explicación de la decision
+
+
+es mejor usar los chatbot(claude, gemini, chatgpt) o es mejor usar a travez de una api-key. Cual es la version con mas capacidad y mas economica.
+
+lo uso para investigacion, extraccion de infromacion de hasta 100 articulos, contruccion de modelos matematicos, simulaciones de redes (NS3), mininet, miniet-optical, sumo. Analisis de datos en python, julia R con codigos que superan las 2000 lineas
+
+

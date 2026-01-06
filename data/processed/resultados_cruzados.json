@@ -1,0 +1,426 @@
+{
+  "modalidades": {
+    "Otra modalidad": 64,
+    "Project-Based Learning": 60,
+    "Problem-Based Learning": 31,
+    "Challenge-Based Learning": 21,
+    "Design Thinking": 6,
+    "Simulation-Based": 3,
+    "WebQuest": 2,
+    "Collaborative Learning": 2,
+    "Service-Learning": 1,
+    "Gamification": 1,
+    "Flipped Classroom": 1
+  },
+  "duraciones": {
+    "Semestral": 107,
+    "No especificada": 53,
+    "Anual": 19,
+    "Corta": 10,
+    "Multi-anual": 3
+  },
+  "cruce_modalidad_duracion": {
+    "Anual": {
+      "Challenge-Based Learning": 1,
+      "Collaborative Learning": 0,
+      "Design Thinking": 0,
+      "Flipped Classroom": 0,
+      "Gamification": 0,
+      "Otra modalidad": 10,
+      "Problem-Based Learning": 3,
+      "Project-Based Learning": 4,
+      "Service-Learning": 1,
+      "Simulation-Based": 0,
+      "WebQuest": 0
+    },
+    "Corta": {
+      "Challenge-Based Learning": 1,
+      "Collaborative Learning": 0,
+      "Design Thinking": 0,
+      "Flipped Classroom": 0,
+      "Gamification": 0,
+      "Otra modalidad": 4,
+      "Problem-Based Learning": 2,
+      "Project-Based Learning": 2,
+      "Service-Learning": 0,
+      "Simulation-Based": 1,
+      "WebQuest": 0
+    },
+    "Multi-anual": {
+      "Challenge-Based Learning": 0,
+      "Collaborative Learning": 0,
+      "Design Thinking": 0,
+      "Flipped Classroom": 0,
+      "Gamification": 0,
+      "Otra modalidad": 1,
+      "Problem-Based Learning": 0,
+      "Project-Based Learning": 2,
+      "Service-Learning": 0,
+      "Simulation-Based": 0,
+      "WebQuest": 0
+    },
+    "No especificada": {
+      "Challenge-Based Learning": 6,
+      "Collaborative Learning": 1,
+      "Design Thinking": 2,
+      "Flipped Classroom": 0,
+      "Gamification": 1,
+      "Otra modalidad": 21,
+      "Problem-Based Learning": 6,
+      "Project-Based Learning": 15,
+      "Service-Learning": 0,
+      "Simulation-Based": 1,
+      "WebQuest": 0
+    },
+    "Semestral": {
+      "Challenge-Based Learning": 13,
+      "Collaborative Learning": 1,
+      "Design Thinking": 4,
+      "Flipped Classroom": 1,
+      "Gamification": 0,
+      "Otra modalidad": 28,
+      "Problem-Based Learning": 20,
+      "Project-Based Learning": 37,
+      "Service-Learning": 0,
+      "Simulation-Based": 1,
+      "WebQuest": 2
+    }
+  },
+  "cruce_modalidad_nivel": {
+    "No especificado": {
+      "Challenge-Based Learning": 4,
+      "Collaborative Learning": 0,
+      "Design Thinking": 1,
+      "Flipped Classroom": 0,
+      "Gamification": 0,
+      "Otra modalidad": 18,
+      "Problem-Based Learning": 4,
+      "Project-Based Learning": 12,
+      "Service-Learning": 0,
+      "Simulation-Based": 0,
+      "WebQuest": 1
+    },
+    "Posgrado": {
+      "Challenge-Based Learning": 2,
+      "Collaborative Learning": 0,
+      "Design Thinking": 1,
+      "Flipped Classroom": 0,
+      "Gamification": 0,
+      "Otra modalidad": 6,
+      "Problem-Based Learning": 4,
+      "Project-Based Learning": 7,
+      "Service-Learning": 0,
+      "Simulation-Based": 0,
+      "WebQuest": 0
+    },
+    "Pregrado": {
+      "Challenge-Based Learning": 13,
+      "Collaborative Learning": 2,
+      "Design Thinking": 1,
+      "Flipped Classroom": 0,
+      "Gamification": 1,
+      "Otra modalidad": 33,
+      "Problem-Based Learning": 21,
+      "Project-Based Learning": 31,
+      "Service-Learning": 1,
+      "Simulation-Based": 3,
+      "WebQuest": 1
+    },
+    "Pregrado 1er anio": {
+      "Challenge-Based Learning": 2,
+      "Collaborative Learning": 0,
+      "Design Thinking": 3,
+      "Flipped Classroom": 1,
+      "Gamification": 0,
+      "Otra modalidad": 7,
+      "Problem-Based Learning": 2,
+      "Project-Based Learning": 9,
+      "Service-Learning": 0,
+      "Simulation-Based": 0,
+      "WebQuest": 0
+    },
+    "Pregrado ultimo anio": {
+      "Challenge-Based Learning": 0,
+      "Collaborative Learning": 0,
+      "Design Thinking": 0,
+      "Flipped Classroom": 0,
+      "Gamification": 0,
+      "Otra modalidad": 0,
+      "Problem-Based Learning": 0,
+      "Project-Based Learning": 1,
+      "Service-Learning": 0,
+      "Simulation-Based": 0,
+      "WebQuest": 0
+    }
+  },
+  "cruce_modalidad_enfoque": {
+    "Cualitativo": {
+      "Challenge-Based Learning": 4,
+      "Collaborative Learning": 2,
+      "Design Thinking": 2,
+      "Flipped Classroom": 0,
+      "Gamification": 1,
+      "Otra modalidad": 13,
+      "Problem-Based Learning": 8,
+      "Project-Based Learning": 12,
+      "Service-Learning": 0,
+      "Simulation-Based": 1,
+      "WebQuest": 0
+    },
+    "Cuantitativo": {
+      "Challenge-Based Learning": 6,
+      "Collaborative Learning": 0,
+      "Design Thinking": 1,
+      "Flipped Classroom": 0,
+      "Gamification": 0,
+      "Otra modalidad": 3,
+      "Problem-Based Learning": 0,
+      "Project-Based Learning": 3,
+      "Service-Learning": 0,
+      "Simulation-Based": 0,
+      "WebQuest": 0
+    },
+    "Cuasi-experimental": {
+      "Challenge-Based Learning": 1,
+      "Collaborative Learning": 0,
+      "Design Thinking": 1,
+      "Flipped Classroom": 0,
+      "Gamification": 0,
+      "Otra modalidad": 5,
+      "Problem-Based Learning": 6,
+      "Project-Based Learning": 3,
+      "Service-Learning": 0,
+      "Simulation-Based": 0,
+      "WebQuest": 0
+    },
+    "Estudio de caso": {
+      "Challenge-Based Learning": 2,
+      "Collaborative Learning": 0,
+      "Design Thinking": 0,
+      "Flipped Classroom": 0,
+      "Gamification": 0,
+      "Otra modalidad": 1,
+      "Problem-Based Learning": 2,
+      "Project-Based Learning": 3,
+      "Service-Learning": 0,
+      "Simulation-Based": 0,
+      "WebQuest": 0
+    },
+    "Experimental": {
+      "Challenge-Based Learning": 1,
+      "Collaborative Learning": 0,
+      "Design Thinking": 0,
+      "Flipped Classroom": 0,
+      "Gamification": 0,
+      "Otra modalidad": 1,
+      "Problem-Based Learning": 0,
+      "Project-Based Learning": 4,
+      "Service-Learning": 0,
+      "Simulation-Based": 0,
+      "WebQuest": 0
+    },
+    "Mixto": {
+      "Challenge-Based Learning": 6,
+      "Collaborative Learning": 0,
+      "Design Thinking": 1,
+      "Flipped Classroom": 1,
+      "Gamification": 0,
+      "Otra modalidad": 21,
+      "Problem-Based Learning": 4,
+      "Project-Based Learning": 16,
+      "Service-Learning": 0,
+      "Simulation-Based": 0,
+      "WebQuest": 2
+    },
+    "No especificado": {
+      "Challenge-Based Learning": 1,
+      "Collaborative Learning": 0,
+      "Design Thinking": 1,
+      "Flipped Classroom": 0,
+      "Gamification": 0,
+      "Otra modalidad": 20,
+      "Problem-Based Learning": 11,
+      "Project-Based Learning": 19,
+      "Service-Learning": 1,
+      "Simulation-Based": 2,
+      "WebQuest": 0
+    }
+  },
+  "cruce_region_modalidad": {
+    "Challenge-Based Learning": {
+      "Asia Este": 0,
+      "Asia Sur": 0,
+      "Europa": 1,
+      "Latinoamerica": 7,
+      "No especificada": 13,
+      "Norteamerica": 0
+    },
+    "Collaborative Learning": {
+      "Asia Este": 0,
+      "Asia Sur": 0,
+      "Europa": 0,
+      "Latinoamerica": 1,
+      "No especificada": 1,
+      "Norteamerica": 0
+    },
+    "Design Thinking": {
+      "Asia Este": 0,
+      "Asia Sur": 0,
+      "Europa": 0,
+      "Latinoamerica": 0,
+      "No especificada": 6,
+      "Norteamerica": 0
+    },
+    "Flipped Classroom": {
+      "Asia Este": 0,
+      "Asia Sur": 0,
+      "Europa": 0,
+      "Latinoamerica": 0,
+      "No especificada": 1,
+      "Norteamerica": 0
+    },
+    "Gamification": {
+      "Asia Este": 0,
+      "Asia Sur": 0,
+      "Europa": 0,
+      "Latinoamerica": 0,
+      "No especificada": 1,
+      "Norteamerica": 0
+    },
+    "Otra modalidad": {
+      "Asia Este": 0,
+      "Asia Sur": 2,
+      "Europa": 4,
+      "Latinoamerica": 5,
+      "No especificada": 51,
+      "Norteamerica": 2
+    },
+    "Problem-Based Learning": {
+      "Asia Este": 3,
+      "Asia Sur": 2,
+      "Europa": 8,
+      "Latinoamerica": 4,
+      "No especificada": 14,
+      "Norteamerica": 0
+    },
+    "Project-Based Learning": {
+      "Asia Este": 3,
+      "Asia Sur": 3,
+      "Europa": 8,
+      "Latinoamerica": 5,
+      "No especificada": 40,
+      "Norteamerica": 1
+    },
+    "Service-Learning": {
+      "Asia Este": 0,
+      "Asia Sur": 0,
+      "Europa": 1,
+      "Latinoamerica": 0,
+      "No especificada": 0,
+      "Norteamerica": 0
+    },
+    "Simulation-Based": {
+      "Asia Este": 0,
+      "Asia Sur": 1,
+      "Europa": 2,
+      "Latinoamerica": 0,
+      "No especificada": 0,
+      "Norteamerica": 0
+    },
+    "WebQuest": {
+      "Asia Este": 0,
+      "Asia Sur": 0,
+      "Europa": 1,
+      "Latinoamerica": 0,
+      "No especificada": 1,
+      "Norteamerica": 0
+    }
+  },
+  "paradoja_longitudinal": {
+    "pct_recomienda_longitudinal": 77.6,
+    "pct_implementa_multianual": 1.6,
+    "brecha_pp": 76.0
+  },
+  "generalizabilidad": {
+    "pct_reconoce_limitacion": 95.8
+  },
+  "perfiles_modalidades": {
+    "Project-Based Learning": {
+      "n": 60,
+      "duracion_mas_comun": "Semestral",
+      "nivel_mas_comun": "Pregrado",
+      "enfoque_mas_comun": "No especificado",
+      "muestra_promedio": 75.0,
+      "muestra_mediana": 40.0,
+      "pct_recomienda_longitudinal": 80.0,
+      "pct_reconoce_limitacion": 95.0
+    },
+    "Challenge-Based Learning": {
+      "n": 21,
+      "duracion_mas_comun": "Semestral",
+      "nivel_mas_comun": "Pregrado",
+      "enfoque_mas_comun": "Cuantitativo",
+      "muestra_promedio": 524.0,
+      "muestra_mediana": 120.0,
+      "pct_recomienda_longitudinal": 85.7,
+      "pct_reconoce_limitacion": 100.0
+    },
+    "Problem-Based Learning": {
+      "n": 31,
+      "duracion_mas_comun": "Semestral",
+      "nivel_mas_comun": "Pregrado",
+      "enfoque_mas_comun": "No especificado",
+      "muestra_promedio": 75.0,
+      "muestra_mediana": 37.0,
+      "pct_recomienda_longitudinal": 77.4,
+      "pct_reconoce_limitacion": 96.8
+    }
+  },
+  "estadisticas_globales": {
+    "total_estudios": 192,
+    "tamanio_muestra_media": 130.8,
+    "tamanio_muestra_mediana": 37.0,
+    "pct_muestra_pequena_menos30": 40.6,
+    "pct_muestra_grande_mas100": 29.7
+  },
+  "regiones": {
+    "No especificada": 128,
+    "Europa": 25,
+    "Latinoamerica": 22,
+    "Asia Sur": 8,
+    "Asia Este": 6,
+    "Norteamerica": 3
+  },
+  "enfoques": {
+    "No especificado": 55,
+    "Mixto": 51,
+    "Cualitativo": 43,
+    "Cuasi-experimental": 16,
+    "Cuantitativo": 13,
+    "Estudio de caso": 8,
+    "Experimental": 6
+  },
+  "brechas_criticas": [
+    {
+      "brecha": "Disenos longitudinales",
+      "recomendado": "77.6%",
+      "implementado": "1.6%",
+      "deficit_pp": 76.0,
+      "implicacion": "No se puede validar sostenibilidad de competencias"
+    },
+    {
+      "brecha": "Muestras grandes (>=100)",
+      "recomendado": "Estandar metodologico",
+      "implementado": "29.7%",
+      "deficit_pp": "N/A",
+      "implicacion": "Poder estadistico limitado"
+    },
+    {
+      "brecha": "Estudios posgrado",
+      "recomendado": "~20% proporcional",
+      "implementado": "10.4%",
+      "deficit_pp": "Significativo",
+      "implicacion": "Sesgo hacia poblaciones de pregrado"
+    }
+  ]
+}

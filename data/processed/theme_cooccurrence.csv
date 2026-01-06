@@ -1,0 +1,264 @@
+Theme1,Theme2,Count
+Soft Skills,VR/AR,78
+PjBL,VR/AR,75
+Learning Outcomes,VR/AR,73
+HOTS,VR/AR,61
+Engineering Education,VR/AR,60
+PBL,VR/AR,49
+Assessment,VR/AR,41
+PjBL,Soft Skills,39
+HOTS,Soft Skills,36
+Engineering Education,Soft Skills,35
+Learning Outcomes,Soft Skills,34
+Climate/Environment,VR/AR,32
+Engineering Education,PjBL,27
+Learning Outcomes,PjBL,27
+HOTS,Learning Outcomes,27
+HOTS,PjBL,26
+CBL,VR/AR,25
+Engineering Education,Learning Outcomes,25
+Multidisciplinary,VR/AR,24
+Sustainability,VR/AR,24
+Engineering Education,HOTS,22
+Assessment,Learning Outcomes,21
+PBL,Soft Skills,20
+Climate/Environment,Soft Skills,20
+Technical Skills,VR/AR,19
+CBL,Learning Outcomes,19
+Multidisciplinary,Soft Skills,18
+Assessment,Soft Skills,18
+Climate/Environment,PjBL,18
+PBL,PjBL,16
+Assessment,PjBL,16
+HOTS,PBL,16
+Assessment,PBL,15
+Engineering Education,Multidisciplinary,15
+Assessment,Engineering Education,14
+Engineering Education,PBL,14
+Robotics,VR/AR,13
+Assessment,HOTS,13
+Learning Outcomes,PBL,13
+Social Impact,VR/AR,13
+Soft Skills,Technical Skills,12
+Soft Skills,Sustainability,12
+Design Thinking,VR/AR,12
+Climate/Environment,Learning Outcomes,12
+CBL,Soft Skills,11
+CBL,Engineering Education,11
+Learning Outcomes,Multidisciplinary,11
+Entrepreneurship,VR/AR,11
+Climate/Environment,Engineering Education,11
+IoT,VR/AR,10
+Learning Outcomes,Sustainability,10
+Multidisciplinary,PjBL,10
+PjBL,Sustainability,10
+PjBL,Technical Skills,10
+CBL,HOTS,9
+HOTS,Technical Skills,9
+Learning Outcomes,Social Impact,9
+Social Impact,Soft Skills,9
+HOTS,Multidisciplinary,9
+SDGs,VR/AR,8
+HOTS,Sustainability,8
+CBL,Multidisciplinary,8
+HOTS,Robotics,7
+Robotics,Soft Skills,7
+SDGs,Sustainability,7
+STEM,VR/AR,7
+Engineering Education,Sustainability,7
+Online Learning,VR/AR,7
+PjBL,Social Impact,7
+Entrepreneurship,Learning Outcomes,7
+Assessment,Climate/Environment,7
+COVID-19,VR/AR,6
+Climate/Environment,HOTS,6
+Climate/Environment,Technical Skills,6
+Robotics,Technical Skills,6
+IoT,PjBL,6
+IoT,Soft Skills,6
+Learning Outcomes,SDGs,6
+SDGs,Soft Skills,6
+Engineering Education,Social Impact,6
+Assessment,Sustainability,6
+Climate/Environment,Sustainability,6
+Engineering Education,Technical Skills,6
+Multidisciplinary,PBL,5
+Climate/Environment,Robotics,5
+Hybrid Learning,VR/AR,5
+HOTS,SDGs,5
+HOTS,STEM,5
+Design Thinking,Engineering Education,5
+Engineering Education,Entrepreneurship,5
+Entrepreneurship,Soft Skills,5
+Climate/Environment,Social Impact,5
+Learning Outcomes,Robotics,5
+PBL,Sustainability,5
+PjBL,Robotics,4
+PBL,Technical Skills,4
+IoT,Technical Skills,4
+Robotics,STEM,4
+HOTS,IoT,4
+Flipped Classroom,VR/AR,4
+Assessment,CBL,4
+Design Thinking,Soft Skills,4
+Design Thinking,HOTS,4
+Learning Outcomes,Online Learning,4
+Online Learning,Social Impact,4
+Multidisciplinary,Sustainability,4
+CBL,Entrepreneurship,4
+Entrepreneurship,PjBL,4
+Assessment,Technical Skills,4
+HOTS,Social Impact,4
+Industry 4.0,VR/AR,4
+Climate/Environment,Multidisciplinary,4
+Multidisciplinary,Technical Skills,3
+COVID-19,Robotics,3
+CBL,Climate/Environment,3
+Climate/Environment,STEM,3
+IoT,Robotics,3
+STEM,Technical Skills,3
+COVID-19,Soft Skills,3
+Hybrid Learning,PjBL,3
+Learning Outcomes,STEM,3
+STEM,Soft Skills,3
+Flipped Classroom,HOTS,3
+Assessment,Multidisciplinary,3
+AI/ML,Learning Outcomes,3
+AI/ML,Soft Skills,3
+AI/ML,VR/AR,3
+Online Learning,PBL,3
+Online Learning,PjBL,3
+CBL,PjBL,3
+Design Thinking,Learning Outcomes,3
+Design Thinking,PjBL,3
+Assessment,Robotics,3
+Climate/Environment,Online Learning,3
+Flipped Classroom,Technical Skills,3
+Industry 4.0,Soft Skills,3
+Learning Outcomes,Technical Skills,3
+Online Learning,Soft Skills,3
+Sustainability,Technical Skills,3
+Assessment,IoT,3
+CBL,Robotics,3
+Engineering Education,Industry 4.0,3
+Engineering Education,IoT,3
+Engineering Education,Robotics,3
+IoT,Learning Outcomes,3
+Entrepreneurship,HOTS,3
+PjBL,SDGs,3
+Climate/Environment,PBL,3
+CBL,Technical Skills,2
+CBL,SDGs,2
+CBL,Sustainability,2
+Climate/Environment,Hybrid Learning,2
+Hybrid Learning,Robotics,2
+Hybrid Learning,STEM,2
+Hybrid Learning,Technical Skills,2
+COVID-19,HOTS,2
+COVID-19,PjBL,2
+Engineering Education,Hybrid Learning,2
+Hybrid Learning,Learning Outcomes,2
+Engineering Education,STEM,2
+STEM,Sustainability,2
+Assessment,Flipped Classroom,2
+Flipped Classroom,Learning Outcomes,2
+Assessment,Hybrid Learning,2
+AI/ML,Assessment,2
+AI/ML,CBL,2
+Design Thinking,Entrepreneurship,2
+Design Thinking,Multidisciplinary,2
+Entrepreneurship,Multidisciplinary,2
+Entrepreneurship,PBL,2
+Assessment,COVID-19,2
+Assessment,Industry 4.0,2
+Assessment,STEM,2
+Assessment,Social Impact,2
+COVID-19,Climate/Environment,2
+COVID-19,Learning Outcomes,2
+Flipped Classroom,Soft Skills,2
+Flipped Classroom,Sustainability,2
+HOTS,Industry 4.0,2
+HOTS,Online Learning,2
+Hybrid Learning,Social Impact,2
+Hybrid Learning,Soft Skills,2
+Industry 4.0,Learning Outcomes,2
+Industry 4.0,Robotics,2
+Industry 4.0,Sustainability,2
+Industry 4.0,Technical Skills,2
+Industry 4.0,IoT,2
+Multidisciplinary,Robotics,2
+Climate/Environment,Entrepreneurship,2
+IoT,PBL,2
+AI/ML,HOTS,2
+Flipped Classroom,PBL,2
+Industry 4.0,PjBL,2
+PjBL,STEM,2
+Multidisciplinary,Social Impact,2
+Entrepreneurship,Social Impact,2
+Design Thinking,Technical Skills,2
+Engineering Education,Online Learning,2
+PBL,SDGs,2
+Climate/Environment,IoT,1
+Hybrid Learning,IoT,1
+IoT,STEM,1
+COVID-19,IoT,1
+Engineering Education,SDGs,1
+SDGs,STEM,1
+Hybrid Learning,Multidisciplinary,1
+AI/ML,Engineering Education,1
+PBL,Social Impact,1
+CBL,Design Thinking,1
+CBL,PBL,1
+Design Thinking,PBL,1
+Assessment,Online Learning,1
+COVID-19,Flipped Classroom,1
+COVID-19,Hybrid Learning,1
+COVID-19,Industry 4.0,1
+COVID-19,Online Learning,1
+COVID-19,STEM,1
+COVID-19,Social Impact,1
+COVID-19,Sustainability,1
+COVID-19,Technical Skills,1
+Climate/Environment,Flipped Classroom,1
+Climate/Environment,Industry 4.0,1
+Flipped Classroom,Hybrid Learning,1
+Flipped Classroom,Industry 4.0,1
+Flipped Classroom,Online Learning,1
+Flipped Classroom,Robotics,1
+Flipped Classroom,STEM,1
+Flipped Classroom,Social Impact,1
+HOTS,Hybrid Learning,1
+Hybrid Learning,Industry 4.0,1
+Hybrid Learning,Online Learning,1
+Hybrid Learning,Sustainability,1
+Industry 4.0,Online Learning,1
+Industry 4.0,STEM,1
+Industry 4.0,Social Impact,1
+Online Learning,Robotics,1
+Online Learning,STEM,1
+Online Learning,Sustainability,1
+Online Learning,Technical Skills,1
+Robotics,Social Impact,1
+Robotics,Sustainability,1
+STEM,Social Impact,1
+Social Impact,Sustainability,1
+Social Impact,Technical Skills,1
+CBL,Industry 4.0,1
+CBL,IoT,1
+AI/ML,Entrepreneurship,1
+AI/ML,SDGs,1
+AI/ML,Sustainability,1
+Entrepreneurship,SDGs,1
+Entrepreneurship,Sustainability,1
+Climate/Environment,SDGs,1
+Engineering Education,Flipped Classroom,1
+Industry 4.0,Multidisciplinary,1
+IoT,Multidisciplinary,1
+Assessment,SDGs,1
+Entrepreneurship,Technical Skills,1
+AI/ML,Multidisciplinary,1
+AI/ML,PBL,1
+Design Thinking,Social Impact,1
+Assessment,Entrepreneurship,1
+CBL,COVID-19,1
+COVID-19,Engineering Education,1

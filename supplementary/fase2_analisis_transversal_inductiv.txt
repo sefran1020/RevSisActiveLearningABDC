@@ -1,0 +1,169 @@
+"fase2_analisis_transversal_inductivo": {
+    "relaciones_clave": [
+      {
+        "dimension_A": "Active Learning Modes (gen.conclusions)",
+        "dimension_B": "Learning Outcomes (gen.conclusions)",
+        "naturaleza_relacion": "association",
+        "descripcion": "La mayoría de estudios que implementan modalidades activas (PBL, CBL, laboratorios, design thinking) reportan mejoras en competencias técnicas y blandas, satisfacción y preparación profesional.",
+        "n_estudios_soporte": "Approx. 35–40",
+        "robustez": "High"
+      },
+      {
+        "dimension_A": "Active Learning Modes (gen.conclusions)",
+        "dimension_B": "Self‐report Instruments and Assessments (gen.detailed_methodology.data_collection_instruments)",
+        "naturaleza_relacion": "complementarity",
+        "descripcion": "Estudios de PBL/CBL utilizan mayoritariamente encuestas Likert y diarios de reflexión para medir percepciones de engagement y autoeficacia.",
+        "n_estudios_soporte": "Approx. 30–35",
+        "robustez": "High"
+      },
+      {
+        "dimension_A": "Educational Technologies and Frameworks (gen.conclusions)",
+        "dimension_B": "LMS Activity Logs (gen.detailed_methodology.data_collection_instruments)",
+        "naturaleza_relacion": "complementarity",
+        "descripcion": "Investigaciones sobre laboratorios remotos e IoT combinan datos de plataformas LMS con análisis descriptivo de frecuencias para rastrear uso y participación.",
+        "n_estudios_soporte": "Approx. 12–15",
+        "robustez": "Medium"
+      },
+      {
+        "dimension_A": "Mixed-methods (gen.detailed_methodology.research_approach)",
+        "dimension_B": "Mixed Qualitative-Quantitative Procedures (gen.detailed_methodology.data_analysis)",
+        "naturaleza_relacion": "cause/association",
+        "descripcion": "Los diseños mixtos secuenciales frecuentemente acoplan ANOVA y regresión para datos cuantitativos con análisis temático de entrevistas o reflexiones.",
+        "n_estudios_soporte": "Approx. 8–10",
+        "robustez": "Medium"
+      },
+      {
+        "dimension_A": "Short- and single-session interventions (gen.detailed_methodology.duration_intervention)",
+        "dimension_B": "Qualitative Feedback & Reflections (gen.detailed_methodology.data_analysis)",
+        "naturaleza_relacion": "complementarity",
+        "descripcion": "Talleres de una sesión emplean sobre todo análisis cualitativo de feedback inmediato y group discussions para capturar reacciones y aprendizajes rápidos.",
+        "n_estudios_soporte": "Approx. 8–10",
+        "robustez": "Medium"
+      },
+      {
+        "dimension_A": "Critical thinking (esp.domain_specific_concepts.key_parameters_studied)",
+        "dimension_B": "Thematic & Content Analysis (gen.detailed_methodology.data_analysis)",
+        "naturaleza_relacion": "association",
+        "descripcion": "Las habilidades críticas se evalúan usualmente mediante codificación inductiva de transcripciones y análisis de contenido de reflexiones.",
+        "n_estudios_soporte": "Approx. 10–12",
+        "robustez": "High"
+      },
+      {
+        "dimension_A": "Undergraduate engineering cohorts (gen.detailed_methodology.population_context)",
+        "dimension_B": "Convenience sampling (gen.detailed_methodology.sampling_method)",
+        "naturaleza_relacion": "association",
+        "descripcion": "La mayoría de estudios con cohortes de pregrado recurren a muestreo por conveniencia en cursos específicos, limitando diversidad y validez externa.",
+        "n_estudios_soporte": "Approx. 30–35",
+        "robustez": "High"
+      }
+    ],
+    "configuraciones_recurrentes": [
+      {
+        "descripcion": "Proyecto PBL semestral en pregrado medido con encuestas y pruebas pre-post",
+        "componentes": [
+          "Project-Based Learning",
+          "Semester-based duration",
+          "Undergraduate engineering cohorts",
+          "Surveys and Pre‐post tests",
+          "t-test / ANOVA"
+        ],
+        "estudios_ejemplo": [
+          2,
+          7,
+          14,
+          23,
+          31
+        ],
+        "frecuencia": "High"
+      },
+      {
+        "descripcion": "Intervención corta (1–2 días) de Challenge-Based Learning evaluada cualitativamente",
+        "componentes": [
+          "Short-session interventions",
+          "Challenge-Based Learning",
+          "Interviews & Focus Groups",
+          "Thematic Analysis"
+        ],
+        "estudios_ejemplo": [
+          5,
+          12,
+          28
+        ],
+        "frecuencia": "Medium"
+      },
+      {
+        "descripcion": "Uso de laboratorios remotos con LMS logs y análisis descriptivo para seguimiento de actividad",
+        "componentes": [
+          "Technology-Enabled Simulation and Laboratories",
+          "Behavioral and System‐Generated Data",
+          "Descriptive Statistics",
+          "Mixed-methods integration"
+        ],
+        "estudios_ejemplo": [
+          9,
+          16,
+          27,
+          35
+        ],
+        "frecuencia": "Medium"
+      }
+    ],
+    "configuraciones_problematicas": [
+      {
+        "descripcion": "PBL sin grupo de control ni medida de línea base",
+        "componentes": [
+          "Project-Based Learning",
+          "Missing sample size information",
+          "Lack of control or baseline measures"
+        ],
+        "estudios_ejemplo": [
+          8,
+          15,
+          32
+        ],
+        "severidad": "High"
+      },
+      {
+        "descripcion": "Alta dependencia de autoinformes para medir habilidades técnicas",
+        "componentes": [
+          "Technical skills",
+          "Self‐report Instruments",
+          "Self-reported measures"
+        ],
+        "estudios_ejemplo": [
+          11,
+          19,
+          24,
+          33
+        ],
+        "severidad": "Medium"
+      }
+    ],
+    "ejes_analiticos_emergentes": [
+      {
+        "eje": "Modalidad de aprendizaje x Tipo de medición",
+        "justificacion": "Cruza métodos activos (PBL/CBL/labs) con instrumentos (encuestas, logs, artefactos) para explorar matices en engagement vs. desempeño académico.",
+        "cobertura_estimada": "60%",
+        "potencial_objetivo": "Comparar eficacia de PBL vs. CBL usando encuestas de autoeficacia y logs de plataforma en un diseño pre-post con grupo control."
+      },
+      {
+        "eje": "Duración de la intervención x Sostenibilidad de resultados",
+        "justificacion": "Conectar duraciones (corto, semestre, año) con evaluaciones longitudinales (hasta ahora escasas) para medir la persistencia de competencias desarrolladas.",
+        "cobertura_estimada": "10%",
+        "potencial_objetivo": "Evaluar retención de habilidades técnicas y blandas 6 meses tras intervención semestral de PBL en cohortes de ingeniería."
+      },
+      {
+        "eje": "Contexto poblacional x Transferibilidad del método",
+        "justificacion": "Relaciona tipos de cohortes (pregrado, posgrado, mixtas) con recomendaciones de escalabilidad para identificar barreras y facilitadores contextuales.",
+        "cobertura_estimada": "25%",
+        "potencial_objetivo": "Investigar cómo varía la efectividad de un programa híbrido de Design Thinking en estudiantes de primer año vs. estudiantes de maestría."
+      },
+      {
+        "eje": "Herramienta tecnológica x Análisis de datos",
+        "justificacion": "Explora la alineación entre tecnologías usadas (laboratorios remotos, simuladores) y técnicas analíticas (estadística paramétrica, análisis de clusters) para optimizar insights.",
+        "cobertura_estimada": "15%",
+        "potencial_objetivo": "Determinar la relación entre patrones de uso de laboratorios remotos y mejora en desempeño medido por cluster analysis y regresiones múltiples."
+      }
+    ],
+    "recomendacion_objetivos": "Organizar los objetivos específicos en torno a los ejes emergentes: 1) Comparar modalidades activas (PBL vs. CBL) según tipo de medición (autoinforme vs. logs). 2) Analizar la sostenibilidad de competencias en distintos horizontes temporales (corto vs. largo plazo). 3) Evaluar la transferibilidad de métodos activos entre niveles educativos (pregrado vs. posgrado). 4) Optimizar la integración tecnología–análisis mediante estudios que conecten métricas de uso con resultados de aprendizaje cuantitativos y cualitativos."
+  }

@@ -1,0 +1,197 @@
+author_year,education_level,academic_year,discipline,country,sample_n,sample_category,single_institution_concern,sample_size_concern,generalizability_concern,longitudinal_needed
+(Ramesh Kurbet; Shivpras-2024),undergraduate,"1st year, Final year",Engineering (General),India,5.0,Small (n<30),True,True,True,True
+"(Medvedeva, O.-2023)",undergraduate,2nd year,Engineering (General),Russia,26.0,Small (n<30),True,False,True,True
+"(Teixeira, S.; Carvalho,-2023)",undergraduate,Not specified,Industrial Engineering,Portugal,12.0,Small (n<30),True,False,True,True
+"(Marasco, E.; Moussavi, -2022)",graduate,Not specified,Software Engineering,Canada,57.0,Medium (30-99),True,False,True,False
+(Md Tanvir Ahad; Wei Sun-2022),undergraduate,Not specified,"Mechanical Engineering, Aerospace Engineering",USA,36.0,Medium (30-99),True,False,True,False
+"(Faiez Alani; Alani, F.;-2024)",mixed,3rd year,Biotechnology,Not specified,120.0,Large (100-199),True,False,True,True
+(Dr. Jorge Membrillo-Her-2025),undergraduate,Not specified,Biomedical Engineering,Mexico,,Very large (n>=200),True,False,True,True
+"(Benis, A.; M.B.; G.B.; -2024)",undergraduate,Not specified,Industrial Engineering,Not specified,12.0,Small (n<30),True,True,True,True
+"(Fortoul-Diaz, J.A.; Per-2021)",not_specified,Not specified,"Industrial Engineering, Automotive Engineering, Mechatronics",Mexico,112.0,Large (100-199),True,False,True,True
+(Zulwisli; Ika Puspa Yul-2022),undergraduate,Not specified,Electronic Engineering,Indonesia,,Very large (n>=200),True,False,True,True
+"(Fernandez-Ibanez, M.I.;-2022)",undergraduate,1st year,Engineering (General),Spain,56.0,Medium (30-99),True,False,True,True
+(Anil Kumar; Pallavi Ast-2022),undergraduate,Not specified,"Electrical Engineering, Electronic Engineering",India,9.0,Small (n<30),False,True,True,True
+"(Atuonwu, J.C.; J.C. Atu-2025)",undergraduate,"2nd year, Level 5 (2nd year)",Integrated Engineering,UK,,Very large (n>=200),True,False,True,True
+(Awwad; Not mentioned; A-2025),undergraduate,Not specified,"Electrical Engineering, Electronic Engineering",UAE,100.0,Large (100-199),True,True,True,True
+(Vinícius Francis Braga -2021),not_specified,Not specified,Civil Engineering,Brazil,,Very large (n>=200),True,False,True,True
+"(Balder, J.; Stark, R.-2024)",graduate,Not specified,"Industrial Engineering, Information Technology",Germany,44.0,Medium (30-99),True,False,True,True
+(César Baluarte-Araya; O-2022),undergraduate,Not specified,Systems Engineering,Peru,35.0,Medium (30-99),True,False,True,True
+"(Calderón, A.; Marcelo W-2022)",undergraduate,Not specified,Software Engineering,Brazil,80.0,Medium (30-99),True,False,True,True
+(S Beknazarova; Not ment-2021),undergraduate,4th year,Engineering (General),Russia,126.0,Large (100-199),True,False,True,True
+(Natalia Paredes-Acuña; -2023),mixed,Not specified,Engineering (General),Not specified,19.0,Small (n<30),True,False,True,False
+(Joaquim Blesa; Pere Pon-2022),undergraduate,Not specified,Engineering (General),Not specified,,Very large (n>=200),True,False,True,False
+(Karolina Doulougeri; Do-2021),undergraduate,1st year,Engineering (General),Not specified,183.0,Large (100-199),True,False,True,True
+"(Bill, V.; Castroverde, -2023)",undergraduate,1st year,Engineering (General),Not specified,300.0,Very large (n>=200),True,False,True,True
+"(Bill, V.; Abuelgasim, S-2023)",undergraduate,1st year,Engineering (General),Not specified,300.0,Very large (n>=200),True,False,True,True
+(Not mentioned; Kingsley-2022),not_specified,Not specified,Engineering (General),Not specified,5.0,Small (n<30),True,True,True,False
+(T. T. Hang Bui; Minh Tr-2021),undergraduate,Not specified,Mechanical Engineering,Not specified,99.0,Medium (30-99),True,True,True,True
+"(Bui, H.T.T.; Kaur, A.; -2025)",undergraduate,Not specified,Engineering (General),Not specified,119.0,Large (100-199),True,True,True,True
+"(Cortés, F.H.; Galas, G.-2024)",not_specified,Not specified,"Civil Engineering, Industrial Engineering",Not specified,164.0,Large (100-199),True,False,True,True
+"(Guzmán, M.; Haass, R.; -2024)",not_specified,Not specified,"Civil Engineering, Industrial Engineering",Not specified,164.0,Large (100-199),True,False,True,True
+"(Campos, E.; Zavala, G.;-2021)",undergraduate,Not specified,Engineering (General),Not specified,649.0,Very large (n>=200),False,False,True,True
+"(Campos, E.; Zavala, G.;-2023)",undergraduate,1st year,Engineering (General),Not specified,533.0,Very large (n>=200),True,False,True,True
+(Fernando Ruíz-Doydudgr;-2021),undergraduate,Not specified,Engineering (General),Mexico,248.0,Very large (n>=200),True,False,True,True
+(Cristina S. Rodrigues; -2024),undergraduate,Not specified,Industrial Engineering,Portugal,,Very large (n>=200),True,False,True,True
+(Cristian Castro-Vargas;-2024),not_specified,Not specified,Engineering (General),Peru,97.0,Medium (30-99),True,False,True,True
+"(Ceh-Varela, E.; Canto-B-2023)",undergraduate,Not specified,Software Engineering,Not specified,26.0,Small (n<30),True,False,True,True
+(Ramon Bragós; Lotta Has-2022),not_specified,Not specified,Engineering (General),Not specified,77.0,Medium (30-99),True,False,True,True
+"(Chen, D.A.; D.A.C.; J.A-2020)",undergraduate,2nd year,Engineering (General),Not specified,62.0,Medium (30-99),True,False,True,True
+"(Wang, L.Y.; Cheng, S.-P-2023)",undergraduate,Not specified,Biomedical Engineering,Not specified,33.0,Medium (30-99),True,False,True,True
+"(Trudeau, J.; Corliss, D-2024)",undergraduate,2nd year,Engineering (General),Canada,50.0,Medium (30-99),True,True,True,True
+"(Chisholm, K.D.; Ruzycki-2023)",not_specified,Not specified,Engineering (General),Not specified,110.0,Large (100-199),False,False,True,True
+"(Bruschi, B.; Sacchet, M-2021)",not_specified,Not specified,Engineering (General),Not specified,,Very large (n>=200),True,True,True,True
+"(Reyes, J.; Sanhueza, I.-2024)",undergraduate,Not specified,"Civil Engineering, Industrial Engineering",Not specified,120.0,Large (100-199),True,False,True,True
+(Thelma E. Colanzi; Thel-2023),mixed,Not specified,Software Engineering,Brazil,21.0,Small (n<30),True,False,True,True
+"(Serraino, F.; Panelli, -2021)",mixed,Not specified,Engineering (General),Not specified,127.0,Large (100-199),True,False,True,True
+(Sridhar Condoor; Not me-2023),undergraduate,1st year,Mechanical Engineering,Not specified,,Very large (n>=200),True,False,True,False
+"(Bowe, B.; Chance, S.; N-2023)",not_specified,Not specified,Engineering (General),Not specified,22.0,Small (n<30),True,False,True,False
+"(Bowe, B.; Chance, S.; C-2024)",undergraduate,Not specified,Engineering (General),Not specified,22.0,Small (n<30),True,True,True,True
+(Bettina Dahl; Annette G-2022),undergraduate,Not specified,"Mechanical Engineering, Biotechnology",Not specified,21.0,Small (n<30),True,False,True,True
+(Samiran Das; Jolly Atit-2024),undergraduate,Not specified,Civil Engineering,Not specified,100.0,Large (100-199),True,False,True,False
+"(Meza-Rodriguez, M.; Cha-2024)",undergraduate,Not specified,Biomedical Engineering,Peru,118.0,Large (100-199),True,False,True,True
+"(Derikvand, M.-2025)",graduate,Not specified,Civil Engineering,Not specified,,Very large (n>=200),False,False,False,False
+"(González Peña, O.I.; O.-2021)",undergraduate,Not specified,"Biomedical Engineering, Mechatronics, Systems Engineering",Not specified,116.0,Large (100-199),True,False,True,True
+(Hilary Price; Lyndon Bu-2024),graduate,Not specified,Engineering (General),Not specified,,Very large (n>=200),True,False,True,True
+"(Hawari, A.; Ayari, M.A.-2022)",not_specified,Not specified,Civil Engineering,Not specified,39.0,Medium (30-99),True,True,True,True
+(Juan-Gabino Diaz-Martin-2025),undergraduate,Not specified,Mechatronics,Mexico,,Very large (n>=200),False,False,False,False
+"(Egarievwe, S. U.-2021)",undergraduate,Not specified,Engineering (General),Not specified,,Very large (n>=200),False,False,True,False
+(Emmanuella Ejichukwu; D-2024),undergraduate,Not specified,Engineering (General),Not specified,25.0,Small (n<30),True,True,True,True
+"(Engelhardt, F.; Büsing,-2023)",undergraduate,Not specified,Computer Engineering,Spain,12.0,Small (n<30),False,True,True,False
+(Arturo Vargas-Olivares;-2023),undergraduate,Not specified,Engineering (General),Mexico,197.0,Large (100-199),True,False,True,True
+"(Schiraldi, M.M.; Not me-2024)",not_specified,Not specified,Engineering (General),Not specified,86.0,Medium (30-99),True,False,True,True
+(Dr. Alejandra J. Magana-2024),undergraduate,1st year,Engineering (General),USA,50.0,Medium (30-99),True,False,True,True
+"(Grewal, A.; Thompson, M-2023)",undergraduate,1st year,Engineering (General),UK,40.0,Medium (30-99),True,True,True,False
+(F. Baker; Not mentioned-2024),not_specified,Not specified,Engineering (General),Not specified,15.0,Small (n<30),True,False,True,True
+"(Félix-Herrán, L.C.; Ben-2022)",undergraduate,Not specified,"Electronic Engineering, Computer Engineering, Mechatronics, Systems Engineering",Mexico,16.0,Small (n<30),True,True,True,True
+"(Aguilar-Aleman, J.P.; C-2024)",undergraduate,Not specified,Biotechnology,Mexico,14.0,Small (n<30),True,True,True,False
+"(Gero, A.; Krumholtz, N.-2023)",undergraduate,1st year,Engineering (General),USA,5.0,Small (n<30),True,True,True,True
+(Dolors Gil-Doménech; Ja-2024),undergraduate,Not specified,Engineering (General),Not specified,56.0,Medium (30-99),True,True,True,False
+"(Goncher-Sevilla, A.; Li-2024)",undergraduate,1st year,Engineering (General),Not specified,21.0,Small (n<30),True,True,True,False
+"(Gong, X.; Not mentioned-2022)",not_specified,Not specified,Engineering (General),Not specified,37.0,Medium (30-99),False,False,True,False
+"(Vicente, M.A.; Mínguez,-2022)",undergraduate,Not specified,Civil Engineering,Spain,16.0,Small (n<30),True,True,True,True
+"(González‐Cortés, J.J.; -2024)",undergraduate,Not specified,Engineering (General),Not specified,441.0,Very large (n>=200),True,False,True,True
+"(Alberdi, E.; Tugce Akya-2020)",undergraduate,Not specified,Engineering (General),Spain,250.0,Very large (n>=200),True,False,True,True
+(Paulauskaitė-Taraseviči-2021),graduate,Not specified,Engineering (General),Not specified,30.0,Medium (30-99),True,False,True,True
+"(Jiang, D.; Du, X.; Guer-2024)",undergraduate,1st year,Engineering (General),Spain,24.0,Small (n<30),True,True,True,False
+(V.T.H.; Y.G.; J.M.L.; H-2024),undergraduate,Not specified,Mechanical Engineering,Not specified,40.0,Medium (30-99),True,False,True,True
+"(Lesseig, K.; Zhao, X.; -2024)",undergraduate,Not specified,Mechanical Engineering,Not specified,19.0,Small (n<30),True,False,True,False
+"(Gutierrez-Berraondo, J.-2025)",undergraduate,Not specified,Engineering (General),Spain,16.0,Small (n<30),True,False,True,True
+"(Molina, A.; López-Aguil-2021)",undergraduate,Not specified,Industrial Engineering,Mexico,120.0,Large (100-199),True,False,True,True
+"(Hagedorn, L.; Stark, R.-2023)",undergraduate,Not specified,"Industrial Engineering, Information Technology",Germany,54.0,Medium (30-99),True,False,True,True
+"(Harvey Jr., P. S.; Hibb-2022)",undergraduate,Not specified,Civil Engineering,USA,4.0,Small (n<30),True,True,True,True
+(Lilik Anifah; Fendi Ach-2022),undergraduate,Final year,Electrical Engineering,Indonesia,302.0,Very large (n>=200),False,False,True,False
+"(Elsaadany, M.; Hedgecoc-2022)",undergraduate,Not specified,Biomedical Engineering,Not specified,46.0,Medium (30-99),True,True,True,True
+(Sri Amnah; S. Amnah; S.-2022),not_specified,Not specified,Engineering (General),Indonesia,103.0,Large (100-199),True,False,True,True
+"(Not mentioned; Hsu, Y.--2021)",undergraduate,Not specified,Mechanical Engineering,Not specified,58.0,Medium (30-99),True,False,True,True
+"(Tsai, T.-H.; Tsai, M.; -2022)",undergraduate,Not specified,Engineering (General),Not specified,30.0,Medium (30-99),False,True,True,False
+"(Huang, Y.; Kougianos, E-2021)",undergraduate,Not specified,"Electrical Engineering, Civil Engineering",Not specified,35.0,Medium (30-99),True,False,True,True
+"(Rodríguez-Rosales, A.; -2024)",undergraduate,Not specified,Engineering (General),Mexico,4226.0,Very large (n>=200),True,False,True,True
+(Vijayalakshmi M; Nandis-2024),undergraduate,1st year,Engineering (General),India,6.0,Small (n<30),True,False,True,False
+(Antonio Ifurong; Nizar -2024),undergraduate,Not specified,Electrical Engineering,Not specified,,Very large (n>=200),True,False,True,True
+(Olugbenro Ogunrinde; Dr-2024),undergraduate,Not specified,Computer Engineering,Spain,120.0,Large (100-199),False,False,False,False
+"(Jalali, Y.; Capdevila, -2023)",mixed,Not specified,Engineering (General),Not specified,30.0,Medium (30-99),True,False,True,False
+"(Jeunnette, M.; del Rey -2023)",undergraduate,1st year,Engineering (General),Not specified,500.0,Very large (n>=200),True,False,True,False
+"(Chen, Juebei; Ranito, J-2024)",undergraduate,Not specified,Engineering (General),Not specified,13.0,Small (n<30),False,True,True,False
+"(Jiang, D.; Dahl, B.; Bø-2021)",mixed,1st year,Engineering (General),Not specified,30.0,Medium (30-99),False,True,True,False
+"(Jiang, C.; Chengjun Jia-2021)",undergraduate,Not specified,Engineering (General),Not specified,63.0,Medium (30-99),True,False,True,True
+"(Eoin O'Connell, Ph.D; M-2024)",undergraduate,Not specified,Engineering (General),Not specified,,Very large (n>=200),False,False,True,True
+(B. Connaher; Rick Todd -2022),undergraduate,Not specified,Electrical Engineering,USA,2.0,Small (n<30),True,False,True,True
+(Eduardo Daniel Juarez; -2022),not_specified,Not specified,Engineering (General),Mexico,15.0,Small (n<30),False,True,True,True
+"(AlZoubi, D.; Karabulut--2021)",not_specified,Not specified,Engineering (General),Not specified,53.0,Medium (30-99),True,False,True,False
+"(E. Karan; Karan, E.; L.-2022)",undergraduate,Not specified,Engineering (General),Not specified,26.0,Small (n<30),True,True,True,True
+"(McCrum, Daniel; Keenaha-2020)",undergraduate,Not specified,Engineering (General),Not specified,120.0,Large (100-199),True,False,True,False
+"(Kekkonen, Mira; Isoherr-2021)",undergraduate,Not specified,Mechanical Engineering,Not specified,,Very large (n>=200),True,False,True,True
+"(Borrajo, R.; Keprate, A-2023)",undergraduate,1st year,Mechanical Engineering,Not specified,100.0,Large (100-199),True,False,True,False
+"(Kessing, D.; Löwer, M.-2024)",undergraduate,Not specified,Engineering (General),Not specified,,Very large (n>=200),False,True,False,False
+"(Biswas, M. R.; Khanal, -2024)",mixed,Not specified,Mechanical Engineering,Not specified,112.0,Large (100-199),True,False,True,True
+"(Kirjavainen, S.; Celik,-2023)",graduate,Not specified,Engineering (General),Not specified,59.0,Medium (30-99),False,False,True,False
+(G. Ayorkor Korsah; Nath-2025),not_specified,Not specified,Engineering (General),Not specified,850.0,Very large (n>=200),False,False,True,True
+(Not mentioned; Kraśniew-2025),undergraduate,Not specified,"Electronic Engineering, Information Technology",Not specified,,Very large (n>=200),True,False,True,True
+(Shreeshail M. L.; Sures-2021),undergraduate,1st year,Engineering (General),India,,Very large (n>=200),True,False,True,False
+(Lisa Brodie; Venkat Bak-2021),mixed,Not specified,"Mechanical Engineering, Automotive Engineering",Not specified,,Very large (n>=200),True,False,True,True
+(Mark Weichold; Sunay Pa-2021),undergraduate,Not specified,Engineering (General),Not specified,16.0,Small (n<30),True,True,True,True
+"(Mojika, M.; Arrambide-L-2023)",undergraduate,Not specified,Engineering (General),Mexico,1.0,Small (n<30),True,False,True,True
+"(Barnard, W.M.; Larson, -2021)",undergraduate,Not specified,Engineering (General),Not specified,122.0,Large (100-199),True,False,True,True
+"(Lavi, R.; Bertel, L.B.;-2024)",undergraduate,1st year,Engineering (General),Not specified,123.0,Large (100-199),True,False,True,True
+(I. Lazar; Laurent LIOTE-2023),undergraduate,Not specified,Engineering (General),Not specified,,Very large (n>=200),False,False,True,True
+"(Ng, D.T.K.; C.-Y.T.; D.-2024)",undergraduate,1st year,Systems Engineering,Not specified,32.0,Medium (30-99),True,False,True,True
+"(Ng, D.T.K.; C.-Y.T.; D.-2024)",undergraduate,1st year,Systems Engineering,Not specified,32.0,Medium (30-99),True,False,True,True
+"(Ng, D.T.K.; C.-Y.T.; D.-2024)",undergraduate,1st year,Systems Engineering,Not specified,32.0,Medium (30-99),True,False,True,True
+"(Ng, D.T.K.; C.-Y.T.; D.-2024)",undergraduate,1st year,Systems Engineering,Not specified,32.0,Medium (30-99),True,False,True,True
+"(Mendoza, J. A.; Goncher-2023)",undergraduate,Not specified,Engineering (General),Not specified,23.0,Small (n<30),True,False,True,True
+"(Morgan, J. R.; E. D. Li-2021)",undergraduate,Not specified,Civil Engineering,Not specified,,Very large (n>=200),False,False,True,True
+"(Zeng, S.; Garcia, J.; P-2025)",mixed,Not specified,"Mechanical Engineering, Industrial Engineering, Aerospace Engineering, Mechatronics, Systems Engineering",Spain,40.0,Medium (30-99),True,True,True,True
+(Khoo Eng Tat; Edwin Koh-2021),undergraduate,Not specified,Engineering (General),Not specified,150.0,Large (100-199),False,False,True,False
+"(Dincă, M.; Fyhn, H.; Rø-2023)",not_specified,Not specified,Engineering (General),Not specified,24.0,Small (n<30),True,False,True,True
+(Albi Mujica-Cervantes; -2025),not_specified,Not specified,Civil Engineering,Not specified,,Very large (n>=200),False,False,True,True
+"(van der Veen, J.; Not m-2023)",not_specified,Not specified,Engineering (General),Not specified,,Very large (n>=200),True,False,True,False
+"(ˇCyvien˙e, J.; Iljinas,-2024)",undergraduate,1st year,Engineering (General),Not specified,460.0,Very large (n>=200),True,False,True,True
+"(Larrinaga, F.; Valencia-2025)",undergraduate,Not specified,Computer Engineering,Spain,24.0,Small (n<30),True,False,True,True
+"(Marsico, S.; Oliveira, -2024)",undergraduate,Not specified,Engineering (General),Not specified,,Very large (n>=200),True,False,True,False
+(Santosh Madeva Naik; No-2023),undergraduate,Not specified,Engineering (General),India,255.0,Very large (n>=200),True,False,True,True
+(M. J. Ramírez-Cadena; C-2023),undergraduate,Not specified,Engineering (General),Mexico,,Very large (n>=200),False,False,True,True
+"(Van den Beemt, A.; Bots-2024)",undergraduate,Not specified,Mechanical Engineering,Not specified,12.0,Small (n<30),True,False,True,True
+"(Yang, Y. T. C.; Bayram--2024)",undergraduate,2nd year,Mechanical Engineering,Not specified,30.0,Medium (30-99),True,True,True,True
+"(Mielikäinen, J.; Viippo-2024)",undergraduate,3rd year,Engineering (General),Not specified,56.0,Medium (30-99),True,False,True,False
+"(Mielikäinen, T.; Maisa -2023)",undergraduate,3rd year,Engineering (General),Not specified,79.0,Medium (30-99),True,True,True,True
+"(Shimabuku Ysa, R.A.; Mi-2024)",undergraduate,Not specified,"Electrical Engineering, Mechanical Engineering",Peru,31.0,Medium (30-99),True,False,True,True
+"(Furukawa, K.; Hazeyama,-2022)",undergraduate,3rd year,Engineering (General),Not specified,9.0,Small (n<30),True,True,True,True
+"(Moore Jr., C. A.; Shih,-2023)",not_specified,Not specified,Aerospace Engineering,Not specified,,Very large (n>=200),False,False,True,True
+"(Li, B.; Bing Li; Susan -2024)",undergraduate,4th year,"Mechanical Engineering, Mechatronics",Not specified,100.0,Large (100-199),True,False,True,True
+"(Ney, K.; Stratman, E.; -2022)",undergraduate,Not specified,Computer Engineering,Spain,112.0,Large (100-199),True,False,True,True
+(P. Chemweno; W. van Men-2024),graduate,Not specified,"Mechanical Engineering, Civil Engineering, Industrial Engineering",Not specified,23.0,Small (n<30),True,True,True,True
+(Carla Kornelia Smink; A-2024),not_specified,Not specified,Engineering (General),Not specified,40.0,Medium (30-99),False,False,True,True
+(Anette HEIMDAL; Not men-2022),undergraduate,Not specified,Engineering (General),Not specified,400.0,Very large (n>=200),True,False,True,False
+"(O'Connor, S.; Power, J.-2022)",undergraduate,1st year,Engineering (General),Not specified,,Very large (n>=200),False,False,False,True
+"(Oanh, D. T. K.; Dang, T-2025)",undergraduate,2nd year,Engineering (General),Not specified,47.0,Medium (30-99),True,True,True,True
+(Lilian Ocares-Cunyarach-2022),undergraduate,1st year,Computer Engineering,Peru,,Very large (n>=200),True,False,True,True
+"(Ferguson, S.M.; Schrewe-2023)",undergraduate,Not specified,Computer Engineering,Spain,120.0,Large (100-199),True,False,True,False
+"(Cardoso, E. L.; Leandro-2021)",graduate,Not specified,Engineering (General),Portugal,134.0,Large (100-199),True,False,True,True
+"(Oller, E.; Peña, M.; Ol-2024)",undergraduate,Not specified,Civil Engineering,Not specified,132.0,Large (100-199),True,True,True,True
+"(Jimenez, C. A.; Ormeño--2024)",not_specified,Not specified,Civil Engineering,Not specified,16.0,Small (n<30),True,False,True,True
+"(Ortiz, A.; Ana Paulina -2024)",undergraduate,Not specified,Civil Engineering,Not specified,125.0,Large (100-199),True,False,True,True
+"(R.M.-S.; Ota, E.; E.O.;-2022)",undergraduate,Not specified,Engineering (General),Not specified,185.0,Large (100-199),True,False,True,True
+"(Power, J.; O'Connor, S.-2024)",undergraduate,1st year,Engineering (General),Not specified,170.0,Large (100-199),True,False,True,True
+(Colin Milligan; Prekert-2025),undergraduate,4th year,Engineering (General),Not specified,200.0,Very large (n>=200),True,False,True,True
+"(Marquez, R.; Patete, A.-2022)",undergraduate,Not specified,Systems Engineering,Not specified,,Very large (n>=200),True,False,True,True
+"(Oliveira Lucas, C.; Not-2022)",undergraduate,Not specified,Engineering (General),Portugal,84.0,Medium (30-99),True,False,True,True
+"(Hurtado-Londoño, J.A.; -2022)",undergraduate,Not specified,Electronic Engineering,Not specified,323.0,Very large (n>=200),True,False,True,True
+"(Quilligan, M.; Horan, W-2024)",undergraduate,Not specified,Civil Engineering,Not specified,56.0,Medium (30-99),False,False,True,False
+(Eines Monica Elsa; Quir-2023),not_specified,Not specified,Engineering (General),Not specified,,Very large (n>=200),False,False,False,False
+(J. Herrera Herbert; J. -2022),mixed,Not specified,Civil Engineering,Not specified,,Very large (n>=200),True,False,True,True
+(Dr. Sheetal Rathi; Dr. -2023),mixed,Not specified,Engineering (General),Not specified,,Very large (n>=200),False,False,False,False
+"(Ravi, M.; Not mentioned-2025)",undergraduate,1st year,Engineering (General),UK,32.0,Medium (30-99),True,True,True,True
+(Dr. Harish Pulluri; Dr.-2025),undergraduate,Not specified,Electronic Engineering,India,75.0,Medium (30-99),True,False,True,True
+(Luis Neri; Víctor Roble-2022),undergraduate,Not specified,Engineering (General),Mexico,390.0,Very large (n>=200),True,False,True,True
+(R. M. G. García-Castelá-2025),undergraduate,Not specified,Engineering (General),Mexico,1705.0,Very large (n>=200),True,False,True,True
+(R. M. G. García-Castelá-2025),undergraduate,Not specified,Engineering (General),Mexico,1705.0,Very large (n>=200),True,False,True,True
+(R. M. G. García-Castelá-2025),undergraduate,Not specified,Engineering (General),Mexico,1705.0,Very large (n>=200),True,False,True,True
+(R. M. G. García-Castelá-2025),undergraduate,Not specified,Engineering (General),Mexico,1705.0,Very large (n>=200),True,False,True,True
+(Pedro Rafael Fernandez -2024),mixed,Not specified,Industrial Engineering,Spain,,Very large (n>=200),True,False,True,True
+(Luis Aaron Ramirez-Robl-2022),undergraduate,Not specified,Industrial Engineering,Mexico,88.0,Medium (30-99),False,False,True,True
+(Dr. Ashwini B; Dr. Arav-2024),undergraduate,Not specified,Computer Engineering,India,407.0,Very large (n>=200),True,False,True,True
+"(Salti, H.; El-Kanj, H.;-2023)",undergraduate,Not specified,"Electrical Engineering, Electronic Engineering",Not specified,37.0,Medium (30-99),True,False,True,True
+(Molly H. Goldstein; Tra-2024),not_specified,Not specified,Engineering (General),USA,105.0,Large (100-199),True,True,True,True
+"(Semenova, N.; Not menti-2021)",undergraduate,Not specified,Civil Engineering,Russia,,Very large (n>=200),True,False,True,True
+"(Shekh-Abed, A.; Barakat-2024)",not_specified,Not specified,Engineering (General),Not specified,92.0,Medium (30-99),True,False,True,True
+"(Alves, A. C.; Moreira, -2023)",undergraduate,"1st year, 3rd year",Industrial Engineering,Not specified,183.0,Large (100-199),False,False,True,True
+(C. Sivapragasam; R. Raj-2021),undergraduate,Not specified,Engineering (General),India,61.0,Medium (30-99),True,False,True,True
+"(Sundaram, R.; Not menti-2023)",undergraduate,Not specified,Electrical Engineering,Not specified,120.0,Large (100-199),True,True,True,True
+"(A.K.; I.V.; Szilágyi, S-2024)",undergraduate,1st year,Computer Engineering,Not specified,98.0,Medium (30-99),True,True,True,True
+(Lamis F. Al-Qora‟n; Al--2021),undergraduate,Not specified,Software Engineering,Not specified,34.0,Medium (30-99),True,True,True,True
+(Phan Thị Ngọc Lệ-2023),undergraduate,Not specified,Engineering (General),Not specified,45.0,Medium (30-99),True,False,True,True
+(F. Trigos; F. Tamayo-En-2022),undergraduate,Not specified,Engineering (General),Not specified,,Very large (n>=200),True,False,True,True
+"(Junnonen, J.-M.; Junnon-2024)",graduate,Not specified,Civil Engineering,Not specified,30.0,Medium (30-99),True,False,True,True
+(Abdellatif Abdelgaied; -2024),undergraduate,2nd year,Engineering (General),UK,31.0,Medium (30-99),True,True,True,True
+"(van Erp, T.; Not mentio-2023)",graduate,Not specified,Engineering (General),Not specified,7.0,Small (n<30),False,False,False,False
+"(Vielma-Puente, J.E.; Ga-2024)",not_specified,Not specified,Engineering (General),Not specified,64.0,Medium (30-99),True,False,True,True
+"(Lemke, C.; Leicht-Schol-2024)",graduate,Not specified,"Civil Engineering, Industrial Engineering, Systems Engineering",Not specified,21.0,Small (n<30),True,True,True,True
+"(Yang, H.; Not mentioned-2021)",undergraduate,Not specified,Engineering (General),Not specified,34.0,Medium (30-99),True,True,True,True
+(So Yoon Yoon; Mark T. H-2021),undergraduate,Not specified,Engineering (General),USA,1.0,Small (n<30),True,False,True,True
+"(Zavala, G.; Campos, E.;-2021)",undergraduate,1st year,Engineering (General),Not specified,1.0,Small (n<30),True,False,True,True
+"(H.Y.; Li, S.; F.Z.; Zha-2024)",undergraduate,Not specified,Engineering (General),Not specified,4.0,Small (n<30),True,True,True,True
+"(Chen, P.-S.; Po-Sheng C-2021)",undergraduate,1st year,Engineering (General),Not specified,40.0,Medium (30-99),True,True,True,True
+"(Zhuang, T.; Tao, Z.; Te-2024)",not_specified,Not specified,Engineering (General),Not specified,10.0,Small (n<30),False,False,True,True
+(Isabel Eguia; María Jos-2021),undergraduate,Not specified,Civil Engineering,Not specified,37.0,Medium (30-99),False,False,True,True
+"(Murzi, A.; James C. Dav-2024)",undergraduate,1st year,Engineering (General),USA,47.0,Medium (30-99),True,False,True,True
+(Not mentioned; Olha Sto-2025),undergraduate,3rd year,Computer Engineering,Not specified,24.0,Small (n<30),True,True,True,True

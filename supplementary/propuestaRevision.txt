@@ -1,0 +1,153 @@
+Propuesta de Revisión Sistemática
+
+Tema: Metodologías basadas en proyectos, problemas, casos, desafíos y enfoques asociados (complex problem solving, transdisciplinariedad, systems thinking, design thinking) en educación superior en ingeniería/STEM.
+
+Contexto
+
+En las últimas décadas, la educación superior en ingeniería y, de forma más amplia, la educación STEM, ha transitado desde modelos centrados en la exposición magistral hacia enfoques de aprendizaje activo orientados al desarrollo de competencias para la resolución de problemas complejos del mundo real. Entre los enfoques más reportados se encuentran el project-based learning, el problem-based learning, el case-based learning y el challenge-based learning, así como marcos conceptuales vinculados al complex problem solving, el aprendizaje transdisciplinar, el systems thinking y el design thinking.
+
+En los programas de ingeniería, estas metodologías se implementan en asignaturas específicas, proyectos integradores, cursos capstone, programas interdisciplinarios e iniciativas de innovación educativa. Los estudios empíricos reportan efectos en el rendimiento académico, el desarrollo de competencias técnicas y transversales (pensamiento crítico, trabajo en equipo, creatividad, comunicación), la motivación y el compromiso del estudiantado, así como en la capacidad para abordar problemas abiertos y contextuales.
+
+Sin embargo, la evidencia disponible es heterogénea en términos de diseño metodológico, contextos institucionales, disciplinas de ingeniería (civil, eléctrica, mecánica, informática, mecatrónica, etc.), tipos de intervención (proyectos individuales, colaborativos, interdisciplinarios o transdisciplinarios) y estrategias de evaluación. Esta dispersión dificulta obtener una visión integrada sobre qué enfoques, bajo qué condiciones y con qué características de diseño, generan resultados más consistentes en la formación en ingeniería/STEM.
+
+Ante ello, resulta pertinente una revisión sistemática que mapee y analice de manera rigurosa los estudios empíricos que implementan estas metodologías en educación superior en ingeniería/STEM, permitiendo identificar patrones de diseño, resultados de aprendizaje, desafíos de implementación y vacíos de investigación.
+
+Pregunta de investigación (PICO)
+
+P (Población/Problema):
+Estudiantes, cursos, asignaturas, proyectos integradores, programas o experiencias formativas en educación superior en ingeniería o educación STEM, desarrolladas en instituciones de educación superior / universidad / educación terciaria, tanto en pregrado como en posgrado.
+
+I (Intervención):
+Implementación de metodologías y enfoques tales como:
+
+Project-based learning (project based learning, PjBL),
+
+Problem-based learning (PBL),
+
+Case-based learning,
+
+Challenge-based learning,
+
+Enfoques de complex problem solving,
+
+Aprendizaje transdisciplinar,
+
+Systems thinking,
+
+Design thinking,
+
+aplicados en el diseño e implementación de experiencias formativas (asignaturas, módulos, proyectos de curso, proyectos capstone, proyectos interdisciplinarios o transdisciplinarios) dentro de programas de ingeniería/STEM.
+
+C (Comparación):
+
+Modelos de enseñanza tradicionales (clase magistral predominante, laboratorios altamente guiados, evaluación basada principalmente en exámenes escritos), y/o
+
+Otras metodologías activas (por ejemplo, aprendizaje cooperativo, flipped classroom, aprendizaje basado en investigación u otros enfoques comparables), siempre que el estudio establezca explícita o implícitamente una comparación en términos de resultados de aprendizaje o percepciones.
+
+O (Resultado):
+Resultados relacionados con el aprendizaje y la formación del estudiantado en ingeniería/STEM, tales como:
+
+Desempeño académico (notas, tasas de aprobación, logro de resultados de aprendizaje o competencias específicas).
+
+Desarrollo de competencias transversales (trabajo en equipo, comunicación, liderazgo, creatividad, pensamiento crítico, resolución de problemas complejos, pensamiento sistémico, competencias transdisciplinarias).
+
+Motivación, compromiso, autoeficacia, satisfacción y percepciones sobre la experiencia de aprendizaje.
+
+Resultados vinculados a la preparación profesional (percepción de empleabilidad, alineación con requerimientos de la industria, transferencia de aprendizajes a contextos reales).
+
+Pregunta de investigación formulada
+
+En el contexto de la educación superior en ingeniería y STEM (P), ¿cómo la implementación de metodologías basadas en proyectos, problemas, casos, desafíos y enfoques asociados al complex problem solving, el aprendizaje transdisciplinar, el systems thinking y el design thinking (I), en comparación con modelos tradicionales de enseñanza u otras metodologías activas (C), influye en los resultados de aprendizaje, el desarrollo de competencias y las percepciones del estudiantado (O) entre los años 2000 y 2025?
+
+Objetivo
+
+Analizar de forma sistemática los estudios empíricos desarrollados entre 2000 y 2025 en educación superior en ingeniería/STEM que implementan metodologías basadas en proyectos, problemas, casos, desafíos y enfoques asociados al complex problem solving, aprendizaje transdisciplinar, systems thinking y design thinking, con el fin de:
+
+Caracterizar los contextos institucionales y disciplinarios en los que se aplican.
+
+Describir las estrategias de diseño e implementación de estas metodologías.
+
+Evaluar los resultados de aprendizaje y formativos reportados.
+
+Identificar las principales fortalezas, limitaciones y desafíos de implementación.
+
+y así contribuir a la comprensión y mejora de la formación en ingeniería/STEM en el nivel universitario.
+
+Cadena de búsqueda para Scopus
+
+TITLE-ABS-KEY (
+  ( "project* based learning"
+    OR PBL
+    OR "problem based learning"
+    OR "case-based learning"
+    OR "challenge-based learning"
+    OR "complex problem solving"
+    OR "transdisciplinary learning"
+    OR "systems thinking"
+    OR "design thinking"
+  )
+  AND
+  ( "engineering education"
+    OR "STEM education"
+    OR engineering
+  )
+  AND
+  ( "higher education"
+    OR university
+    OR "tertiary education"
+  )
+)
+AND PUBYEAR > 1999
+AND PUBYEAR < 2026
+AND ( LIMIT-TO ( DOCTYPE , "ar" ) OR LIMIT-TO ( DOCTYPE , "cp" ) )
+
+
+
+Justificación de la cadena de búsqueda
+
+Bloque 1 – Tipo de metodología / enfoque de enseñanza
+Incluye los términos que agrupan las principales metodologías activas y marcos conceptuales de interés en educación en ingeniería/STEM:
+
+"project* based learning" y PBL para capturar tanto el project-based learning como el problem-based learning (dado que el acrónimo PBL se utiliza en la literatura para ambas variantes).
+
+"problem based learning", "case-based learning" y "challenge-based learning" para recuperar explícitamente las formas más frecuentes de aprendizaje basado en problemas, casos y desafíos.
+
+"complex problem solving", "transdisciplinary learning", "systems thinking" y "design thinking" para incorporar enfoques orientados a problemas complejos, integración de disciplinas, pensamiento sistémico y diseño centrado en el usuario/problema, que suelen articularse mediante proyectos o desafíos en ingeniería.
+
+Bloque 2 – Contexto disciplinar (ingeniería/STEM)
+
+"engineering education" y "STEM education" restringen la búsqueda a literatura específicamente focalizada en educación en ingeniería y en campos STEM.
+
+El término engineering sin comillas permite incluir estudios donde se describen experiencias de enseñanza-aprendizaje en carreras de ingeniería sin utilizar necesariamente la etiqueta formal “engineering education” en el título, resumen o palabras clave.
+
+Bloque 3 – Nivel educativo, periodo y tipo de documento
+
+Nivel educativo:
+
+"higher education", university y "tertiary education" acotan la búsqueda a contextos de educación superior/universitaria/terciaria, excluyendo estudios en niveles de educación básica o secundaria.
+
+Periodo:
+
+PUBYEAR > 1999 AND PUBYEAR < 2026 delimita el intervalo 2000–2025, que coincide con la expansión y consolidación de las metodologías activas en educación en ingeniería/STEM, la presión por acreditaciones basadas en competencias y la intensificación de la investigación en innovación educativa.
+
+Tipo de documento:
+
+Artículos de revista y ponencias de conferencia (LIMIT-TO (DOCTYPE, "ar", "cp")) permiten centrarse en estudios con revisión por pares y con suficiente detalle metodológico para extraer información sobre diseño de la intervención, muestra, instrumentos, análisis de datos y resultados.
+
+Contribución esperada
+
+Esta revisión sistemática permitirá:
+
+Sintetizar la evidencia empírica sobre la implementación de project-based learning, problem-based learning, case-based learning, challenge-based learning, complex problem solving, aprendizaje transdisciplinar, systems thinking y design thinking en educación superior en ingeniería/STEM.
+
+Clasificar las experiencias educativas según tipo de metodología, disciplina de ingeniería/STEM, nivel (pregrado/posgrado), modalidad (presencial, híbrida, virtual) y alcance curricular (asignatura, módulo, proyecto integrador, programa).
+
+Comparar los efectos reportados en términos de rendimiento académico, desarrollo de competencias técnicas y transversales, motivación, compromiso y percepciones del estudiantado, identificando qué diseños y condiciones de implementación se asocian con resultados más consistentes.
+
+Identificar desafíos y limitaciones recurrentes (carga de trabajo, recursos, formación docente, evaluación auténtica, articulación curricular, equidad en la participación, escalabilidad institucional) que condicionan la sostenibilidad de estas metodologías.
+
+Detectar vacíos de investigación relacionados con estudios longitudinales, contextos de países en desarrollo, implementación en cohortes numerosas, integración explícita de transdisciplinariedad y pensamiento sistémico en problemas reales, y uso de diseños rigurosos (cuasiexperimentales, mixtos, comparativos multi-sitio).
+
+Proponer lineamientos para futuras investigaciones y prácticas, incluyendo recomendaciones sobre diseño de intervenciones, estrategias de evaluación de competencias, reporte de resultados y uso de enfoques mixtos que faciliten la comparación y acumulación de evidencia en educación en ingeniería/STEM.
+
+Si quieres, en el siguiente paso puedo ayudarte a adaptar esta propuesta al formato específico de tu protocolo (por ejemplo, añadiendo criterios de inclusión/exclusión, estrategia de selección y extracción de datos, o versión en inglés para revista Q1/Q2).

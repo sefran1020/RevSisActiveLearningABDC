@@ -1,0 +1,23 @@
+1. Pregunta general de investigación
+¿Cuáles son las características metodológicas, tecnológicas y de medición de las intervenciones de aprendizaje activo en ingeniería universitaria, y qué patrones emergen en relación con el engagement, el desempeño académico y la sostenibilidad de competencias reportados en la literatura?
+
+2. Objetivo general 
+
+
+Caracterizar sistemáticamente las intervenciones de aprendizaje activo en educación en ingeniería según sus modalidades, duración, contexto poblacional, herramientas tecnológicas y métodos de evaluación, identificando patrones en los resultados de engagement, desempeño y sostenibilidad de competencias.
+
+OE1
+
+Describir las modalidades de aprendizaje activo (que se encuentren en los datos ) según su frecuencia de uso, combinaciones reportadas e instrumentos de medición empleados.
+
+OE2
+
+Categorizar las intervenciones según su duración (corta, semestral, anual, otros) e identificar los patrones de sostenibilidad de competencias reportados en evaluaciones longitudinales.
+OE3
+
+Caracterizar los contextos poblacionales (pregrado, posgrado, mixtos) e identificar las consideraciones de transferibilidad y escalabilidad reportadas por los autores.
+
+OE4
+
+Mapear las herramientas tecnológicas utilizadas (simuladores, plataformas IoT, laboratorios remotos, IA generativa, otros) y describir las técnicas analíticas empleadas para medir engagement y desempeño.
+

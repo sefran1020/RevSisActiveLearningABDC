@@ -1,0 +1,72 @@
+{
+  "projectName": "Propuesta de Revisión Sistemática",
+  "projectLead": "[NOMBRE DEL INVESTIGADOR PRINCIPAL]",
+  "reviewPeriod": "2020-2025",
+  "researchQuestion": "En el contexto de la educación superior en ingeniería y STEM (P), ¿cómo la implementación de metodologías basadas en proyectos, problemas, casos, desafíos y enfoques asociados al complex problem solving, el aprendizaje transdisciplinar, el systems thinking y el design thinking (I), en comparación con modelos tradicionales de enseñanza u otras metodologías activas (C), influye en los resultados de aprendizaje, el desarrollo de competencias y las percepciones del estudiantado (O) entre los años 2000 y 2025?",
+  "picoFramework": {},
+  "objective": "Analizar de forma sistemática los estudios empíricos desarrollados entre 2000 y 2025 en educación superior en ingeniería/STEM que implementan metodologías basadas en proyectos, problemas, casos, desafíos y enfoques asociados al complex problem solving, aprendizaje transdisciplinar, systems thinking y design thinking, con el fin de:",
+  "teamRoles": [
+    {
+      "role": "Investigador Principal (IP) / Experto Temático Líder",
+      "name": "[NOMBRE]",
+      "email": "[EMAIL]",
+      "responsibilities": "Este rol es el ancla conceptual de la revisión. Su responsabilidad principal es asegurar que el análisis no sea solo metodológicamente sólido, sino temáticamente relevante y de alto impacto para la comunidad de educación en ingeniería. Lidera la síntesis crítica final, interpretando los hallazgos (tanto cuantitativos como cualitativos) a la luz de las tendencias actuales en la formación STEM (ej. Industria 4.0, sostenibilidad, acreditación). Es crucial en la fase de \"descubrimiento\", conectando los patrones de la evidencia (ej. qué metodologías funcionan en qué contextos) con las necesidades reales de formación, superando la dispersión de la evidencia actual. Además, supervisará la redacción de las secciones de Discusión e Implicaciones, asegurando que las conclusiones y lineamientos propuestos sean robustos y ofrezcan valor práctico a educadores y diseñadores curriculares.",
+      "justification": "",
+      "assignedTo": "TBD"
+    },
+    {
+      "role": "Metodólogo Experto (Guardián de PRISMA)",
+      "name": "[NOMBRE]",
+      "email": "[EMAIL]",
+      "responsibilities": "Este rol es el garante del rigor procesal, esencial para la aceptación en revistas Q1/Q2. Su primera tarea es registrar el protocolo (ej. en PROSPERO), definiendo a priori los criterios finales de inclusión/exclusión para minimizar el sesgo. Supervisa cada etapa del flujograma PRISMA, asegurando la trazabilidad y reproducibilidad de la selección de estudios. Su tarea más crítica es liderar la evaluación del Riesgo de Sesgo (Risk of Bias) de los estudios incluidos (usando herramientas como Cochrane RoB 2, ROBINS-I, o AMSTAR), lo cual es fundamental para ponderar la evidencia, dado que la propuesta reconoce la heterogeneidad metodológica de los estudios existentes5. También define la estrategia de resolución de conflictos durante el cribado (screening) y la extracción de datos.",
+      "justification": "",
+      "assignedTo": "TBD"
+    },
+    {
+      "role": "Especialista en Información (Arquitecto de Búsqueda)",
+      "name": "[NOMBRE]",
+      "email": "[EMAIL]",
+      "responsibilities": "Actúa como el arquitecto de la base de datos de la revisión. Su función va más allá de ejecutar la búsqueda inicial6. Primero, refina y valida la cadena propuesta7, probando su sensibilidad y especificidad en Scopus. Luego, traduce meticulosamente esta cadena a la sintaxis específica de múltiples bases de datos relevantes (ej. Web of Science, IEEE Xplore, ERIC, PsycINFO, Compendex). Es responsable de la gestión de miles de referencias (usando software como EndNote, Zotero o Rayyan), la eliminación sistemática de duplicados y la documentación precisa del flujograma PRISMA (selección y exclusión) para garantizar la transparencia del proceso.",
+      "justification": "",
+      "assignedTo": "TBD"
+    },
+    {
+      "role": "Analista de Síntesis (Temática y Narrativa)",
+      "name": "[NOMBRE]",
+      "email": "[EMAIL]",
+      "responsibilities": "Dado que la propuesta reconoce la alta heterogeneidad de los estudios, un meta-análisis cuantitativo puro será insuficiente. Este rol es crucial para manejar la diversidad de las intervenciones (PjBL, PBL, DT, etc. 9) y los resultados (competencias, motivación 10). Este analista aplicará métodos de síntesis temática (ej. análisis temático de Braun y Clarke) o análisis narrativo para codificar y agrupar los hallazgos. Su objetivo es identificar patrones en los diseños de implementación 11, las estrategias de evaluación, y los desafíos recurrentes12, proveyendo el \"qué\" y el \"cómo\" que los datos cuantitativos no pueden explicar.",
+      "justification": "",
+      "assignedTo": "TBD"
+    },
+    {
+      "role": "Analista Cuantitativo",
+      "name": "[NOMBRE]",
+      "email": "[EMAIL]",
+      "responsibilities": "Este rol evalúa la viabilidad de un meta-análisis. Dada la amplitud de la intervención (I) y los resultados (O), es probable que la heterogeneidad estadística ) sea muy alta. La tarea de este analista es identificar subgrupos de estudios suficientemente homogéneos (ej. solo estudios de \"PjBL\" que midan \"pensamiento crítico\"  con un diseño cuasiexperimental) para realizar meta-análisis específicos. Calculará los tamaños del efecto (ej. $g$ de Hedges o Razón de Momios) para los resultados18, ejecutará los modelos (efectos fijos o aleatorios) y evaluará formalmente la heterogeneidad y el sesgo de publicación (ej. Funnel plots).",
+      "justification": "",
+      "assignedTo": "TBD"
+    },
+    {
+      "role": "Experto en Contenido (Evaluación)",
+      "name": "[NOMBRE]",
+      "email": "[EMAIL]",
+      "responsibilities": "El componente \"O\" (Resultados) de esta revisión es extremadamente variado, incluyendo desde \"desempeño académico\" hasta \"competencias transversales\" (como pensamiento crítico o trabajo en equipo 2020) y \"motivación\". Este experto aporta el rigor psicométrico y evaluativo. Su función es criticar y clasificar CÓMO los estudios primarios midieron estos constructos (ej. ¿\"pensamiento crítico\" fue medido con un test validado como el CCTT, con una rúbrica, o con autopercepción?). Esto es vital para no agrupar resultados disímiles22. Asegura que la codificación y el análisis de los outcomes sean válidos, interpretando correctamente la evidencia sobre el desarrollo de competencias.",
+      "justification": "",
+      "assignedTo": "TBD"
+    }
+  ],
+  "targetJournals": [
+    "Q1/Q2 journals in Engineering and Computer Science",
+    "IEEE Sensors Journal",
+    "Sensors",
+    "Water Research",
+    "Environmental Science and Technology"
+  ],
+  "databases": [
+    "Scopus",
+    "IEEE Xplore",
+    "ACM Digital Library",
+    "Web of Science"
+  ],
+  "notes": "Este equipo garantiza rigor metodológico, profundidad analítica e impacto de la revisión sistemática, cumpliendo con estándares PRISMA 2020 para publicación en revistas de alto impacto."
+}

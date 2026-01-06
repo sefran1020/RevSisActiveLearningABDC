@@ -1,0 +1,60 @@
+{
+  "timestamp": "2025-11-15T11:05:23.987848",
+  "original_count": 7,
+  "consolidated_count": 6,
+  "removed_count": 1,
+  "removed_ids": [
+    "7"
+  ],
+  "kept_ids": [
+    "6",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "clusters": [
+    {
+      "pattern": "mechanical_focus",
+      "avg_similarity": 0.8691006186422177,
+      "examples": [
+        "6",
+        "7"
+      ],
+      "kept": [
+        "6"
+      ],
+      "removed": [
+        "7"
+      ]
+    }
+  ],
+  "coverage": {
+    "total": 7,
+    "by_decision": {
+      "INCLUDE": 4,
+      "EXCLUDE": 3
+    },
+    "by_category": {
+      "INCLUDE_clear": 4,
+      "EXCLUDE_moderate": 1,
+      "EXCLUDE_borderline": 2
+    },
+    "by_pattern": {
+      "mechanical_focus": 3
+    },
+    "score_distribution": {
+      "0.0-0.2": 0,
+      "0.2-0.4": 1,
+      "0.4-0.6": 1,
+      "0.6-0.8": 1,
+      "0.8-1.0": 4
+    }
+  },
+  "gaps": [
+    "No examples with very low scores (0.0-0.2) - very clear EXCLUDE cases",
+    "Missing exclusion patterns: secondary_study, application_mismatch, ambiguous_abstract",
+    "Too few borderline examples (1) - recommend at least 2"
+  ]
+}

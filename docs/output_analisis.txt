@@ -1,0 +1,288 @@
+================================================================================
+ANÁLISIS CRUZADO - REVISIÓN SISTEMÁTICA
+================================================================================
+
+Estudios cargados: OE1=192, OE2=192, OE3=192, OE4=192
+
+================================================================================
+CONSTRUYENDO DATASET UNIFICADO
+================================================================================
+
+Dataset unificado creado: 192 estudios x 12 variables
+
+================================================================================
+ANÁLISIS 1: TABLAS DE CONTINGENCIA (Frecuencias cruzadas)
+================================================================================
+
+### MODALIDAD × DURACIÓN: ¿Las modalidades difieren en duración de implementación?
+Cruce: Modalidad × Duracion
+------------------------------------------------------------
+Duracion                   Anual  Corta (<1 semestre)  ...  Semestral  Total
+Modalidad                                              ...                  
+Active Learning (Generic)      0                    0  ...          0      2
+Case-Based Learning            0                    1  ...          1      2
+Challenge-Based Learning       1                    1  ...         15     23
+Collaborative Learning         0                    0  ...          1      2
+Design Thinking                0                    0  ...          4      6
+Flipped Classroom              0                    0  ...          1      1
+Gamification                   0                    0  ...          0      1
+Otra modalidad                10                    3  ...         25     57
+Problem-Based Learning         3                    2  ...         20     31
+Project-Based Learning         5                    2  ...         37     60
+Service-Learning               1                    0  ...          0      2
+Simulation-Based               0                    1  ...          1      3
+WebQuest                       0                    0  ...          2      2
+Total                         20                   10  ...        107    192
+
+[14 rows x 7 columns]
+
+### MODALIDAD × NIVEL EDUCATIVO: ¿Hay preferencias por nivel?
+Cruce: Modalidad × Nivel_Educativo
+------------------------------------------------------------
+Nivel_Educativo            No especificado  ...  Total
+Modalidad                                   ...       
+Active Learning (Generic)                1  ...      2
+Case-Based Learning                      0  ...      2
+Challenge-Based Learning                 4  ...     23
+Collaborative Learning                   0  ...      2
+Design Thinking                          1  ...      6
+Flipped Classroom                        0  ...      1
+Gamification                             0  ...      1
+Otra modalidad                          17  ...     57
+Problem-Based Learning                   4  ...     31
+Project-Based Learning                  12  ...     60
+Service-Learning                         0  ...      2
+Simulation-Based                         0  ...      3
+WebQuest                                 0  ...      2
+Total                                   39  ...    192
+
+[14 rows x 7 columns]
+
+### MODALIDAD × ENFOQUE: ¿Qué rigor metodológico acompaña cada modalidad?
+Cruce: Modalidad × Enfoque_Metodologico
+------------------------------------------------------------
+Enfoque_Metodologico       Cualitativo  Cuantitativo  ...  No especificado  Total
+Modalidad                                             ...                        
+Active Learning (Generic)            0             0  ...                1      2
+Case-Based Learning                  1             0  ...                1      2
+Challenge-Based Learning             4             6  ...                1     23
+Collaborative Learning               2             0  ...                0      2
+Design Thinking                      2             1  ...                1      6
+Flipped Classroom                    0             0  ...                0      1
+Gamification                         1             0  ...                0      1
+Otra modalidad                      12             3  ...               13     57
+Problem-Based Learning               8             0  ...                8     31
+Project-Based Learning              12             3  ...               16     60
+Service-Learning                     0             0  ...                1      2
+Simulation-Based                     1             0  ...                2      3
+WebQuest                             0             0  ...                0      2
+Total                               43            13  ...               44    192
+
+[14 rows x 9 columns]
+
+### DURACIÓN × TAMAÑO MUESTRA: ¿Las intervenciones cortas usan muestras pequeñas?
+Cruce: Duracion × Tamanio_Muestra_Cat
+------------------------------------------------------------
+Tamanio_Muestra_Cat  Grande (100-299)  Mediana (30-99)  ...  Pequeña (<30)  Total
+Duracion                                                ...                      
+Anual                               1                6  ...              4     20
+Corta (<1 semestre)                 3                2  ...              3     10
+Multi-anual                         2                1  ...              0      3
+Muy corta (<1 mes)                  1                0  ...              4      7
+No especificada                     6                9  ...             12     45
+Semestral                          24               39  ...             20    107
+Total                              37               57  ...             43    192
+
+[7 rows x 6 columns]
+
+### REGIÓN × MODALIDAD: ¿Hay patrones geográficos en adopción de modalidades?
+Cruce: Region × Modalidad
+------------------------------------------------------------
+Modalidad              Active Learning (Generic)  ...  Total
+Region                                            ...       
+Asia del Este/Sudeste                          0  ...     13
+Asia del Sur                                   0  ...      8
+Europa                                         0  ...     37
+Latinoamérica                                  0  ...     23
+No especificada                                2  ...    100
+Norteamérica                                   0  ...      7
+Oceanía                                        0  ...      3
+África                                         0  ...      1
+Total                                          2  ...    192
+
+[9 rows x 14 columns]
+
+### DISCIPLINA × MODALIDAD: ¿Las disciplinas prefieren ciertas modalidades?
+Cruce: Disciplina × Modalidad
+------------------------------------------------------------
+Modalidad              Active Learning (Generic)  ...  Total
+Disciplina                                        ...       
+Ambiental                                      0  ...      1
+Civil                                          0  ...     24
+Eléctrica/Electrónica                          0  ...     11
+Industrial                                     0  ...      9
+Ingeniería General                             2  ...     81
+Mecánica/Mecatrónica                           0  ...     19
+No especificada                                0  ...     26
+Química/Biomédica                              0  ...      6
+Software/Computación                           0  ...     15
+Total                                          2  ...    192
+
+[10 rows x 14 columns]
+
+================================================================================
+ANÁLISIS 2: PARADOJAS Y BRECHAS METODOLÓGICAS
+================================================================================
+
+### PARADOJA LONGITUDINAL
+- Estudios que RECOMIENDAN investigación longitudinal: 149 (77.6%)
+- Estudios que IMPLEMENTAN diseño multi-anual: 3 (1.6%)
+- BRECHA: 76.0 puntos porcentuales
+- RATIO: Por cada estudio longitudinal hay 48 que lo recomiendan
+
+### PARADOJA DE GENERALIZACIÓN
+- Estudios que RECONOCEN limitación de generalización: 184 (95.8%)
+- Esto evidencia auto-conciencia metodológica pero perpetuación del problema
+
+### DISTRIBUCIÓN DE TAMAÑOS DE MUESTRA POR MODALIDAD
+                           mean  median    std  count
+Modalidad                                            
+Challenge-Based Learning  497.8   120.0  942.9     23
+Design Thinking           139.7   116.5  144.3      6
+Otra modalidad             93.1    31.0  229.6     57
+Simulation-Based           85.3     6.0  142.6      3
+Problem-Based Learning     74.9    37.0  110.8     31
+Project-Based Learning     74.8    39.5   95.0     60
+
+================================================================================
+ANÁLISIS 3: PATRONES DE ASOCIACIÓN DETECTADOS
+================================================================================
+
+### PATRÓN 1: PBL concentrado en pregrado
+- 68.3% de estudios PBL son en pregrado
+
+### PATRÓN 2: CBL típicamente semestral
+- 65.2% de estudios CBL son semestrales
+
+### PATRÓN 3: CONCENTRACIÓN GEOGRÁFICA
+Region
+No especificada          100
+Europa                    37
+Latinoamérica             23
+Asia del Este/Sudeste     13
+Asia del Sur               8
+Norteamérica               7
+Oceanía                    3
+África                     1
+Name: count, dtype: int64
+
+### PATRÓN 4: ENFOQUES METODOLÓGICOS
+Enfoque_Metodologico
+Mixto                 51
+No especificado       44
+Cualitativo           43
+Cuasi-experimental    19
+Cuantitativo          13
+Descriptivo           11
+Estudio de caso        8
+Experimental           3
+Name: count, dtype: int64
+
+================================================================================
+ANÁLISIS 4: RELACIONES OCULTAS EMERGENTES
+================================================================================
+
+### PERFIL: Project-Based Learning (n=60)
+  - Duración más común: Semestral
+  - Nivel educativo más común: Pregrado
+  - Enfoque más común: Mixto
+  - Tamaño muestra promedio: 75
+  - % que recomienda longitudinal: 80.0%
+  - % con limitación generalización: 95.0%
+
+### PERFIL: Challenge-Based Learning (n=23)
+  - Duración más común: Semestral
+  - Nivel educativo más común: Pregrado
+  - Enfoque más común: Mixto
+  - Tamaño muestra promedio: 498
+  - % que recomienda longitudinal: 87.0%
+  - % con limitación generalización: 100.0%
+
+### PERFIL: Problem-Based Learning (n=31)
+  - Duración más común: Semestral
+  - Nivel educativo más común: Pregrado
+  - Enfoque más común: Cualitativo
+  - Tamaño muestra promedio: 75
+  - % que recomienda longitudinal: 77.4%
+  - % con limitación generalización: 96.8%
+
+================================================================================
+ANÁLISIS 5: MATRIZ DE BRECHAS CRÍTICAS PARA DISCUSIÓN
+================================================================================
+
+### RESUMEN DE BRECHAS CRÍTICAS
+                         Brecha               Recomendado_pct Implementado_pct Deficit                                        Implicacion
+         Diseños longitudinales                         77.6%             1.6%  76.0pp No se puede validar sostenibilidad de competencias
+   Muestras >=100 participantes ~100% (estandar metodologico)            29.7%  70.3pp                         Poder estadistico limitado
+Diseños cuantitativos rigurosos       ~50% (equilibrio ideal)            18.2%     N/A    Predominio de evidencia cualitativa/descriptiva
+           Estudios en posgrado ~20% (proporción poblacional)            10.4%   9.6pp             Sesgo hacia intervenciones de pregrado
+
+================================================================================
+SÍNTESIS EJECUTIVA PARA DISCUSIÓN
+================================================================================
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    HALLAZGOS PRINCIPALES PARA DISCUSIÓN                       ║
+╠══════════════════════════════════════════════════════════════════════════════╣
+
+1. PARADOJA LONGITUDINAL-TRANSVERSAL
+   → El campo reconoce la necesidad de estudios longitudinales (77%+ recomiendan)
+   → Pero perpetúa diseños transversales (98%+ de la evidencia)
+   → Implicación: El conocimiento sobre sostenibilidad de competencias permanece
+     como una "caja negra" epistemológica
+
+2. CONCENTRACIÓN METODOLÓGICA TRIPLE
+   → 3 modalidades (PBL, CBL, ProblemBL) = >50% de la literatura
+   → Semestral = >56% de las duraciones
+   → Pregrado = >72% de las poblaciones
+   → Implicación: Homogeneidad limita transferibilidad a otros contextos
+
+3. TENSIÓN CUALITATIVO-CUANTITATIVO
+   → Prevalencia de estudios de caso y enfoques descriptivos
+   → Subrepresentación de diseños experimentales/cuasi-experimentales
+   → Implicación: Dificultad para establecer causalidad
+
+4. BRECHA TECNOLÓGICA-EMERGENTE
+   → Ausencia virtual de IA generativa (<1%)
+   → Baja presencia de IoT/laboratorios remotos (<5%)
+   → Implicación: Desalineación con tendencias tecnológicas actuales
+
+5. AUTOCONCIENCIA SIN TRANSFORMACIÓN
+   → 95%+ reconoce limitaciones de generalización
+   → 82%+ usa diseños mono-institucionales
+   → Implicación: Reflexividad metodológica no se traduce en cambio de prácticas
+
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+
+================================================================================
+GUARDANDO RESULTADOS
+================================================================================
+✓ Dataset unificado guardado: analisis_cruzado_dataset.csv
+✓ Brechas críticas guardadas: brechas_criticas.csv
+Traceback (most recent call last):
+  File "G:\ABDCRevSis\desarrolloNov25\analisisCruzado\analisis_cruzado_discusion.py", line 531, in <module>
+    json.dump(resumen, f, indent=2, ensure_ascii=False)
+  File "C:\Users\sefra\AppData\Local\Programs\Python\Python312\Lib\json\__init__.py", line 179, in dump
+    for chunk in iterable:
+                 ^^^^^^^^
+  File "C:\Users\sefra\AppData\Local\Programs\Python\Python312\Lib\json\encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "C:\Users\sefra\AppData\Local\Programs\Python\Python312\Lib\json\encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "C:\Users\sefra\AppData\Local\Programs\Python\Python312\Lib\json\encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "C:\Users\sefra\AppData\Local\Programs\Python\Python312\Lib\json\encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type int64 is not JSON serializable

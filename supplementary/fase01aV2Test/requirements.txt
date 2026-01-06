@@ -1,0 +1,67 @@
+# Requirements for Sistema de Screening Automatizado v2.0
+# =========================================================
+# Install all dependencies with: pip install -r requirements.txt
+
+# Core Dependencies
+# -----------------
+
+# Data manipulation and CSV processing
+pandas>=2.0.0,<3.0.0
+
+# Environment variables management (API keys)
+python-dotenv>=1.0.0,<2.0.0
+
+# HTTP requests for LLM API calls
+requests>=2.31.0,<3.0.0
+
+# Optional but Recommended
+# ------------------------
+
+# For better CSV encoding handling (usually included with pandas)
+# chardet>=5.0.0
+
+# For colored terminal output (used in validate_inputs.py)
+# colorama>=0.4.6  # Recommended for Windows users
+
+# Development Dependencies (Optional)
+# -----------------------------------
+
+# For testing (if you add tests)
+# pytest>=7.4.0
+# pytest-cov>=4.1.0
+
+# For code formatting
+# black>=23.0.0
+# isort>=5.12.0
+
+# For linting
+# pylint>=2.17.0
+# flake8>=6.0.0
+
+# Jupyter notebook support (for analysis)
+# jupyter>=1.0.0
+# ipython>=8.0.0
+
+# Notes:
+# ------
+# - Python 3.8+ is required
+# - All core dependencies are lightweight and widely compatible
+# - Optional dependencies can be installed separately if needed
+# - For production use, pin to specific versions for reproducibility
+
+# Platform-Specific Notes:
+# -----------------------
+# Windows: Install Visual C++ Build Tools if pandas installation fails
+# Linux: Usually no issues with standard package managers
+# macOS: May need Xcode Command Line Tools for some dependencies
+
+# Minimal Installation:
+# --------------------
+# If you only need core functionality:
+#   pip install pandas python-dotenv requests
+
+# Full Installation:
+# -----------------
+# For all features including development tools:
+#   pip install -r requirements.txt
+#   pip install colorama  # For colored output on Windows

@@ -1,0 +1,74 @@
+
+==========================================================================
+SINTESIS DE ANALISIS CRUZADO PARA DISCUSION
+Revision Sistematica: Aprendizaje Activo en Educacion en Ingenieria
+n = 192 estudios (2020-2025)
+==========================================================================
+
+1. PARADOJA LONGITUDINAL-TRANSVERSAL
+-----------------------------------
+- Estudios que RECOMIENDAN investigacion longitudinal: 77.6%
+- Estudios que IMPLEMENTAN diseno multi-anual: 1.6%
+- BRECHA: 76.0 puntos porcentuales
+- Por cada estudio longitudinal hay ~47 que lo recomiendan
+- IMPLICACION: El conocimiento sobre sostenibilidad de competencias
+  permanece como una "caja negra" epistemologica
+
+2. CONCENTRACION METODOLOGICA TRIPLE
+------------------------------------
+- 3 modalidades (PBL, CBL, ProblemBL) = 58.3% de la literatura
+- Duracion Semestral = 55.7% de las intervenciones
+- Poblacion Pregrado = 68.8% de los estudios
+- IMPLICACION: Homogeneidad limita transferibilidad a otros contextos
+
+3. PARADOJA DE AUTOCONCIENCIA
+-----------------------------
+- 95.8% de estudios reconoce limitaciones de generalizabilidad
+- Pero la mayoria usa disenos mono-institucionales
+- IMPLICACION: Reflexividad metodologica no se traduce en cambio de practicas
+
+4. DISTRIBUCION POR MODALIDAD PRINCIPAL
+---------------------------------------
+
+Project-Based Learning (n=60):
+  - Duracion tipica: Semestral
+  - Nivel educativo: Pregrado
+  - Enfoque metodologico: No especificado
+  - Muestra promedio: 75 | mediana: 40
+  - Recomienda longitudinal: 80.0%
+  - Reconoce limitacion generalizabilidad: 95.0%
+
+Challenge-Based Learning (n=21):
+  - Duracion tipica: Semestral
+  - Nivel educativo: Pregrado
+  - Enfoque metodologico: Cuantitativo
+  - Muestra promedio: 524 | mediana: 120
+  - Recomienda longitudinal: 85.7%
+  - Reconoce limitacion generalizabilidad: 100.0%
+
+Problem-Based Learning (n=31):
+  - Duracion tipica: Semestral
+  - Nivel educativo: Pregrado
+  - Enfoque metodologico: No especificado
+  - Muestra promedio: 75 | mediana: 37
+  - Recomienda longitudinal: 77.4%
+  - Reconoce limitacion generalizabilidad: 96.8%
+
+5. HALLAZGOS CLAVE PARA DISCUSION
+---------------------------------
+a) La brecha entre recomendacion e implementacion de estudios longitudinales
+   representa un deficit epistemologico sistematico del campo
+
+b) La concentracion en pregrado + semestral + PBL crea un "canon" implicito
+   que puede no ser transferible a otros contextos
+
+c) El rigor metodologico es heterogeneo: predominan enfoques mixtos y cualitativos
+   sobre disenos experimentales/cuasi-experimentales
+
+d) La autoconciencia sobre limitaciones (95%+ reconoce) no genera cambios
+   en las practicas de diseno de investigacion
+
+e) Existe una brecha tecnologica: muy baja integracion de IA generativa,
+   IoT y laboratorios remotos pese a su potencial transformador
+
+==========================================================================

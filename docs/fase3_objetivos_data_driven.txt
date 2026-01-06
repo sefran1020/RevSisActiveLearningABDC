@@ -1,0 +1,232 @@
+"fase3_objetivos_data_driven": {
+    "formulaciones": [
+      {
+        "enfoque": "Analytical Axes Alignment",
+        "justificacion": "Organiza los objetivos directamente en torno a los cuatro ejes analíticos emergentes, garantizando cobertura integral de los patrones robustos identificados y permitiendo comparaciones relacionales claras entre dimensiones.",
+        "objetivo_general": "Sintetizar cómo las modalidades de aprendizaje, la duración de la intervención, el contexto poblacional y las herramientas tecnológicas se alinean con los tipos de medición, la sostenibilidad de resultados, la transferibilidad de métodos y las técnicas analíticas para impactar el engagement y el desempeño académico de los estudiantes.",
+        "objetivos_especificos": [
+          {
+            "texto": "Comparar las modalidades activas de aprendizaje (PBL, CBL, laboratorios, design thinking) según los instrumentos de medición (encuestas, diarios de reflexión, logs, artefactos) en relación con el engagement y el desempeño académico.",
+            "campos_clave": [
+              "modalidad_aprendizaje",
+              "instrumento_medicion",
+              "metricas_engagement",
+              "metricas_desempeno"
+            ],
+            "n_estudios_soporte": "≈110",
+            "tipo_analisis": "relacional",
+            "productos_esperados": [
+              "Tabla Modalidad vs. Instrumento",
+              "Gráfico de dispersión Engagement–Desempeño",
+              "Síntesis de patrones"
+            ]
+          },
+          {
+            "texto": "Evaluar el efecto de la duración de la intervención (corto, semestre, año) sobre la sostenibilidad de competencias en evaluaciones longitudinales.",
+            "campos_clave": [
+              "duracion_intervencion",
+              "evaluacion_longitudinal",
+              "retencion_competencias"
+            ],
+            "n_estudios_soporte": "≈18",
+            "tipo_analisis": "relacional",
+            "productos_esperados": [
+              "Tabla Duración vs. Retención",
+              "Gráfico de línea de tendencias",
+              "Narrativa de evidencia"
+            ]
+          },
+          {
+            "texto": "Identificar cómo los diferentes contextos poblacionales (pregrado, posgrado, mixtas) influyen en la transferibilidad de los métodos activos y en las recomendaciones de escalabilidad.",
+            "campos_clave": [
+              "tipo_cohorte",
+              "recomendaciones_transferibilidad",
+              "facilitadores_barreras"
+            ],
+            "n_estudios_soporte": "≈45",
+            "tipo_analisis": "comparativo",
+            "productos_esperados": [
+              "Tabla Contexto vs. Barreras/Facilitadores",
+              "Mapa de calor de transferibilidad",
+              "Síntesis de hallazgos"
+            ]
+          },
+          {
+            "texto": "Analizar la alineación entre las herramientas tecnológicas usadas (laboratorios remotos, simuladores, IoT) y las técnicas analíticas (ANOVA, regresión, cluster analysis, descriptivo) en la captura de engagement y desempeño.",
+            "campos_clave": [
+              "herramienta_tecnologica",
+              "metodo_analitico",
+              "metricas_engagement",
+              "metricas_desempeno"
+            ],
+            "n_estudios_soporte": "≈27",
+            "tipo_analisis": "evaluativo",
+            "productos_esperados": [
+              "Tabla Tecnología vs. Método Analítico",
+              "Heatmap de sensitividades",
+              "Guía de mejores prácticas"
+            ]
+          }
+        ],
+        "cobertura_estimada": "≈90%",
+        "ventajas": [
+          "Refleja fielmente los cuatro ejes emergentes de la fase 2",
+          "Objetivos mutuamente excluyentes y orientados a análisis comparativos",
+          "Uso directo de campos disponibles en la base de datos para replicabilidad"
+        ],
+        "limitaciones": [
+          "El eje de duración tiene menor número de estudios y puede ofrecer menor robustez",
+          "Posible solapamiento de estudios que emplean múltiples ejes simultáneamente",
+          "Cuatro objetivos pueden resultar extensos en informes muy breves"
+        ],
+        "generalizabilidad": "Funciona bien tanto en revisiones con mayor número de estudios (añadiendo nuevos casos en cada eje) como en muestras más pequeñas (ajustando el umbral de cobertura mínimo)."
+      },
+      {
+        "enfoque": "Impacto y Transferibilidad",
+        "justificacion": "Agrupa objetivos en torno al impacto de las metodologías activas en competencias y engagement, y a las condiciones de sostenibilidad y escalabilidad en diferentes contextos y tecnologías.",
+        "objetivo_general": "Integrar evidencia empírica sobre el impacto de las metodologías activas en el desarrollo de competencias y compromiso estudiantil, así como las condiciones que favorecen la sostenibilidad y transferibilidad de los resultados en distintos contextos y con diversas herramientas tecnológicas.",
+        "objetivos_especificos": [
+          {
+            "texto": "Analizar el impacto de las modalidades activas de aprendizaje en el desarrollo de competencias técnicas y blandas, y en el engagement de los estudiantes.",
+            "campos_clave": [
+              "modalidad_aprendizaje",
+              "competencias_desarrolladas",
+              "metricas_engagement"
+            ],
+            "n_estudios_soporte": "≈110",
+            "tipo_analisis": "comparativo",
+            "productos_esperados": [
+              "Tabla Modalidad vs. Competencias",
+              "Gráfico de barras de engagement",
+              "Síntesis cuali-cuantitativa"
+            ]
+          },
+          {
+            "texto": "Examinar la transferibilidad de las metodologías activas entre cohortes de pregrado, posgrado y mixtas, identificando facilitadores y barreras contextuales.",
+            "campos_clave": [
+              "tipo_cohorte",
+              "recomendaciones_escalabilidad",
+              "facilitadores_barreras"
+            ],
+            "n_estudios_soporte": "≈45",
+            "tipo_analisis": "relacional",
+            "productos_esperados": [
+              "Matriz Contexto vs. Recomendación",
+              "Mapa de calor",
+              "Resumen narrativo"
+            ]
+          },
+          {
+            "texto": "Determinar la relación entre la duración de la intervención y la retención de competencias en evaluaciones a mediano y largo plazo.",
+            "campos_clave": [
+              "duracion_intervencion",
+              "evaluaciones_longitudinales"
+            ],
+            "n_estudios_soporte": "≈18",
+            "tipo_analisis": "relacional",
+            "productos_esperados": [
+              "Gráfico de tendencia retención",
+              "Tabla Duración vs. Retención",
+              "Narrativa de resultados"
+            ]
+          },
+          {
+            "texto": "Evaluar la efectividad de las herramientas tecnológicas y sus técnicas analíticas asociadas para medir engagement y desempeño académico.",
+            "campos_clave": [
+              "herramienta_tecnologica",
+              "metodo_analitico",
+              "metricas_engagement",
+              "metricas_desempeno"
+            ],
+            "n_estudios_soporte": "≈27",
+            "tipo_analisis": "evaluativo",
+            "productos_esperados": [
+              "Tabla Tecnología vs. Técnica",
+              "Heatmap de desempeño vs. engagement",
+              "Guía de recomendaciones"
+            ]
+          }
+        ],
+        "cobertura_estimada": "≈100%",
+        "ventajas": [
+          "Enfatiza el impacto real y su contextualización para la práctica",
+          "Relaciona sostenibilidad y transferibilidad con metodologías activas",
+          "Permite producir recomendaciones dirigidas a escalabilidad"
+        ],
+        "limitaciones": [
+          "Integra la evaluación de tecnología dentro del mismo bloque de impacto, lo que puede confundir análisis",
+          "Cuatro objetivos exigen mayor esfuerzo en extracción y reporte",
+          "Puede solapar parcialmente hallazgos de engagement y competencias"
+        ],
+        "generalizabilidad": "Adecuado para revisiones con diversidad tecnológica y contextual elevada; podría simplificarse para muestras con menor variabilidad."
+      },
+      {
+        "enfoque": "Consolidated Comparative Objectives",
+        "justificacion": "Ofrece un enfoque más concentrado, agrupando ejes complementarios para reducir el número de objetivos sin sacrificar la cobertura empírica y la capacidad de análisis relacional.",
+        "objetivo_general": "Realizar una síntesis comparativa de la evidencia empírica sobre la interacción entre modalidades activas, contextos poblacionales, duraciones de intervención y configuraciones tecnológico-analíticas en la generación y sostenibilidad de engagement, desempeño y competencias estudiantiles.",
+        "objetivos_especificos": [
+          {
+            "texto": "Comparar las modalidades activas de aprendizaje (PBL, CBL, laboratorios) en diferentes contextos poblacionales (pregrado, posgrado, mixtas) respecto al engagement y desarrollo de competencias.",
+            "campos_clave": [
+              "modalidad_aprendizaje",
+              "tipo_cohorte",
+              "metricas_engagement",
+              "competencias_desarrolladas"
+            ],
+            "n_estudios_soporte": "≈155",
+            "tipo_analisis": "relacional",
+            "productos_esperados": [
+              "Gráfico comparativo Modalidad–Cohorte",
+              "Tabla síntesis Competencias–Engagement",
+              "Narrativa integrada"
+            ]
+          },
+          {
+            "texto": "Evaluar cómo la duración de la intervención (corto, semestre, año) se relaciona con la sostenibilidad de competencias en evaluaciones longitudinales.",
+            "campos_clave": [
+              "duracion_intervencion",
+              "evaluacion_longitudinal",
+              "retencion_competencias"
+            ],
+            "n_estudios_soporte": "≈18",
+            "tipo_analisis": "relacional",
+            "productos_esperados": [
+              "Gráfico de tendencia por duración",
+              "Tabla de retención",
+              "Resumen de hallazgos"
+            ]
+          },
+          {
+            "texto": "Analizar la alineación entre las herramientas tecnológicas usadas y las técnicas analíticas empleadas para captar matices en engagement y desempeño.",
+            "campos_clave": [
+              "herramienta_tecnologica",
+              "metodo_analitico",
+              "metricas_engagement",
+              "metricas_desempeno"
+            ],
+            "n_estudios_soporte": "≈27",
+            "tipo_analisis": "evaluativo",
+            "productos_esperados": [
+              "Heatmap Tecnología–Análisis",
+              "Tabla comparativa de métricas",
+              "Guía de alineación"
+            ]
+          }
+        ],
+        "cobertura_estimada": "≈100%",
+        "ventajas": [
+          "Sólo tres objetivos facilitan el seguimiento y la síntesis",
+          "Combina ejes complementarios para un panorama integral",
+          "Mantiene requisitos de comparación relacional y cobertura empírica"
+        ],
+        "limitaciones": [
+          "Mezcla ejes (modalidad-contexto) puede reducir la granularidad",
+          "Puede requerir mayor interpretación al presentar resultados combinados",
+          "El tercer objetivo asume uniformidad en métricas que podrían variar"
+        ],
+        "generalizabilidad": "Muy adaptable a revisiones de distinto tamaño; fácil expansión o contracción del número de objetivos según la amplitud de datos."
+      }
+    ],
+    "recomendacion_final": "Recomiendo la formulación 'Analytical Axes Alignment' por su claridad al mapear cada objetivo con un eje emergente distinto, su alineación directa con hallazgos robustos y su enfoque relacional que maximiza la comparabilidad de resultados manteniendo cobertura superior al 85%.",
+    "recomendacion_fecha": "2024-06-05"
+  }

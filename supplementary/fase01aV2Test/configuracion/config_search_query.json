@@ -1,0 +1,42 @@
+{
+  "queryName": "Systematic Review Query",
+  "description": "",
+  "originalQuery": "TITLE-ABS-KEY (\n  ( \"project* based learning\"\n    OR PBL\n    OR \"problem based learning\"\n    OR \"case-based learning\"\n    OR \"challenge-based learning\"\n    OR \"complex problem solving\"\n    OR \"transdisciplinary learning\"\n    OR \"systems thinking\"\n    OR \"design thinking\"\n  )\n  AND\n  ( \"engineering education\"\n    OR \"STEM education\"\n    OR engineering\n  )\n  AND\n  ( \"higher education\"\n    OR university\n    OR \"tertiary education\"\n  )\n)\nAND PUBYEAR > 1999\nAND PUBYEAR < 2026\nAND ( LIMIT-TO ( DOCTYPE , \"ar\" ) OR LIMIT-TO ( DOCTYPE , \"cp\" ) )\n\n\n\nJustificación de la cadena de búsqueda\n\nBloque 1 – Tipo de metodología / enfoque de enseñanza\nIncluye los términos que agrupan las principales metodologías activas y marcos conceptuales de interés en educación en ingeniería/STEM:\n\n\"project* based learning\" y PBL para capturar tanto el project-based learning como el problem-based learning (dado que el acrónimo PBL se utiliza en la literatura para ambas variantes).\n\n\"problem based learning\", \"case-based learning\" y \"challenge-based learning\" para recuperar explícitamente las formas más frecuentes de aprendizaje basado en problemas, casos y desafíos.\n\n\"complex problem solving\", \"transdisciplinary learning\", \"systems thinking\" y \"design thinking\" para incorporar enfoques orientados a problemas complejos, integración de disciplinas, pensamiento sistémico y diseño centrado en el usuario/problema, que suelen articularse mediante proyectos o desafíos en ingeniería.\n\nBloque 2 – Contexto disciplinar (ingeniería/STEM)\n\n\"engineering education\" y \"STEM education\" restringen la búsqueda a literatura específicamente focalizada en educación en ingeniería y en campos STEM.\n\nEl término engineering sin comillas permite incluir estudios donde se describen experiencias de enseñanza-aprendizaje en carreras de ingeniería sin utilizar necesariamente la etiqueta formal “engineering education” en el título, resumen o palabras clave.\n\nBloque 3 – Nivel educativo, periodo y tipo de documento\n\nNivel educativo:\n\n\"higher education\", university y \"tertiary education\" acotan la búsqueda a contextos de educación superior/universitaria/terciaria, excluyendo estudios en niveles de educación básica o secundaria.\n\nPeriodo:\n\nPUBYEAR > 1999 AND PUBYEAR < 2026 delimita el intervalo 2000–2025, que coincide con la expansión y consolidación de las metodologías activas en educación en ingeniería/STEM, la presión por acreditaciones basadas en competencias y la intensificación de la investigación en innovación educativa.\n\nTipo de documento:\n\nArtículos de revista y ponencias de conferencia (LIMIT-TO (DOCTYPE, \"ar\", \"cp\")) permiten centrarse en estudios con revisión por pares y con suficiente detalle metodológico para extraer información sobre diseño de la intervención, muestra, instrumentos, análisis de datos y resultados.\n\nContribución esperada\n\nEsta revisión sistemática permitirá:\n\nSintetizar la evidencia empírica sobre la implementación de project-based learning, problem-based learning, case-based learning, challenge-based learning, complex problem solving, aprendizaje transdisciplinar, systems thinking y design thinking en educación superior en ingeniería/STEM.\n\nClasificar las experiencias educativas según tipo de metodología, disciplina de ingeniería/STEM, nivel (pregrado/posgrado), modalidad (presencial, híbrida, virtual) y alcance curricular (asignatura, módulo, proyecto integrador, programa).\n\nComparar los efectos reportados en términos de rendimiento académico, desarrollo de competencias técnicas y transversales, motivación, compromiso y percepciones del estudiantado, identificando qué diseños y condiciones de implementación se asocian con resultados más consistentes.\n\nIdentificar desafíos y limitaciones recurrentes (carga de trabajo, recursos, formación docente, evaluación auténtica, articulación curricular, equidad en la participación, escalabilidad institucional) que condicionan la sostenibilidad de estas metodologías.\n\nDetectar vacíos de investigación relacionados con estudios longitudinales, contextos de países en desarrollo, implementación en cohortes numerosas, integración explícita de transdisciplinariedad y pensamiento sistémico en problemas reales, y uso de diseños rigurosos (cuasiexperimentales, mixtos, comparativos multi-sitio).\n\nProponer lineamientos para futuras investigaciones y prácticas, incluyendo recomendaciones sobre diseño de intervenciones, estrategias de evaluación de competencias, reporte de resultados y uso de enfoques mixtos que faciliten la comparación y acumulación de evidencia en educación en ingeniería/STEM.\n\nSi quieres, en el siguiente paso puedo ayudarte a adaptar esta propuesta al formato específico de tu protocolo (por ejemplo, añadiendo criterios de inclusión/exclusión, estrategia de selección y extracción de datos, o versión en inglés para revista Q1/Q2).",
+  "concept_groups": [
+    {
+      "concept": "Concept_1_project__based_learning",
+      "keywords": [
+        "project* based learning",
+        "OR PBL OR",
+        "problem based learning",
+        "case-based learning",
+        "challenge-based learning",
+        "complex problem solving",
+        "transdisciplinary learning",
+        "systems thinking",
+        "design thinking",
+        "engineering education",
+        "STEM education",
+        "OR engineering",
+        "higher education",
+        "OR university OR",
+        "tertiary education"
+      ],
+      "description": "Bloque AND #1 de la búsqueda"
+    }
+  ],
+  "temporal_constraints": {
+    "min_year": 2000,
+    "max_year": 2025
+  },
+  "document_types": [
+    "article",
+    "conference paper"
+  ],
+  "metadata": {
+    "concepts_count": 1,
+    "total_keywords": 15,
+    "has_temporal_filter": true,
+    "has_doctype_filter": true
+  }
+}

@@ -1,0 +1,65 @@
+### PLANTILLA: Información del Equipo de Investigación
+### =====================================================
+### Esta plantilla debe ser completada con la información de su equipo.
+### Esta información se usa para generar criterios personalizados y documentación.
+###
+### INSTRUCCIONES:
+### 1. Complete los campos marcados con [COMPLETAR]
+### 2. Esta información es opcional pero recomendada para mejor contextualización
+### 3. Si no aplica algún campo, puede dejarlo vacío
+### =====================================================
+
+Nombre del Proyecto
+
+[COMPLETAR: Nombre descriptivo de su revisión sistemática.
+Ejemplo: "Efectividad de LMS en Educación en Ingeniería: Una Revisión Sistemática 2020-2026"]
+
+Período de Revisión
+
+[COMPLETAR: Rango temporal que cubre su revisión.
+Formato recomendado: YYYY-YYYY
+Ejemplo: "2020-2026"]
+
+Investigador Principal (IP)
+
+Nombre: [COMPLETAR]
+Institución: [COMPLETAR]
+Email: [COMPLETAR - opcional]
+Rol: [Líder de la revisión, responsable de decisiones metodológicas]
+
+Equipo de Investigación (opcional)
+
+[COMPLETAR: Liste los miembros del equipo y sus roles.
+Puede usar el formato siguiente o adaptarlo según necesite]
+
+1. [Nombre] - [Rol]
+   Institución: [Nombre]
+   Responsabilidades: [Descripción breve]
+
+2. [Nombre] - [Rol]
+   Institución: [Nombre]
+   Responsabilidades: [Descripción breve]
+
+Ejemplos de roles comunes:
+- Especialista en Información / Bibliotecólogo: Refinamiento de búsqueda, gestión de referencias
+- Metodólogo de Revisiones Sistemáticas: Protocolo PRISMA, evaluación de calidad
+- Experto Temático (SME): Conocimiento de dominio, screening conceptual
+- Analista de Datos: Extracción y análisis de datos, meta-análisis
+- Revisor Secundario: Verificación de screening, resolución de conflictos
+
+Información Adicional (opcional)
+
+Registro del Protocolo: [Ej: PROSPERO ID, OSF link, o "No registrado"]
+
+Fuente de Financiamiento: [Si aplica]
+
+Declaración de Conflictos de Interés: [Si aplica]
+
+Notas Adicionales:
+[Cualquier información adicional relevante para la revisión]
+
+---
+
+### NOTA: Esta información se incluirá en la configuración del proyecto
+### pero NO afecta directamente a los criterios de screening.
+### Su propósito es mantener trazabilidad y documentación completa.

@@ -1,0 +1,43 @@
+================================================================================
+RESULTADOS: HERRAMIENTAS TECNOLÓGICAS Y TÉCNICAS ANALÍTICAS EN
+APRENDIZAJE ACTIVO PARA EDUCACIÓN EN INGENIERÍA
+================================================================================
+Extensión: 750-900 palabras | Estilo: Narrativo académico | Citas: APA v7
+================================================================================
+
+TECHNOLOGICAL TOOLS AND ANALYTICAL TECHNIQUES IN ACTIVE LEARNING INTERVENTIONS
+
+The systematic analysis of 192 studies revealed distinctive patterns in the technological tools employed and the analytical techniques used to measure engagement and academic performance in active learning interventions for engineering education. These findings provide a comprehensive mapping of the current landscape and identify critical gaps that warrant attention in future research.
+
+Regarding technological integration, Project-Based Learning (PjBL) emerged as the predominant methodology, identified in 97 studies (50.5%), reflecting its established role in developing practical competencies and authentic problem-solving skills in engineering contexts (Ramesh & Shivpras, 2024; Teixeira et al., 2023; Marasco et al., 2022). As illustrated in Figure 1, this approach was followed by Online/Virtual Learning environments (29.7%, n=57), which gained particular prominence during and after the COVID-19 pandemic, demonstrating the field's adaptation to digital modalities (Calderón et al., 2022; Power et al., 2024). Problem-Based Learning (PBL) was present in 17.2% of studies (n=33), while Challenge-Based Learning (CBL) appeared in 13.0% (n=25), the latter representing an evolution that integrates real-world challenges with industry collaboration (Campos et al., 2023; Reyes et al., 2024).
+
+Table 1 presents the complete distribution of technological categories identified across the corpus. Notably, simulation software was employed in only 6.8% of studies (n=13), despite its potential for experiential learning in controlled environments (Atuonwu et al., 2025; Alberdi et al., 2020). Similarly, IoT and Remote Laboratories appeared in merely 4.7% of studies (n=9), including implementations such as IoTRemoteLab (Benis et al., 2024) and sensor-based prototyping projects (Fortoul-Díaz et al., 2021). Design Thinking and CDIO frameworks were identified in 5.2% of studies (n=10), demonstrating moderate but growing adoption of systematic design methodologies (Hurtado-Londoño et al., 2022; Fernández-Ibáñez, 2022).
+
+[INSERT TABLE 1 HERE: Technology Categories Distribution in Active Learning Studies (N=192)]
+
+A critical finding concerns the virtual absence of Generative Artificial Intelligence integration. Only one study (0.5%) incorporated AI-assisted tools, representing a significant gap given the transformative potential of Large Language Models for personalized feedback, adaptive learning paths, and automated assessment in engineering education. This absence is particularly striking considering the rapid adoption of tools such as ChatGPT in educational contexts since late 2022.
+
+Concerning analytical techniques employed to measure engagement and performance, the analysis revealed a predominance of mixed-methods approaches (34.9%, n=67), followed by qualitative designs (38.0%, n=73) and quantitative approaches (29.7%, n=57). As shown in Table 2, descriptive statistics constituted the most common analytical technique, used in 63.0% of studies (n=121), including measures of central tendency, dispersion, and frequency distributions. Inferential statistics—encompassing t-tests, ANOVA, correlation, and regression analyses—were employed in 37.5% of studies (n=72), enabling hypothesis testing regarding intervention effectiveness (Medvedeva, 2023; Karolina & Doulougeri, 2021).
+
+[INSERT TABLE 2 HERE: Analytical Techniques Distribution (N=192)]
+
+Thematic analysis was identified in 19.3% of studies (n=37), while content analysis appeared in 10.4% (n=20), both techniques enabling systematic coding of qualitative data from interviews, focus groups, and open-ended survey responses. Advanced modeling techniques, including Structural Equation Modeling (SEM) and Partial Least Squares (PLS-SEM), were employed in only 4.7% of studies (n=9), suggesting limited adoption of sophisticated analytical frameworks capable of examining complex relationships between active learning interventions and multidimensional outcomes (Milligan & Prekert, 2025).
+
+Figure 3 illustrates the measured outcomes across the corpus. Cognitive engagement—manifested through enhanced understanding, knowledge acquisition, and critical thinking—was documented in 74.5% of studies (n=143), representing the most frequently reported engagement dimension. Emotional engagement indicators, including satisfaction, motivation, and interest, appeared in 48.4% of studies (n=93), while social engagement through collaboration and teamwork was identified in 43.2% (n=83). Notably, behavioral engagement—participation, attendance, and hands-on activity—was the least documented dimension (23.4%, n=45), suggesting a measurement gap in observable learning behaviors.
+
+Regarding performance outcomes, skill development emerged as the predominant indicator (64.6%, n=124), encompassing both technical competencies and soft skills such as communication, teamwork, and problem-solving (Das et al., 2024; Bui et al., 2025). Academic performance metrics, including grades and examination scores, were reported in 37.0% of studies (n=71), while project quality assessments appeared in 23.4% (n=45).
+
+The methodological gap analysis, visualized in Figure 2, revealed critical limitations across the corpus. The absence of longitudinal designs in 96.9% of studies (n=186) constrains understanding of competency sustainability over time—a central concern given the emphasis on long-term skill retention in engineering education. Similarly, 88.5% of studies (n=170) lacked control or comparison groups, limiting causal inference about intervention effectiveness. Statistical rigor was limited in 59.4% of studies (n=114), where results were either not reported or insufficiently detailed for reproducibility assessment.
+
+These findings collectively suggest that while active learning interventions in engineering education demonstrate robust adoption of established methodologies—particularly PjBL and online learning environments—significant opportunities exist for integrating emerging technologies, strengthening methodological rigor, and developing standardized measurement instruments for engagement dimensions. The critical gap in Generative AI integration represents both a limitation of current research and a compelling direction for future investigation, particularly given the potential of LLMs to transform personalized learning experiences and assessment practices in engineering education contexts.
+
+[INSERT FIGURE 1 HERE: Technology Integration Landscape in Active Learning for Engineering Education]
+[INSERT FIGURE 2 HERE: Methodological Gaps in Active Learning Research]
+[INSERT FIGURE 3 HERE: Measured Outcomes in Active Learning Studies]
+
+================================================================================
+Word Count: ~875 words
+Tables: 2 (Technology Distribution, Analytical Techniques)
+Figures: 3 (Technology Landscape, Methodological Gaps, Outcomes Matrix)
+Citations: 18 APA v7 references (to be completed manually)
+================================================================================

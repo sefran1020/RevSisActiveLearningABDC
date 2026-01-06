@@ -1,0 +1,70 @@
+🏆 NUEVA RECOMENDACIÓN: gpt-5-mini
+
+  Mejor opción para análisis inductivo
+
+  python analisis_v3_inductive.py baseInfo.csv columnas.txt --provider openai --model gpt-5-mini
+
+  Por qué:
+  - ✅ Muy económico: $0.25 input / $0.025 output por 1M tokens
+  - ✅ Versión mini de GPT-5 (mejor que gpt-4o completo)
+  - ✅ Excelente razonamiento para patrones emergentes
+  - 💰 Costo estimado total: $2-4 USD
+  - ⚡ Rápido y eficiente
+
+  ---
+  🥈 Alternativa premium: o3-mini
+
+  Si quieres razonamiento profundo
+
+  python analisis_v3_inductive.py baseInfo.csv columnas.txt --provider openai --model o3-mini
+
+  Por qué:
+  - ✅ Modelo de razonamiento (como o1-mini pero mejor)
+  - ✅ Precio: $1.10 input / $0.55 output
+  - ✅ Ideal para síntesis cross-dimensional (Fase 2 y 3)
+  - ✅ Detecta patrones sutiles mejor que GPT-5
+  - 💰 Costo estimado total: $8-12 USD
+  - ⚠️ Más lento (usa cadenas de pensamiento)
+
+  ---
+  💎 Alternativa ultra-económica: gpt-5-nano
+
+  Si quieres minimizar costos
+
+  python analisis_v3_inductive.py baseInfo.csv columnas.txt --provider openai --model gpt-5-nano
+
+  Por qué:
+  - ✅ Súper económico: $0.05 input / $0.005 output
+  - ✅ Versión nano de GPT-5 (aún mejor que gpt-4o-mini)
+  - 💰 Costo estimado total: $0.50-1 USD
+  - ⚡ Muy rápido
+  - ⚠️ Menos capacidad de síntesis compleja
+
+  ---
+  📊 Comparación para tu caso:
+
+  | Modelo     | Costo estimado | Velocidad | Calidad razonamiento | Recomendado para      |
+  |------------|----------------|-----------|----------------------|-----------------------|
+  | gpt-5-mini | $2-4           | ⚡⚡⚡       | ★★★★☆                | ✅ MEJOR OPCIÓN        |
+  | o3-mini    | $8-12          | ⚡⚡        | ★★★★★                | Análisis profundo     |
+  | gpt-5-nano | $0.50-1        | ⚡⚡⚡⚡      | ★★★☆☆                | Presupuesto mínimo    |
+  | gpt-5      | $10-15         | ⚡⚡⚡       | ★★★★★                | Si tienes presupuesto |
+  | o4-mini    | $10-15         | ⚡⚡        | ★★★★★                | Razonamiento avanzado |
+
+  ---
+  🎯 Mi recomendación final actualizada:
+
+  Para análisis inductivo de 183 estudios x 25 columnas:
+
+  1. gpt-5-mini (MEJOR OPCIÓN)
+    - Balance perfecto calidad/precio/velocidad
+    - $2-4 USD total
+    - 2-3 horas de ejecución
+  2. o3-mini (si quieres máxima calidad)
+    - Razonamiento profundo para patrones sutiles
+    - $8-12 USD total
+    - 3-4 horas de ejecución
+  3. gpt-5-nano (solo si presupuesto muy limitado)
+    - Ultra económico
+    - $0.50-1 USD total
+    - 1-2 horas de ejecución

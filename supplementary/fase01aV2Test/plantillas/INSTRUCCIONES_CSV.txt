@@ -1,0 +1,160 @@
+# INSTRUCCIONES: Preparación del archivo CSV de entrada (inFase1.csv)
+# ============================================================================
+
+## ¿QUÉ ES ESTE ARCHIVO?
+
+El archivo inFase1.csv contiene la lista de artículos a procesar en el screening.
+Típicamente, este archivo se obtiene al exportar resultados de bases de datos
+académicas como Scopus, Web of Science, PubMed, etc.
+
+## FORMATO REQUERIDO
+
+### Columnas Obligatorias:
+- Author: Autor(es) del artículo
+- Year: Año de publicación
+- Title: Título del artículo (CRÍTICO para el screening)
+- Abstract: Resumen/abstract del artículo (CRÍTICO para el screening)
+
+### Columnas Recomendadas (opcionales pero útiles):
+- Source title: Nombre de la revista/conferencia
+- DOI: Identificador único del artículo
+- Document Type: Tipo de documento (Article, Conference Paper, Review, etc.)
+- Language: Idioma del artículo
+
+### Especificaciones Técnicas:
+- Delimitador: punto y coma (;)
+- Codificación: UTF-8 con BOM (utf-8-sig)
+- Formato: CSV estándar
+- Primera fila: Nombres de columnas (header)
+
+## CÓMO OBTENER EL ARCHIVO CSV
+
+### Opción 1: Exportación desde Scopus
+1. Realice su búsqueda en Scopus
+2. Seleccione los resultados a exportar
+3. Click en "Export"
+4. Formato: CSV
+5. Información: Citation information + Abstract & keywords
+6. Guarde el archivo
+
+### Opción 2: Exportación desde Web of Science
+1. Realice su búsqueda en Web of Science
+2. Seleccione los registros
+3. Click en "Export" → "Other File Formats"
+4. Formato: Tab-delimited (Win) o CSV
+5. Contenido: Full Record and Cited References
+6. Guarde el archivo
+
+### Opción 3: Exportación desde PubMed
+1. Realice su búsqueda en PubMed
+2. Click en "Send to" → "File"
+3. Formato: CSV
+4. Guarde el archivo
+
+### Opción 4: Gestor de Referencias (Zotero, EndNote, Mendeley)
+1. Importe sus referencias al gestor
+2. Seleccione las referencias a exportar
+3. Exporte como CSV
+4. Asegúrese de incluir Title y Abstract en la exportación
+
+## PREPARACIÓN DEL ARCHIVO
+
+### Paso 1: Verificar Estructura
+Abra el archivo CSV en Excel o un editor de texto y verifique:
+- ¿Tiene columna "Title"? (obligatorio)
+- ¿Tiene columna "Abstract"? (obligatorio)
+- ¿Tiene columna "Author"? (recomendado)
+- ¿Tiene columna "Year"? (recomendado)
+
+### Paso 2: Ajustar Columnas si es Necesario
+Si los nombres de columnas son diferentes, renómbrelos a:
+- "Title" (no "Article Title", "TI", etc.)
+- "Abstract" (no "AB", "Summary", etc.)
+- "Author" (no "Authors", "AU", etc.)
+- "Year" (no "Publication Year", "PY", etc.)
+
+### Paso 3: Ajustar Delimitador
+Si su archivo usa comas (,) en lugar de punto y coma (;):
+1. Abra en Excel
+2. Guarde como CSV (delimitado por punto y coma)
+O use un script de Python para convertir:
+```python
+import pandas as pd
+df = pd.read_csv('archivo_original.csv', sep=',')
+df.to_csv('inFase1.csv', sep=';', index=False, encoding='utf-8-sig')
+```
+
+### Paso 4: Verificar Codificación
+El archivo debe estar en UTF-8 con BOM. Para verificar/convertir:
+- En Notepad++: Encoding → UTF-8-BOM
+- En VS Code: Save with Encoding → UTF-8 with BOM
+
+### Paso 5: Eliminar Duplicados (IMPORTANTE)
+Antes de procesar, elimine artículos duplicados:
+1. Use herramientas de su gestor de referencias (Zotero tiene función de deduplicación)
+2. O use Python:
+```python
+import pandas as pd
+df = pd.read_csv('inFase1.csv', sep=';', encoding='utf-8-sig')
+df_sin_duplicados = df.drop_duplicates(subset=['Title', 'DOI'], keep='first')
+df_sin_duplicados.to_csv('inFase1_clean.csv', sep=';', index=False, encoding='utf-8-sig')
+```
+
+## PROBLEMAS COMUNES Y SOLUCIONES
+
+### Problema: "Missing required columns"
+Solución: Verifique que tiene columnas "Author", "Year", "Title", "Abstract" con esos nombres exactos.
+
+### Problema: Abstracts vacíos
+Solución: Algunos registros pueden no tener abstract. El sistema los procesará pero con información limitada.
+Considere re-exportar desde la base de datos asegurándose de incluir abstracts.
+
+### Problema: Caracteres extraños en el texto
+Solución: Problema de codificación. Re-guarde el archivo como UTF-8 con BOM.
+
+### Problema: Errores al abrir con pandas
+Solución: Verifique el delimitador. Puede especificar manualmente:
+```python
+df = pd.read_csv('inFase1.csv', sep=';', encoding='utf-8-sig', on_bad_lines='skip')
+```
+
+### Problema: Demasiados artículos (>5000)
+Solución: Considere dividir en lotes. Procese en grupos de 1000-2000 artículos por archivo.
+
+## RECOMENDACIONES
+
+1. **Mantenga el archivo original**: Haga una copia antes de cualquier modificación
+2. **Use nombres descriptivos**: ej. "inFase1_scopus_2024-01-15.csv"
+3. **Documente la fuente**: Anote de qué base de datos proviene cada archivo
+4. **Verifique la fecha**: Asegúrese de que los artículos cumplen sus restricciones temporales
+5. **Revise manualmente**: Antes de procesar, abra el CSV y verifique que se ve correcto
+
+## ESTRUCTURA MÍNIMA FUNCIONAL
+
+Si tiene problemas con formatos complejos, puede crear un CSV simplificado:
+
+```csv
+Author;Year;Title;Abstract
+Smith J.;2023;Título del artículo;Abstract completo del artículo aquí...
+Doe A.;2022;Otro título;Otro abstract aquí...
+```
+
+Esto es suficiente para que el sistema funcione.
+
+## SIGUIENTE PASO
+
+Una vez que su archivo inFase1.csv esté listo:
+1. Colóquelo en la carpeta raíz del proyecto (G:\RevSisOrd\fase01aV2\)
+2. Ejecute el screening con:
+   ```
+   python screener_v2.py --input inFase1.csv --output-fase1 outFase1.csv --output-fase2 outFase2.csv
+   ```
+
+## AYUDA ADICIONAL
+
+Si continúa teniendo problemas con el formato CSV, puede usar el script de ayuda:
+```python
+python scripts/validate_csv.py --input inFase1.csv
+```
+
+Este script verificará la estructura y reportará cualquier problema.

@@ -1,0 +1,461 @@
+# ============================================================================
+# CONSOLIDATED FEW-SHOT EXAMPLES
+# Generated: 2025-11-15T11:05:23.982817
+# Original: 7 examples → Consolidated: 6 examples
+# ============================================================================
+# CONSOLIDATION METADATA:
+# - Removed: 1 examples (7)
+# - Kept: 6 examples (6, 1, 2, 3, 4, 5)
+# - Similarity threshold: 0.85
+# - User supervised: True
+# ============================================================================
+
+EXAMPLE: 1
+TITLE: Innovating forest science education through problem-based learning: Insights from a public university in Brazil
+
+ABSTRACT:
+The article examines how problem-based learning (PBL) supports the development of technical, entrepreneurial and soft skills among forest engineering undergraduates in a Brazilian public university. Anchored in constructivist learning theory, the authors propose a conceptual framework linking PBL in forest science education with three interconnected outcome domains: soft skills, entrepreneurial skills and technical skills. They study a “Forestry Practices Group” composed of 59 forest engineering students, focusing on 32 core, leader and senior members who participate in five PBL-based projects related to agroforestry, reforestation, wood technology, forestry and rural extension. Using a mixed-methods survey (seven closed items plus three open questions), the study captures students’ self-assessed skill development and qualitative reflections on learning. Descriptive statistics show that field experience (94%), technical knowledge (91%), teamwork (91%), communication (75%), interpersonal relationships (69%) and creativity (66%) are the most frequently reported gains; leadership and project management are particularly salient among students in leadership positions. Qualitative thematic analysis reveals that students perceive PBL as fostering forestry-specific technical skills (e.g., forest products and services, cost-effective solutions for small producers), entrepreneurial abilities (marketing, project and financial management, leadership) and soft skills (communication, creativity, resilience, problem solving, self-awareness), with strong emphasis on hands-on practice, mentorship and exposure to real stakeholders such as landowners and industry professionals. The discussion highlights the role of structured PBL groups, field-based projects and rotating leadership roles in addressing skill gaps between forestry curricula and labour-market demands, while also noting constraints related to funding, access to external expertise and limited generalisability from a single-institution sample.
+
+DECISION: INCLUDE
+
+SCORE: 0.93
+
+JUSTIFICATION:
+Study directly addresses the implementation of problem-based learning in a STEM/engineering higher-education context, matching the core inclusion criteria of the review.
+
+ Context and population (engineering / STEM higher education):
+  The study is situated in the undergraduate forest engineering program at the Federal Rural University of Pernambuco (UFRPE), a Brazilian public university. Forest engineering is an applied STEM/engineering discipline, and the focus is explicitly on university-level students, aligning with the “engineering / STEM education in higher education” target of the review.
+
+ Pedagogical approach (PBL as main instructional design):
+  The article develops a conceptual framework linking constructivist learning theory to PBL in forest science education (Fig. 1) and describes a Forestry Practices Group that is explicitly structured around PBL steps (problem presentation, information search, collaborative work, identification of new learning needs and integration of knowledge; Fig. 2–3). PBL is not marginal but the central instructional approach investigated, fitting squarely within the review’s focus on PBL/related active methodologies.
+
+ Type of study and methodological adequacy:
+  The work is an empirical primary study, using a mixed-methods survey design with 32 participants (core team, leaders and senior members) out of 59 group members. It combines quantitative self-report items (frequencies of skills developed) with thematic analysis of open-ended responses, providing both numerical and qualitative evidence on learning outcomes. Although there is no experimental or quasi-experimental comparison group, the design is appropriate for mapping perceived outcomes of an established PBL intervention, which is consistent with the review’s scope of including descriptive and observational designs.
+
+ Outcomes (learning, skills, perceptions) aligned with review variables:
+  The article reports detailed outcomes in domains central to the review:
+
+   Technical/disciplinary learning: high perceived gains in field experience (94%) and technical knowledge (91%).
+   Soft skills: teamwork (91%), communication (75%), interpersonal relationships (69%), creativity (66%), leadership (59%), along with problem-solving, resilience and responsibility identified qualitatively.
+   Entrepreneurial and professional skills: marketing, project management, financial management, business acumen and leadership are thematised as entrepreneurial competencies fostered by PBL projects and interactions with real stakeholders.
+   Perceptions of learning and programme effectiveness: 100% of participants state that they can effectively learn forest-engineering concepts through the group, with practical learning experiences, interdisciplinary work and industry exposure emerging as key themes.
+
+ Relevance to synthesis aims (design features, benefits, challenges):
+  The study provides rich, structured information on:
+
+   How PBL is organised (hierarchical student roles, cross-project coordination, collaboration with landowners and industry partners) that can feed the review’s analysis of implementation models in engineering/STEM programs.
+   Benefits perceived by students, including integrated development of technical, soft and entrepreneurial skills and better alignment with real-world forestry sector demands.
+   Challenges and areas for improvement, such as limited funding, need for more external expertise, necessity of leadership rotation and stronger institutional support, which are highly relevant for the review’s synthesis of barriers and enabling conditions for PBL.
+
+ Limitations (relevant but not disqualifying):
+  The article is single-institution and relies on self-reported perceptions from a relatively small sample, with no control group and potential selection bias (motivated volunteers). The authors acknowledge these constraints and suggest longitudinal and comparative designs for future work. These limitations affect the weight of the evidence but not its eligibility, as the review also aims to capture descriptive and exploratory studies on active learning in engineering/STEM.
+
+ Overall fit to the review:
+  The paper offers a clear example of PBL in an engineering-related university programme, reports detailed outcomes across competence domains central to the review, and discusses implementation design, perceived impact and structural challenges. It will contribute to:
+
+   mapping PBL implementations in non-traditional engineering sub-fields (forest engineering),
+   synthesising evidence on skill development (technical, soft, entrepreneurial), and
+   identifying contextual factors (public university, resource constraints, industry links) that shape PBL effectiveness in STEM higher education.
+
+Example evidence from the article (abstract & early sections):
+
+ “This study explores the perceived learning outcomes of a group of forest engineering students exposed to PBL and the challenges associated with implementing it in a public university in Brazil.”
+ “Overall, we found that students reported the development of skills in field experience, technical knowledge, teamwork, communication, interpersonal relationship, and more.”
+ “This study explores a cohort of forest engineering students engaged in PBL, focusing on their perceptions of learning outcomes, entrepreneurial and soft skills acquisition, and the challenges of implementing PBL within a Brazilian public university setting.”
+
+---
+
+---
+EXAMPLE: 2
+TITLE: Advancing Metacognitive Competencies in Engineering Education: A Scaffolding Project-Based Learning (SPjBL) Approach
+
+ABSTRACT:
+This study investigates how a Scaffolding Project-Based Learning (SPjBL) approach can enhance first-year electrical engineering students’ metacognitive regulation—planning, monitoring and evaluation—within the context of Industry 5.0 skill demands. SPjBL is defined as a project-based learning design that deliberately integrates three scaffolding strategies: Phased Guidance (PG) to structure tasks, Timely Feedback (TF) to support in-process monitoring, and Reflective Activities (RA) to promote evaluation of learning. The intervention is implemented in a 12-week “Mini Home Getaway Electrical Design” project in a Malaysian university, involving 44 first-year electrical engineering students working in groups across three phases: project proposal, project demonstration with simulation in TinkerCad, and final report with physical prototyping.
+
+Using a mixed-methods design, the authors combine quantitative data from the Metacognitive Awareness Inventory (MAI) with qualitative analysis of 132 reflective entries collected at the end of each project phase. MAI results show statistically significant gains in information management (p < 0.000), evaluation skills (p < 0.015) and procedural knowledge (p < 0.049). Text analysis of the reflections through thematic coding and sentiment analysis (TextBlob) reveals predominantly positive but relatively objective responses (average polarity 0.074; subjectivity 0.228), with frequent references to knowledge management, task management, monitoring and regulation, and fewer references to evaluative reflection. Timely Feedback emerges as the most influential scaffold for real-time monitoring and self-adjustment, Phased Guidance is especially helpful for early planning but less useful in later phases, and Reflective Activities show underexploited potential due to limited depth and time. The authors conclude that SPjBL can meaningfully foster self-regulated learning in engineering education and call for refined reflective task design and longer interventions to consolidate evaluative metacognitive skills.
+
+DECISION: INCLUDE
+
+SCORE: 0.94
+
+JUSTIFICATION:
+Study clearly fits the review’s inclusion criteria as an empirical investigation of project-based learning with structured scaffolding in engineering higher education, focusing on metacognitive outcomes.
+
+ Context and population (engineering / STEM higher education):
+  The intervention is conducted in a first-year electrical engineering course at a Malaysian university (Faculty of Electrical Engineering, Universiti Teknologi Malaysia), with 44 students participating in a semester-long design project. This aligns directly with the review’s focus on engineering and STEM programmes at the university/tertiary level.
+
+ Pedagogical approach (project-based learning with explicit scaffolding):
+  The paper builds on Project-Based Learning and introduces Scaffolding Project-Based Learning (SPjBL), integrating three intentional scaffolds: Phased Guidance (PG), Timely Feedback (TF) and Reflective Activities (RA). These are embedded across a three-phase project (proposal, demonstration, final report) in which students design and prototype a “Mini Home Getaway Electrical Design” system using simulation (TinkerCad) and physical implementation. This places the study squarely within advanced PjBL implementations in engineering education, with a specific focus on metacognitive regulation.
+
+ Type of study and methodological adequacy:
+  The study employs a mixed-methods design, combining:
+
+   Quantitative pre/post measures with the Metacognitive Awareness Inventory (MAI) to assess changes in metacognitive knowledge and regulation, and
+   Qualitative thematic and sentiment analysis of 132 open-ended reflective responses collected at three project milestones.
+    This design yields both numerical evidence of change and rich descriptions of how students engage in planning, monitoring and evaluation within SPjBL, matching the review’s interest in studies that link active methodologies to learning outcomes and student perceptions.
+
+ Outcomes directly aligned with review variables (learning, skills, perceptions):
+  The article reports:
+
+   Significant quantitative gains in specific MAI dimensions related to metacognitive regulation—information management, evaluation skills and procedural knowledge—after the 12-week SPjBL intervention.
+   Thematic evidence of enhanced knowledge management (128 mentions), task management (123), monitoring (87) and regulation (63) in students’ reflections, interpreted as indicators of strengthened planning and monitoring capacities.
+   Sentiment analysis results showing slightly positive and mostly objective reflections (polarity 0.074; subjectivity 0.228), suggesting students experienced SPjBL as supportive and task-focused rather than purely affective.
+    These outcomes are directly relevant to the review’s interest in how PBL-type designs impact higher-order skills (self-regulation, metacognition) in engineering students.
+
+ Relevance of design features (scaffolding strategies and project structure):
+  The article provides detailed descriptions of:
+
+   The three-phase project structure (proposal, demonstration, final report) and its associated tasks (needs analysis, simulation with TinkerCad, physical prototyping, final reporting).
+   The operationalization of Phased Guidance (task decomposition, milestones, templates), Timely Feedback (written and oral feedback at key phases) and Reflective Activities (structured questions at the end of each phase).
+   How these scaffolds differentially support planning, monitoring and evaluation across the project timeline, with PG and TF identified as especially powerful for planning and monitoring, and RA as an area needing stronger design to foster deep evaluation.
+    These details are valuable for the review’s synthesis of how PBL variants are implemented (design elements, scaffolding intensity, sequencing) and which components are most effective for specific outcomes.
+
+ Contribution to understanding benefits and limitations:
+  The study elucidates both benefits and constraints of SPjBL:
+
+   Benefits include improved metacognitive planning and monitoring, better handling of complex multi-step design tasks, and positive student experiences in a realistic engineering project context.
+   Limitations involve relatively shallow evaluative reflection, potential time constraints, and the single-institution, first-year context, which may limit generalisability.
+    This balance between strengths and weaknesses aligns with the review’s aim to map both effectiveness and implementation challenges of PBL-type methodologies in engineering/STEM higher education.
+
+ Overall fit to the review:
+  The paper offers a robust, well-documented example of scaffolded project-based learning in university-level engineering, with clear learning outcomes in metacognitive regulation, detailed design of scaffolding strategies, and explicit discussion of implications for engineering education in the Industry 5.0 context. It will contribute to:
+
+   Comparative analyses of PBL implementations focused on metacognition and self-regulated learning,
+   The identification of design features (PG, TF, RA) that enhance planning and monitoring,
+   The synthesis of reported challenges in fostering deeper evaluative reflection within PBL environments.
+
+Example evidence from the article (abstract and methods/results sections):
+
+ “This study investigates the effectiveness of Scaffolding Project-Based Learning (SPjBL)… in enhancing engineering students’ metacognitive regulation—particularly in planning, monitoring, and evaluation.”
+ “Quantitative results from the Metacognitive Awareness Inventory (MAI) indicated significant improvements in information management…, evaluation skills…, and procedural knowledge.”
+ “The dataset consisted of 132 open-ended reflective responses submitted by 44 students at the end of the three project phases.”
+
+---
+
+---
+EXAMPLE: 3
+TITLE: AI-Enhanced PBL and Experiential Learning for Communication and Career Readiness: An Engineering Pilot Course
+
+ABSTRACT:
+The article reports an AI-enhanced pilot course for second-year telecommunications engineering students at Universidad Politécnica de Madrid, designed to develop communication, soft skills and career readiness. The course integrates multiple active methodologies—Problem-Based Learning (PBL), Experiential-Based Learning (EBL), Task-Based Learning (TBL), Discovery-Based Learning (DBL), cooperative learning and SCRUM—combined with CLIL/EMI in English and a broad ecosystem of AI and ICT tools (ChatGPT, DeepSeek, Grammarly, QuillBot, Canva AI, ElsaSpeak, Julius AI, etc.).
+
+A sample of 180 pilot-course students (three groups) is compared with 120 control students (two groups) who follow similar active methodologies but without AI support. All five groups complete identical listening and vocabulary/reading questionnaires in Moodle, targeting technical listening (e.g. FIDO authentication, cryptography), conceptual understanding, vocabulary and critical/abstract thinking. The pilot group significantly outperforms the control group in listening comprehension (98.79% vs. 90.22%) and in vocabulary/conceptual understanding (95.82% vs. 84.23%).
+
+The course itself is structured in four PBL-based stages (corporate culture and roles; academic talks and seminars; corporate challenges on energy/data/regulation; final corporate project with reports, infographics, market analysis and videos), all supported by AI and ICT tools, SCRUM roles and cooperative groups of 3–5 students. Forum analyses show that students’ written contributions evolve from short, error-prone sentences to more elaborate, evidence-based, and pragmatic reflections, with 87% of participants successfully analysing complex contextual scenarios (e.g. SDGs, AI’s societal impact). The authors argue that the AI-PBL-CLIL model improves linguistic proficiency, soft skills and higher-order thinking, and propose scaling it as an institutional “Proyecto de Innovación Educativa” in 2025–2026.
+
+DECISION: INCLUDE
+
+SCORE: 0.95
+
+JUSTIFICATION:
+
+1. Context and population fit (engineering/STEM higher education)
+
+ The study is implemented in a telecommunications engineering degree at a Spanish public technical university, with 2nd-year students aged 19–22 and English as medium of instruction.
+ This aligns perfectly with the review scope: engineering/STEM education in higher education/university context.
+
+2. Pedagogical approach: PBL + active methodologies + AI
+
+ The pilot course deliberately combines multiple active and inductive methodologies: PBL, EBL, TBL, DBL, cooperative learning, CLIL and EMI, framed in social constructivism and SCRUM-based teamwork.
+ PBL is the main organising strategy: students tackle open-ended, real-world corporate and telecommunications challenges (energy demands, data bottlenecks, regulatory constraints) across four project stages, culminating in a corporate draft (website, social media, market analysis, LaTeX report, promotional video).
+ The course is explicitly described as an AI-enhanced PBL experience, using AI tools to support research, writing, design, language practice, data analysis and project management.
+
+3. Study design and methodological adequacy
+
+ Design: quasi-experimental comparison between pilot (AI+PBL) and control (PBL without AI) groups following the same content and assessment structure.
+ Instruments: two 21-item Moodle questionnaires
+
+   Listening questionnaire: technical audio on FIDO authentication and cryptography, with MCQ, multi-select, true/false, and fill-in-the-blank items to measure listening comprehension and expressive accuracy.
+   Vocabulary/reading questionnaire: items on SDGs, Digital Europe, management styles, CVs, job interviews, corporate culture and argumentation, including MCQ, matching and gap-filling tasks to assess vocabulary, communication and soft skills.
+ Additional data source: graded discussion forum with weekly prompts on abstract thinking (graph interpretation, comparison of AI outputs), critical reflection on AI use and corporate culture, and soft-skills-oriented tasks (SDG debates, ElsaSpeak experiences).
+
+Although the instruments are locally developed (not fully standardised scales), the article offers detailed description of item types and targeted constructs, making the evidence interpretable and usable within the review.
+
+4. Outcomes aligned with the review (learning, skills, perceptions)
+The paper reports outcomes in several domains central to the review:
+
+ Cognitive / disciplinary & technical-language learning
+
+   Pilot group: 98.79% in listening vs. 90.22% in control, on technical content (cryptography, authentication), indicating better comprehension and expression in specialised English.
+   The authors attribute part of this gain to AI-supported explanation (ChatGPT, Gemini, Grok) and practice (ElsaSpeak) for complex technical discourse.
+
+ Communication and soft skills
+
+   Pilot group achieves 95.82% vs. 84.23% in the vocabulary questionnaire, which targets communication in professional settings (interviews, presentations, argumentation, management styles, SDGs).
+   Forum analysis documents a qualitative evolution from short, error-prone responses to longer, more precise and pragmatic statements (“from ‘I am agree’ to ‘Personally, I consider this as an advantage’”), with 87% of students successfully performing complex contextual analyses.
+   The course structure (SCRUM roles, presentations, external seminars and interviews, MOOC participation) is explicitly geared towards teamwork, leadership, adaptability and professional communication.
+
+ Higher-order and abstract thinking / metacognition
+
+   Questionnaires include items on cryptographic concepts, SDGs, and argumentation that require abstraction and evaluation.
+   Forum tasks (IELTS-style graph analysis, GMAT/SAT-style reasoning prompts, comparative critique of AI outputs) are used to develop and evidence abstract and critical thinking; the authors report that only ~12% of students propose truly novel solutions, pointing to a remaining gap in innovation despite good analytical skills.
+
+These dimensions correspond directly to the review’s interest in learning outcomes, soft skills, and higher-order competencies in engineering/STEM PBL contexts.
+
+5. Rich description of design features (for synthesis of implementation models)
+The article provides detailed information about:
+
+ Course staging and workload (four stages, 59% classroom vs. 41% out-of-class time, 8 weeks covering a trimester).
+ Group structure and roles (3–5 students, clearly differentiated roles: social media developer, marketing/cultural coordinator, content manager, R&D expert, market analyst/communications manager, each tied to specific AI and ICT tools).
+ Tools and tasks at each stage (LaTeX reports, infographics, social media campaigns, promotional videos, market analysis, corporate challenges).
+
+This level of detail is extremely valuable for the review’s comparative analysis of how PBL and AI are operationalised in engineering courses (roles, tools, assessments, integration of CLIL/EMI, alignment with SDGs).
+
+6. Limitations (important for weighting, but not for eligibility)
+
+ Single institution, single programme (Telecommunication Engineering) and specific year-cohort; results may not generalise to other contexts or disciplines.
+ Assessment relies heavily on custom exams and forums; no long-term follow-up to check retention of skills.
+ Innovation and prototyping remain limited (only 12% of outputs rated as truly novel), and ethical aspects of AI use (bias, over-reliance, academic integrity) are flagged as unresolved.
+
+These limitations affect the strength of evidence but not eligibility. The study still meets core inclusion criteria: empirical, higher-education engineering/STEM context, explicit PBL/active methodologies, measurable student outcomes.
+
+7. Overall relevance to the review
+This article is an excellent fit for the planned synthesis because it:
+
+ Provides a concrete example of AI-enhanced PBL/active learning in a large-enrolment engineering course.
+ Reports comparative quantitative results (pilot vs. control) on language, soft skills and abstraction, plus qualitative evidence from forums and project artefacts.
+ Describes design features, tools and roles in enough detail to inform typologies of PBL implementations and to identify enabling conditions and barriers (time, tools, ethics, innovation gaps).
+
+For la matriz de extracción de datos, este artículo puede codificarse como:
+
+ Tipo de metodología: PBL + EBL + TBL + DBL + CLIL/EMI + AI-enhanced.
+ Ámbito: Ingeniería de telecomunicaciones, 2.º año, universidad pública española.
+ Resultados principales: Mejora significativa en comprensión auditiva técnica, vocabulario/competencias comunicativas, razonamiento abstracto y calidad de argumentación en foros; desarrollo de soft skills y preparación profesional.
+ Limitaciones clave: Un solo contexto institucional, instrumentos propios, ausencia de seguimiento longitudinal e innovación técnica aún limitada.
+
+---
+
+---
+EXAMPLE: 4
+TITLE: AI-Enhanced Problem-Based Learning for Sustainable Engineering Education: The AIPLE Framework for Developing Countries
+
+ABSTRACT:
+This article proposes the AI-Integrated Practical Learning in Engineering (AIPLE) Framework, a context-adapted model designed to transform engineering education for sustainable development in resource-constrained environments, with a focus on the Democratic Republic of Congo. The authors begin by diagnosing a core problem in local engineering programmes: heterogeneous pre-university preparation in mathematics and physics generates a culture of passive learning, “recipe-seeking” problem solving, and student apprehension toward foundational sciences, which undermines the development of critical engineering competencies for sustainability. AIPLE is introduced as a five-stage cyclical framework that integrates Problem-Based Learning (PBL), hands-on experimentation, and strategic AI integration, explicitly aligned with SDGs 4, 7, 9 and 11. Grounded in experiential learning, social constructivism, and Engineering Education for Sustainable Development (EESD), the model structures learning around authentic, community-linked sustainability challenges, collaborative research, targeted mini-lectures and concept mapping, simulation- and prototype-based experimentation, and reflective assessment tied to sustainability criteria. Data come from a qualitative thematic analysis of written surveys with four core engineering instructors at Université Loyola du Congo, who describe current teaching practices, attempts to implement PBL and project-based approaches, and their nuanced views on AI (simultaneously optimistic about personalization and efficiency, yet concerned about cognitive offloading, infrastructure gaps and ethics). The article synthesizes these insights into detailed implementation guidelines (activities, AI tools, formative/summative assessment) for each of the five AIPLE stages, and argues that the framework can help shift classrooms from passive, exam-oriented learning to active, sustainability-driven engineering practice in developing countries. 
+
+DECISION: INCLUDE
+
+SCORE: 0.91
+
+JUSTIFICATION:
+
+Relevance to scope: engineering/STEM higher education + PBL/AI + sustainability
+
+ The study is situated in an undergraduate engineering programme at Université Loyola du Congo (Faculté des Sciences et Technologies), explicitly addressing how to redesign the foundational engineering curriculum in a university context.
+ Pedagogically, it places Problem-Based Learning at the center, complemented by hands-on labs and AI tools, and frames all activities around sustainability-oriented engineering problems linked to SDGs, which fits directly within the review’s focus on PBL/active methodologies in engineering/STEM higher education for complex, real-world challenges. 
+
+Methodological characteristics (conceptual + qualitative empirical basis)
+
+ The research design is qualitative, using semi-structured written surveys with the four permanent full-time engineering instructors (a complete census of core faculty), exploring:
+
+  1. current teaching practices and challenges,
+  2. experiences with and perceptions of PBL, and
+  3. views on AI integration in engineering education.
+ Data are analyzed via thematic analysis, yielding three main themes: student apprehension and passive learning, diverse PBL/project-based strategies already in use, and cautious but informed perspectives on AI (benefits vs. risks). This provides an empirical grounding for the proposed framework, even though there are no direct student outcome measures yet, which is a limitation to note when weighting the evidence. 
+
+Pedagogical model: PBL-centred, structured in five stages with AI integration
+The AIPLE framework is a structured PBL-based model that can be directly coded in the review’s category of “PBL / problem-based frameworks with AI and sustainability focus”:
+
+1. Stage 1 – Problem Identification & Contextualization
+
+    Students co-identify real sustainability problems (e.g., semi-automatic briquette production, clean energy, sustainable housing) with community stakeholders and decompose them into sub-problems (raw materials, mechanical design, electrical systems, etc.).
+    AI use: problem databases and local data analysis to contextualize SDG-related challenges.
+
+2. Stage 2 – Collaborative Investigation & Research
+
+    Teams conduct literature/technical searches, map existing solutions, identify gaps and produce research summaries.
+    AI use: research assistants (e.g. Elicit/Copilot-type tools) to find, summarize and synthesize technical and academic resources.
+
+3. Stage 3 – Theoretical Foundation & Concept Mapping
+
+    Targeted “expert time” mini-lectures address theory gaps detected during Stage 2; students create concept maps linking math/physics concepts to project components.
+    AI use: adaptive tutoring for foundational math/physics and AI-generated visualizations/simulations of key concepts.
+
+4. Stage 4 – Hands-on Experimentation & Prototyping
+
+    Students design and simulate systems using CAD/CAE tools (LTSpice, MATLAB/Simulink), then build and integrate physical or virtual prototypes (e.g., briquette machines, displays, embedded systems).
+    AI use: AI-enhanced simulation (e.g., Ansys SimAI), AI-assisted coding (e.g., Copilot) and AI-based data analysis for experimental results.
+
+5. Stage 5 – Reflection, Assessment & Iteration
+
+    Iterative improvement via instructor/peer feedback, self- and peer-assessment, and explicit evaluation against sustainability criteria (environmental, social, economic).
+    AI use: automated feedback on reports/code and learning analytics dashboards to monitor progress and identify struggling teams.
+
+This five-stage structure with explicit activities, AI tools, and formative/summative assessment suggestions is highly valuable for the review’s synthesis of how PBL/AI frameworks are operationalised in engineering curricula in practice. 
+
+Outcomes and constructs aligned with the review (though indirectly measured)
+
+ While the article does not yet report student-level quantitative outcomes, it targets precisely the competencies of interest in the review:
+
+   conceptual understanding of foundational sciences (through theory–practice integration),
+   problem solving and complex systems thinking (through multi-stage PBL projects tied to SDGs),
+   collaboration and communication (via team-based investigation, prototyping, and community engagement),
+   sustainability mindset and ethical reasoning (through explicit sustainability evaluation and stakeholder involvement),
+   AI literacy and critical engagement with AI tools (using AI as support, but requiring empirical validation and critical scrutiny).
+ The instructors’ narratives document perceived deficits in current practice (passive learning, “recipe-seeking”, theory–practice gap) and articulate how AIPLE is designed to counteract these behaviors, which is directly relevant for understanding why and how PBL+AI frameworks are being adopted in engineering education. 
+
+Contextual contribution: developing-country, resource-constrained engineering education
+
+ The article provides rare, detailed insight into sub-Saharan African engineering education, highlighting:
+
+   heterogeneous student preparation (strong theory/weak practice vs. strong practice/weak theory),
+   infrastructure constraints (limited labs, uneven access to hardware and connectivity),
+   institutional realities of a young university building its engineering curriculum from the ground up.
+ AIPLE is explicitly positioned as a scalable, low-resource-sensitive model: it emphasizes open-source/low-cost tools, careful AI adoption, and strong community/stakeholder links, making it particularly relevant to the review’s interest in implementations beyond high-income settings. 
+
+Limitations (important for weighting, not for eligibility)
+
+ Single institution, very small instructor sample (N=4) and absence of student data mean the framework is conceptually and qualitatively validated, but not yet empirically tested on learning outcomes.
+ AI integration is described at a design/proposal level; implementation and impact on students remain future work.
+ Findings are context-specific (ULC and DRC), so generalizability is limited, though the authors explicitly aim for transferability to similar institutions in developing countries.
+
+These limitations reduce the evidential weight of the study compared with quasi-experimental or mixed-method implementations, but do not disqualify it: the review includes conceptual and framework-building papers when they offer rich, actionable models of PBL/AI for engineering/STEM sustainability education, which is precisely the contribution here.
+
+Overall fit to the review
+This article should be included as a key conceptual/framework piece that:
+
+ Illustrates how PBL, sustainability and AI can be integrated into a coherent engineering education model for developing countries.
+ Provides detailed design guidelines (stages, activities, AI tools, assessment) that can inform coding categories on methodology, AI use, sustainability integration, and implementation challenges.
+ Enriches the review’s mapping of contexts and challenges by adding a strong case from sub-Saharan Africa, with explicit discussion of passive learning cultures, infrastructure gaps, ethical concerns about AI, and the need for stakeholder engagement.
+
+En la matriz de extracción, este artículo puede marcarse como:
+
+ Metodología principal: PBL integrado con experimentación práctica y AI (marco AIPLE).
+ Ámbito: Educación en ingeniería (fundacional) en universidad africana de contexto de bajos recursos.
+ Tipo de estudio: Marco conceptual + estudio cualitativo con docentes.
+ Foco en resultados: Competencias para la sostenibilidad, cambio de cultura de aprendizaje, diseño instruccional y lineamientos de implementación de PBL+AI.
+
+
+# ============================================================================
+# SECCIÓN 2: EJEMPLOS NEGATIVOS - Tipo A: 
+# ============================================================================
+# Instrucciones: Incluya 1-2 abstracts que están FUERA de su disciplina/contexto
+# pero que mencionan temas relacionados. Esto entrena al modelo a verificar contexto.
+# ============================================================================
+
+---
+EXAMPLE: 5
+TITLE: Co-constructing Educational Innovations for an Uncertain Future: Design Thinking and Developmental Evaluation in the School Reform Process
+
+ABSTRACT:
+This qualitative study investigates how design thinking and developmental evaluation (DE) can be combined to design, implement and iteratively refine an innovative I-STEM high school program in a large urban district in Ontario, Canada. The authors ask: “In what ways does a developmental evaluation of a STEM program co-developed through a design thinking process illuminate program goal attainment?” The program was co-constructed with multiple stakeholders—students, parents, teachers, school and district administrators, community organizations and post-secondary partners—using a design thinking process (empathize, define, ideate, prototype, test) informed by the UN Sustainable Development Goals, Canada 2067 recommendations and Ontario’s 21st-century competencies framework.
+
+The resulting I-STEM program is a Grade 9–12 secondary curriculum organised around problem-/project-based learning, integrated STEM disciplines, experiential learning in community contexts and global competence development (critical thinking, collaboration, creativity, digital fluency, engaged citizenship). During the first year of implementation (2019–2020), the authors co-developed a developmental evaluation framework with stakeholders, specifying intended impacts (e.g., “doing school differently,” experiential community learning, skill development, university preparation, scalability) and associated data sources (observations, interviews, field notes, student/parent surveys, assignments, advisory-committee feedback).
+
+Using grounded theory, the team analysed semi-structured interviews with students, parents, teachers, administrators and advisory members, plus observational and document data. They identified conditions for success—supportive school leadership, integrated curriculum, a strong culture of project-based/experiential learning, safe spaces for risk-taking and failure, student interest in STEM, freedom to choose projects and continuous two-way communication—as well as challenges such as traditional expectations about grading and classroom structure, concerns about curriculum coverage and university admissions, teacher workload and equity of access to a capacity-limited program. The authors show how DE informed concrete program adjustments (e.g., clearer communication, assignment redesign, potential arts integration, equity strategies, scaling considerations) and argue that combining design thinking with DE can support adaptive, stakeholder-driven school reform aligned with sustainability and OECD Education 2030 goals.
+
+DECISION: EXCLUDE
+
+SCORE: 0.35
+
+JUSTIFICATION:
+
+This is a highly relevant conceptual and empirical paper for STEM school reform, but it does not meet the core population/setting criteria of the review, which focuses on engineering/STEM education in higher education (university/tertiary level) and on PBL/challenge-/project-based approaches in that context.
+
+1. Population and educational level – secondary, not higher education (fails “P” of PICO)
+
+ The program is explicitly a high school I-STEM program implemented at one secondary school in Ontario, addressing Grades 9–12 students.
+ The entire design, evaluation framework and findings are framed around secondary education and school reform (closing/revisioning a high school, district-level exploration committee, secondary curriculum structure, transition from elementary to secondary, etc.).
+ Although the program aims to support future university entry, the study does not examine actual higher-education teaching/learning environments, courses or curricula.
+
+Given that the review’s inclusion criteria explicitly require “higher education / university / tertiary education” (undergraduate or postgraduate engineering/STEM students, courses or programs), this article lies outside the target population.
+
+2. Disciplinary focus – general STEM high school, not engineering higher education
+
+ The I-STEM program is a general STEM secondary curriculum oriented to global competencies and SDGs; it is not framed as engineering education at university level.
+ While STEM content is central and there is an intention to ease transition to post-secondary STEM studies, there is no specific engineering degree/program context, no engineering courses or departments, and no analysis of engineering-specific learning outcomes (e.g., design projects within degree programs, ABET-type outcomes, etc.).
+
+This makes the disciplinary match too indirect for an engineering higher-education synthesis.
+
+3. Pedagogical approach – relevant (PBL / project-based learning) but at the wrong level
+
+ The program strongly emphasises problem-/project-based learning, integrated curriculum, experiential learning and community-based projects, and explicitly positions itself as “doing school differently” through student-led projects on real-world issues.
+ These features are conceptually aligned with the review’s interest in PBL, challenge-based learning, complex problem solving and systems thinking, but in this case they are implemented in a high school reform context, not in university engineering/STEM courses.
+
+Thus, while the methodology is pedagogically relevant, its educational level disqualifies it for inclusion.
+
+4. Outcomes and evaluation focus – program implementation, engagement, and scalability (not higher-ed learning outcomes)
+
+ Outcomes analysed include:
+
+   Conditions for success (supportive leadership, integrated curriculum, safe learning culture, community partnerships).
+   Challenges (traditional grading expectations, curriculum-coverage concerns, teacher workload, equity of access, group work logistics, student readiness for I-STEM).
+   Implications for scalability and sustainability of the I-STEM model within and across secondary schools.
+ The focus is not on typical higher-education learning outcomes for engineering students (e.g., course grades, conceptual understanding of engineering topics, design performance, professional skills in university projects), but on program implementation, stakeholder perceptions and school-level reform dynamics.
+
+While these insights are useful for understanding PBL-style STEM reform in K–12, they do not provide directly comparable evidence for a synthesis centred on higher-education engineering/STEM interventions.
+
+5. Overall relevance for this review
+
+ Strengths (for another review):
+
+   Rich conceptualisation of design thinking + developmental evaluation as tools for co-constructing a STEM program with multiple stakeholders.
+   Detailed description of PBL/project-based structures, integrated curriculum, experiential community learning, and the role of leadership and community partnerships.
+   Useful discussion of scaling, sustainability, and equity in STEM school reform.
+ Reason for exclusion here:
+
+   Despite strong alignment with PBL/STEM and SDG-oriented competencies, the article’s exclusive focus on secondary education and absence of higher-education contexts make it ineligible under the predefined review boundaries (engineering/STEM higher education).
+
+For these reasons, the article should be coded as “EXCLUDED – wrong educational level (secondary, not higher education)”. It may still be cited in the background/theoretical section of the review as an example of design-thinking plus developmental evaluation in STEM school reform, but it will not be part of the core empirical synthesis.
+
+---
+
+---
+EXAMPLE: 6
+TITLE: A survey to investigate approaches, methods, contents and objectives in education for sustainable design
+
+ABSTRACT:
+This paper reports a large international survey of higher-education educators involved in sustainable design education (SDE), aiming to map current teaching practices, contents and intended learning outcomes across design- and engineering-related programmes. An online questionnaire, developed through expert piloting, was distributed globally and completed (at least in part) by 386 respondents, of whom 246 reported substantial familiarity with sustainable design. The survey collects data on: characteristics of “units of study” (country, level, discipline, cohort size), integration of sustainability into curricula, teaching methods and pedagogical approaches, sustainability concepts and impacts covered, assessment methods, sustainable design approaches and complementary approaches, and perceived relevance of skills and ILOs.
+
+Results show that lectures remain the most common teaching method (137 respondents), but project-based learning is the dominant pedagogical approach, alongside problem-based and blended learning, with hands-on activities, discussions and exercises widely used. Sustainable concepts such as sustainability, sustainable development, circular economy and the UN SDGs, and impacts (environmental, social, economic) are broadly included and viewed as highly relevant, as are life-cycle–based assessment methods (streamlined and full LCA, LCC, circularity assessment). Eco-design and “Design for X” emerge as the most frequently taught approaches, while more systemic approaches (design for social innovation, sustainability transitions, systemic design) are less widespread, especially in engineering programmes. The authors conclude that SDE is widely implemented at bachelor level with a rich mix of methods, that fundamental sustainability notions are broadly covered, and that design programmes more often address spatio-social and socio-technical levels than engineering programmes; they call for more granular research on sequencing of approaches, alignment across levels, and stronger links between research and teaching.
+
+DECISION: EXCLUDE
+
+SCORE: 0.60
+
+JUSTIFICATION:
+
+This is a valuable global mapping of sustainable design education in higher education, but it does not meet the core inclusion criteria of the review, which focuses on empirical implementations of PBL/challenge-/project-based approaches in specific engineering/STEM higher-education courses or programmes with student-level outcomes.
+
+ Population and unit of analysis – educators and courses in general SDE, not specific engineering/STEM PBL interventions
+
+   The survey targets higher-education staff who teach sustainable design in any relevant programme (design, engineering, architecture, business, etc.), and the unit of analysis is the “unit of study” (course/module), not a particular intervention evaluated with student data.
+   Although many respondents work in engineering or design faculties, the paper treats SDE across disciplines and does not provide disaggregated, course-level evidence for specific engineering/STEM interventions (e.g., a particular PBL course with defined learning outcomes and evaluation).
+
+ Intervention mismatch – survey of general teaching practices rather than a concrete PBL/CbL/CPBL design
+
+   The study documents that project-based learning is the most frequently reported pedagogical approach in SDE, along with lectures, problem-based learning and other active methods.
+   However, it does not describe or analyse a particular PBL or challenge-based course/design in depth (structure, tasks, assessment, scaffolds, context). Instead, it aggregates self-reported methods across many heterogeneous courses and institutions.
+   Our review, by contrast, requires primary studies that implement and describe a concrete PBL/challenge-/project-based design in an engineering/STEM higher-education setting and examine its effects.
+
+ Outcomes – focus on curricular coverage and educator perceptions, not student learning/effectiveness
+
+   The main outcomes relate to what educators report teaching (concepts, impacts, assessment methods, DfS approaches) and how relevant they perceive various skills and ILOs to be.
+   There are no student-level learning measures (grades, concept inventories, competency assessments, perceptions, metacognition, etc.) nor comparisons between teaching approaches within specific courses or programmes.
+   For the purposes of this review—synthesising effects of PBL/related methodologies on engineering/STEM students’ learning and competencies—the evidence is therefore indirect and cannot be meaningfully compared with intervention studies.
+
+ Disciplinary focus – mixed design and engineering, with limited engineering-specific detail
+
+   While engineering and design degrees are the dominant disciplines, the paper explicitly analyses differences between “design” and “engineering” only at an aggregate level (e.g., certain approaches and notions more frequent in design programmes).
+   It does not provide engineering-programme–specific cases of PBL, challenge-based learning, or complex problem-solving courses that could be coded individually in the review’s data-extraction matrix.
+
+ Type of contribution – background/context, not primary evaluative evidence
+
+   Methodologically, this is a cross-sectional descriptive survey of educators, aligned with questions like “what is currently being taught and how?”, not “what is the effect of this PBL/CBL intervention on engineering students?”.
+   It is therefore best treated as contextual/background evidence on the prevalence of PBL and related approaches in sustainable design education, rather than as a primary study to include in the quantitative/qualitative synthesis of interventions.
+
+Overall decision for this review:
+
+ The article is highly informative about macro-level trends in sustainable design education (methods, contents, ILOs) and confirms the widespread use of project-based learning in SDE. It can be cited in the introduction or discussion to contextualise how common PBL is in sustainability-oriented design and engineering curricula.
+ However, because it does not report a specific engineering/STEM higher-education PBL/challenge-/project-based intervention with student outcomes, it is excluded from the core set of empirical studies used for the main synthesis.
+
+Recommended coding note: EXCLUDED – study type: cross-sectional educator survey; reason: no specific PBL/CBL intervention or student learning outcomes in engineering/STEM higher education.
+
+---
+# ============================================================================
+# SECCIÓN 3: EJEMPLOS NEGATIVOS - Tipo B: Estudios Secundarios
+# ============================================================================
+# Instrucciones: Incluya 1-2 abstracts de reviews/meta-análisis para enseñar
+# al modelo a excluir estudios secundarios.
+# ============================================================================
+
+---
